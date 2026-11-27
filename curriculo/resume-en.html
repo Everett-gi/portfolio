@@ -68,7 +68,7 @@
 
   <header>
     <h1>Gildean Monteiro do Nascimento</h1>
-    <p class="cargo">Junior Full Stack Developer · Java / Spring Boot · Cloud · Cybersecurity</p>
+    <p class="cargo">Junior Full Stack Developer · Java / Spring Boot · Networking · Cloud · Cybersecurity</p>
     <p class="contato">
       <span>Petrópolis, RJ, Brazil</span>
       <span>WhatsApp +55 24 98131-2273</span>
@@ -85,15 +85,45 @@
   <section>
     <h2>Summary</h2>
     <p class="resumo">
-      Full stack developer and IT undergraduate (FAETERJ) who <strong>builds and runs a real system in production</strong>.
-      I own <strong>Hub Atlética Dragões</strong>, the platform used by FAETERJ's IT students, with a Java 21 / Spring Boot back end,
-      PostgreSQL, <strong>1,275 automated tests</strong> and CI/CD with GitHub Actions on Oracle Cloud. Security is my edge:
-      <strong>Ethical Hacking certification (HackerX)</strong>, ongoing training in the <strong>Hackers do Bem</strong> program
-      (Brazilian Ministry of Science and Technology / RNP) and hands-on work with JWT, OAuth2, CSP/HSTS, rate limiting and LGPD
-      (Brazil's GDPR). 6+ years of work experience in customer service and leadership (assistant manager of a 700+ customers/day
-      operation) and C2 English. Looking for an <strong>internship or junior role</strong> in software development, infrastructure
-      or information security.
+      Full stack developer in the final stretch of a <strong>technologist degree in Information and Communication Technology
+      (FAETERJ, 2,420 h)</strong>, grounded in computer networks, Linux operating systems and information security, who
+      <strong>builds and runs a real system in production</strong>: <strong>Hub Atlética Dragões</strong>, the platform used by FAETERJ's
+      IT students, with a Java 25 / Spring Boot 4.1 back end, PostgreSQL, <strong>1,600+ automated tests</strong> and CI/CD with
+      GitHub Actions on Oracle Cloud. Security is my edge:
+      <strong>Ethical Hacking certification (HackerX)</strong>, <strong>Cisco</strong> badges and ongoing training in the
+      <strong>Hackers do Bem</strong> program (Brazilian Ministry of Science and Technology / RNP). 6+ years of work experience in customer service and leadership (assistant manager of a 700+ customers/day
+      operation) and C2 English. Looking for an <strong>internship or junior role</strong> in software development, networking and
+      infrastructure, or information security.
     </p>
+  </section>
+
+  <section class="inteira">
+    <h2>Education</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Technologist Degree in Information &amp; Communication Technology <em>· FAETERJ</em></p>
+        <span class="item-data">Mar 2024 – exp. 2027</span>
+      </div>
+      <p class="item-sub">Undergraduate degree (FAETEC) · 2,420 h · 28 of 31 courses completed · focus on networking, systems and security</p>
+      <ul>
+        <li><strong>Networking:</strong> TCP/IP, OSI model, IPv4/IPv6, structured cabling, routing (RIP, OSPF, BGP), SNMP management,
+          network design, LAN and Wi-Fi; sockets and threads, with a port scanner as a project.</li>
+        <li><strong>Security and auditing:</strong> cryptography, hashing and digital certificates, IDS, firewalls with iptables, malware,
+          computer forensics, buffer overflow and DoS; access control, systems auditing and ITIL v3.</li>
+        <li><strong>Systems and data:</strong> Linux server administration (SSH, DNS, DHCP, Apache, NFS), virtualization and cloud;
+          C, C++ and Java; ER modeling, normalization, SQL, procedures, triggers and query optimization.</li>
+        <li>Academic Council member and President of Atlética Dragões, the student association (May 2024 – present): I represent students
+          before the school board and run events and championships, including the 1st Copa Dragões de Valorant (6 teams), managed through the Hub.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Serratec <em>· Technology Residency: Python, IoT, Artificial Intelligence and Cloud</em></p>
+        <span class="item-data">May 2025 – Jul 2025</span>
+      </div>
+    </div>
   </section>
 
   <section>
@@ -104,18 +134,19 @@
         <p class="item-titulo">Hub Atlética Dragões <em>· Full Stack Developer (own product)</em></p>
         <span class="item-data">2025 – present</span>
       </div>
-      <p class="item-sub">atleticadragoes.com.br · Java 21, Spring Boot 3.5, Spring Security, PostgreSQL 15, Flyway, Docker, Caddy, Oracle Cloud</p>
+      <p class="item-sub">atleticadragoes.com.br · Java 25, Spring Boot 4.1, Spring Security, PostgreSQL 15, Flyway, Docker, Caddy, Linux, Oracle Cloud</p>
       <ul>
         <li>Designed, built and maintain the web platform (PWA) for FAETERJ's IT students, with <strong>80+ active accounts</strong>:
-          grades and pass simulator, class schedule, study content, digital student ID with verifiable QR code, room booking,
-          e-sports tournaments and an AI assistant.</li>
-        <li>Back end with <strong>~290 REST endpoints</strong>, 46 JPA entities and a schema versioned in <strong>46 Flyway migrations</strong>;
-          <strong>1,275 automated tests</strong> (JUnit 5 and Mockito).</li>
+          grades and pass simulator, class schedule, a planner with push notifications, voting on student proposals, digital student ID
+          with verifiable QR code, room booking, e-sports tournaments and an AI assistant.</li>
+        <li>Back end with <strong>~380 REST endpoints</strong>, 64 JPA entities and a schema versioned in <strong>54 Flyway migrations</strong>,
+          each one rehearsed on a copy of the production database; <strong>1,600+ automated tests</strong> (JUnit 5 and Mockito).
+          Upgraded the stack from Spring Boot 3.5 / Java 21 to <strong>Spring Boot 4.1 / Java 25</strong>, comparing the responses of both versions.</li>
         <li>Migrated the infrastructure from AWS EC2 to Oracle Cloud, <strong>cutting the monthly cost from ~R$170 to zero</strong> with about
           2 minutes of downtime; set up CI/CD with GitHub Actions + GHCR and daily backups to Cloudflare R2 with tested restores.</li>
-        <li>Security and privacy: JWT + BCrypt, Google sign-in (OAuth2), default-deny route protection, rate limiting, CSP/HSTS headers,
-          email verification, enumeration-resistant password reset, and user data export and deletion. In my own security reviews
-          I found and fixed a stored XSS and an endpoint that exposed data without authentication.</li>
+        <li>Security and privacy (LGPD, Brazil's GDPR): JWT + BCrypt, OAuth2, default-deny routes, rate limiting, CSP/HSTS, a login that
+          does not enumerate accounts, and user data export and deletion. In my own security reviews I found and fixed a stored XSS
+          and an endpoint that exposed data without authentication.</li>
         <li>Integrated an AI assistant (LLM via Groq) with a deterministic FAQ and a cache that answer the most common questions at no
           AI cost, graceful degradation when the quota runs out and a daily health check of the model.</li>
       </ul>
@@ -168,29 +199,6 @@
   </section>
 
   <section class="inteira">
-    <h2>Education</h2>
-
-    <div class="item">
-      <div class="item-topo">
-        <p class="item-titulo">FAETERJ Petrópolis <em>· Associate degree in Information and Communication Technology</em></p>
-        <span class="item-data">Mar 2024 – ongoing</span>
-      </div>
-      <ul>
-        <li>Academic Council member and President of Atlética Dragões, the student association (May 2024 – present): I represent students
-          before the school board and run events and championships, including the 1st Copa Dragões de Valorant (6 teams), managed through the Hub.</li>
-      </ul>
-    </div>
-
-    <div class="item">
-      <div class="item-topo">
-        <p class="item-titulo">Serratec <em>· Technology Residency: Python, IoT, Artificial Intelligence and Cloud</em></p>
-        <span class="item-data">May 2025 – Jul 2025</span>
-      </div>
-      <p class="item-sub">Intensive program with hands-on team projects.</p>
-    </div>
-  </section>
-
-  <section class="inteira">
     <h2>Courses and certifications</h2>
     <ul>
       <li><strong>Hackers do Bem (MCTI / RNP)</strong>: national cybersecurity training program, <strong>in progress since Apr 2026</strong>.</li>
@@ -198,10 +206,8 @@
         vulnerability scanning and reporting, sniffing and MITM, password cracking, Wi-Fi WPA/WEP and AI for security.</li>
       <li><strong>Cisco Networking Academy</strong> (Credly badges, Nov 2026): Introduction to Cybersecurity, Digital Safety and Security Awareness,
         and Data Analytics Essentials.</li>
-      <li><strong>Oracle Next Education (Oracle + Alura)</strong>: Beginner Programming Track G8, 70 h (2025): JavaScript logic,
-        responsive HTML/CSS, Git and GitHub.</li>
-      <li><strong>Fundação Bradesco</strong>: Information Technology Security (12 h) and Brazilian Data Protection Law, LGPD (2 h), 2024.</li>
-      <li><strong>Hashtag Treinamentos</strong>: AI Agents Immersion (8 h), 2026.</li>
+      <li><strong>Oracle Next Education (Oracle + Alura)</strong>: Beginner Programming Track G8, 70 h (2025).</li>
+      <li><strong>Fundação Bradesco</strong>: IT Security (12 h) and LGPD (2 h), 2024 · <strong>Hashtag</strong>: AI Agents Immersion (8 h), 2026.</li>
       <li><strong>EF SET English Certificate</strong>: C2 Proficient, 82/100 (2024).</li>
     </ul>
   </section>
@@ -209,12 +215,13 @@
   <section class="inteira">
     <h2>Technical skills</h2>
     <dl class="skills">
-      <dt>Languages</dt><dd>Java, Python, JavaScript, SQL</dd>
+      <dt>Languages</dt><dd>Java, Python, JavaScript, SQL, C, C++</dd>
       <dt>Back end</dt><dd>Spring Boot, Spring Security, REST APIs, JPA/Hibernate, Flyway, JUnit 5, Mockito</dd>
       <dt>Front end</dt><dd>HTML, CSS, JavaScript, React 18, Vite, PWA</dd>
       <dt>Data</dt><dd>PostgreSQL (modeling, indexes, versioned migrations)</dd>
-      <dt>Cloud and DevOps</dt><dd>Oracle Cloud, AWS EC2, Linux, Docker and Docker Compose, Caddy, GitHub Actions (CI/CD), Git, Cloudflare R2</dd>
-      <dt>Security</dt><dd>OWASP Top 10, web pentesting, OSINT, JWT/BCrypt, OAuth2, CSP/HSTS, LGPD</dd>
+      <dt>Networking, Linux</dt><dd>TCP/IP, IPv4/IPv6, routing (RIP, OSPF, BGP), DNS, DHCP, SNMP, TLS, reverse proxy; Linux (SSH, Apache, NFS, iptables)</dd>
+      <dt>Cloud and DevOps</dt><dd>Oracle Cloud, AWS EC2, Docker and Docker Compose, Caddy, GitHub Actions (CI/CD), Git, Cloudflare R2</dd>
+      <dt>Security</dt><dd>OWASP Top 10, web pentesting, OSINT, cryptography, firewalls and IDS, forensics, JWT/BCrypt, OAuth2, CSP/HSTS, LGPD</dd>
       <dt>AI</dt><dd>LLM integration (Groq, Anthropic), RAG, AI-assisted development</dd>
       <dt>Spoken languages</dt><dd>Portuguese (native), English C2 (EF SET 82/100), Italian A1</dd>
     </dl>

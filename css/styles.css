@@ -283,8 +283,8 @@ strong { color: var(--ink); font-weight: 500; }
 .processo p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
 
 /* § 06 stack */
-.grade-stack { display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
-.stack-col { padding: 24px 22px 28px; border-right: 1px solid var(--line); }
+.grade-stack { display: grid; grid-template-columns: repeat(6, 1fr); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+.stack-col { padding: 24px 20px 28px; border-right: 1px solid var(--line); }
 .stack-col:last-child { border-right: 0; }
 .stack-col h3 { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-2); padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
 .stack-col li { font-size: 14px; font-weight: 500; color: var(--ink-2); padding: 7px 0; }
@@ -301,6 +301,35 @@ strong { color: var(--ink); font-weight: 500; }
 .linha-tempo h4 { font-size: 15.5px; font-weight: 500; margin-bottom: 6px; line-height: 1.35; }
 .linha-tempo h4 em { font-family: var(--font-sans); font-style: normal; color: var(--muted); font-size: 14px; }
 .linha-tempo p { font-size: 13.8px; color: var(--muted); line-height: 1.6; }
+/* graduação (FAETERJ): números do curso + grade por área */
+.linha-tempo p a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
+.graduacao { margin-top: 18px; padding: 34px; scroll-margin-top: 90px; }
+.graduacao-cab { display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: end; padding-bottom: 26px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
+.graduacao-rotulo { font-family: var(--font-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-2); margin-bottom: 12px; }
+.graduacao-titulo { font-size: clamp(22px, 2.4vw, 30px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 12px; text-wrap: balance; }
+.graduacao-titulo em { font-family: var(--font-serif); font-style: italic; font-weight: 400; color: var(--brand-2); }
+.graduacao-desc { font-size: 14.5px; color: var(--muted); max-width: 640px; line-height: 1.65; text-wrap: pretty; }
+.graduacao-numeros { display: flex; gap: 30px; margin: 0; }
+.graduacao-numeros div { display: flex; flex-direction: column-reverse; gap: 6px; }
+.graduacao-numeros dd { margin: 0; font-size: 34px; font-weight: 500; letter-spacing: -0.03em; line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.graduacao-numeros dd small { font-size: 16px; color: var(--subtle); margin-left: 2px; letter-spacing: 0; }
+.graduacao-numeros dt { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--subtle); }
+.graduacao-areas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+.graduacao-area h4 { font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--brand-2); margin-bottom: 12px; }
+.graduacao-area li { padding: 11px 0; border-top: 1px solid var(--line); }
+.graduacao-area li b { display: block; font-size: 14px; font-weight: 500; color: var(--ink); margin-bottom: 3px; }
+.graduacao-area li span { display: block; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.graduacao-rodape { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--subtle); }
+@media (max-width: 1020px) {
+  .graduacao-cab { grid-template-columns: 1fr; align-items: start; gap: 24px; }
+  .graduacao-areas { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .graduacao { padding: 24px; }
+  .graduacao-areas { grid-template-columns: 1fr; gap: 22px; }
+  .graduacao-numeros { gap: 22px; }
+  .graduacao-numeros dd { font-size: 28px; }
+}
 .nota-rodape { text-align: center; margin-top: 30px; font-size: 14px; color: var(--muted); }
 .nota-rodape a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
 
