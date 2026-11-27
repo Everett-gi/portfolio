@@ -21,7 +21,7 @@
   /* textos que só existem no JavaScript (a página de certificados usa) */
   var JS_PT = {
     'area.ciber': 'Cibersegurança', 'area.java': 'Java & Back-end', 'area.python-ia': 'Python & IA', 'area.front': 'Front-end',
-    'area.cloud': 'Cloud & DevOps', 'area.redes': 'Redes & Infra', 'area.gestao': 'Gestão & Soft skills', 'area.idiomas': 'Idiomas',
+    'area.dados': 'Dados & Analytics', 'area.cloud': 'Cloud & DevOps', 'area.redes': 'Redes & Infra', 'area.gestao': 'Gestão & Soft skills', 'area.idiomas': 'Idiomas',
     'arch.count': 'exibindo {n} de {total} certificados',
     'card.inspect': 'Ver certificado →', 'card.noImg': 'em andamento',
     'modal.noDetails': 'Detalhes ainda não catalogados para este certificado.',
@@ -154,6 +154,8 @@
     'f2p': 'National cybersecurity training program of the Brazilian Ministry of Science, Technology and Innovation, run by RNP.',
     'f3d': 'Feb 2025 → Mar 2026', 'f3t': 'Ethical Hacking &amp; Cybersecurity <em>· HackerX</em>',
     'f3p': 'Final certification and 17 modules: XSS, SQL injection, vulnerability scanning, sniffing and MITM, passwords, Wi-Fi and AI for security.',
+    'f6t': 'Cisco Networking Academy <em>· Credly badges</em>',
+    'f6p': 'Introduction to Cybersecurity, Digital Safety and Security Awareness, and Data Analytics Essentials.',
     'f4d': 'May 2025 → Jul 2025', 'f4t': 'Technology Residency <em>· Serratec</em>', 'f4p': 'Immersion in Python, IoT, Artificial Intelligence and Cloud, with team projects.',
     'f5t': 'Beginner Programming Track G8 <em>· Oracle ONE + Alura</em>', 'f5p': '70 hours of JavaScript logic, responsive HTML and CSS, Git and GitHub.',
     's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a>.',
@@ -209,10 +211,10 @@
     'cert.loading': 'loading…', 'cert.empty': 'No certificate found. Adjust the filter or the search.',
     'cert.noscript': 'The certificate list needs JavaScript.',
     'farea.todas': 'All', 'farea.ciber': 'Cybersecurity', 'farea.front': 'Front end', 'farea.python-ia': 'Python & AI',
-    'farea.cloud': 'Cloud & DevOps', 'farea.gestao': 'Management & Soft skills', 'farea.idiomas': 'Languages',
+    'farea.dados': 'Data & Analytics', 'farea.cloud': 'Cloud & DevOps', 'farea.gestao': 'Management & Soft skills', 'farea.idiomas': 'Languages',
     'modal.closeA': 'Close', 'modal.close': 'Close', 'modal.noImg': 'Certificate image not attached yet.', 'modal.verify': 'Verify at the source ↗',
     'area.ciber': 'Cybersecurity', 'area.java': 'Java & Back end', 'area.python-ia': 'Python & AI', 'area.front': 'Front end',
-    'area.cloud': 'Cloud & DevOps', 'area.redes': 'Networks & Infra', 'area.gestao': 'Management & Soft skills', 'area.idiomas': 'Languages',
+    'area.dados': 'Data & Analytics', 'area.cloud': 'Cloud & DevOps', 'area.redes': 'Networks & Infra', 'area.gestao': 'Management & Soft skills', 'area.idiomas': 'Languages',
     'arch.count': 'showing {n} of {total} certificates',
     'card.inspect': 'See certificate →', 'card.noImg': 'in progress',
     'modal.noDetails': 'Details not catalogued yet for this certificate.'

@@ -34,6 +34,7 @@
     'java':      'Java & Back-end',
     'python-ia': 'Python & IA',
     'front':     'Front-end',
+    'dados':     'Dados & Analytics',
     'cloud':     'Cloud & DevOps',
     'redes':     'Redes & Infra',
     'gestao':    'Gestão & Soft skills',
@@ -59,6 +60,14 @@
     { titulo: 'Ethical Hacking & Cybersecurity — Certificação Final', emissor: 'HackerX', area: 'ciber', ano: '2026',
       data: '02/03/2026', carga: 'Trilha completa', img: 'img/certificados/hackerx-final.jpg',
       detalhes: { pt: 'Certificação final do programa de Ethical Hacking & Cybersecurity da HackerX, atestando a conclusão de todos os cursos da trilha e a aprovação no teste de conhecimento do domínio. A trilha cobre redes e protocolos (TCP/IP, DNS, HTTP/HTTPS), OSINT, análise de vulnerabilidades, Pentest web (OWASP Top 10) e criptografia. Certificate ID: 0b2e417953aa451.', en: 'Final certification of HackerX\'s Ethical Hacking & Cybersecurity program, attesting completion of every course in the track and passing the domain knowledge test. The track covers networks and protocols (TCP/IP, DNS, HTTP/HTTPS), OSINT, vulnerability analysis, web pentesting (OWASP Top 10) and cryptography. Certificate ID: 0b2e417953aa451.', it: 'Certificazione finale del programma Ethical Hacking & Cybersecurity di HackerX, che attesta il completamento di tutti i corsi del percorso e il superamento del test di conoscenza del dominio. Il percorso copre reti e protocolli (TCP/IP, DNS, HTTP/HTTPS), OSINT, analisi delle vulnerabilità, pentest web (OWASP Top 10) e crittografia. Certificate ID: 0b2e417953aa451.', fr: 'Certification finale du programme Ethical Hacking & Cybersecurity de HackerX, attestant l\'achèvement de tous les cours du parcours et la réussite du test de connaissances du domaine. Le parcours couvre les réseaux et protocoles (TCP/IP, DNS, HTTP/HTTPS), l\'OSINT, l\'analyse de vulnérabilités, le pentest web (OWASP Top 10) et la cryptographie. Certificate ID: 0b2e417953aa451.' }, link: '' },
+
+    { titulo: 'Introdução à Cibersegurança (Introduction to Cybersecurity)', emissor: 'Cisco Networking Academy', area: 'ciber', ano: '2026',
+      data: '27/11/2026', carga: 'Badge Credly', img: 'img/certificados/cisco-intro-cyber.jpg',
+      detalhes: { pt: 'Curso da Cisco Networking Academy sobre os fundamentos da cibersegurança: tipos de ataque e de ameaça, proteção de dados e da privacidade, defesa de organizações e o panorama das carreiras na área. Certificado e badge digital verificável na Credly. Cert ID: 40b1f21f-64a1-484a-850b-d1cc2199da9a.', en: 'Cisco Networking Academy course on cybersecurity fundamentals: types of attacks and threats, protecting data and privacy, defending organizations and the career landscape in the field. Certificate plus a digital badge verifiable on Credly. Cert ID: 40b1f21f-64a1-484a-850b-d1cc2199da9a.' }, link: 'https://www.credly.com/badges/9a4b585c-c796-4095-8321-0893afec0b21' },
+
+    { titulo: 'Sensibilização para a Segurança Digital (Digital Safety and Security Awareness)', emissor: 'Cisco Networking Academy · FAETEC', area: 'ciber', ano: '2026',
+      data: '27/11/2026', carga: 'Badge Credly', img: 'img/certificados/cisco-digital-safety.jpg',
+      detalhes: { pt: 'Curso da Cisco Networking Academy, oferecido pela FAETEC, sobre segurança no dia a dia digital: proteção de dispositivos e contas, senhas e autenticação, privacidade on-line e reconhecimento de golpes e ameaças comuns. Certificado e badge digital verificável na Credly. Cert ID: 516a19d1-1a69-4826-8aa2-45fb2a94f047.', en: 'Cisco Networking Academy course, offered through FAETEC, on everyday digital safety: protecting devices and accounts, passwords and authentication, online privacy and spotting common scams and threats. Certificate plus a digital badge verifiable on Credly. Cert ID: 516a19d1-1a69-4826-8aa2-45fb2a94f047.' }, link: 'https://www.credly.com/badges/ae60eb1c-9af1-40f0-a19b-f97f679538d0' },
 
     { titulo: 'Know the OS — Módulo de Ethical Hacking', emissor: 'HackerX', area: 'ciber', ano: '2025',
       data: '06/02/2025', carga: 'Módulo', img: 'img/certificados/hackerx-know-the-os.jpg',
@@ -219,6 +228,11 @@
     { titulo: 'LinkedIn: como fazer o seu perfil trabalhar para você', emissor: 'Alura · Oracle Next Education', area: 'gestao', ano: '2025',
       data: '17/03/2025', carga: '4h', img: 'img/certificados/alura-linkedin.jpg',
       detalhes: { pt: 'Posicionamento profissional na maior rede corporativa: construção de perfil estratégico, palavras-chave para recrutadores e networking ativo.', en: 'Professional positioning on the largest corporate network: building a strategic profile, keywords for recruiters and active networking.', it: 'Posizionamento professionale sulla più grande rete aziendale: costruzione di un profilo strategico, parole chiave per i recruiter e networking attivo.', fr: 'Positionnement professionnel sur le plus grand réseau professionnel : construction d\'un profil stratégique, mots-clés pour les recruteurs et réseautage actif.' }, link: '' },
+
+    /* ===== DADOS & ANALYTICS ===== */
+    { titulo: 'Fundamentos da Análise de Dados (Data Analytics Essentials)', emissor: 'Cisco Networking Academy · FAETERJ Petrópolis', area: 'dados', ano: '2026',
+      data: '26/11/2026', carga: 'Badge Credly', img: 'img/certificados/cisco-data-analytics.jpg',
+      detalhes: { pt: 'Curso da Cisco Networking Academy, oferecido pela FAETERJ Petrópolis, sobre o ciclo da análise de dados: coleta, limpeza e preparação, análise com planilhas e SQL, visualização e comunicação de resultados para apoiar decisões. Certificado e badge digital verificável na Credly. Cert ID: 4e2b0cd4-76fe-46f5-80eb-8f0cc74181ef.', en: 'Cisco Networking Academy course, offered through FAETERJ Petrópolis, on the data analytics lifecycle: collecting, cleaning and preparing data, analysis with spreadsheets and SQL, visualization and communicating results to support decisions. Certificate plus a digital badge verifiable on Credly. Cert ID: 4e2b0cd4-76fe-46f5-80eb-8f0cc74181ef.' }, link: 'https://www.credly.com/badges/f7285b6d-a295-446b-90e7-a736fe6cf5df' },
 
     /* ===== IDIOMAS ===== */
     { titulo: 'EF SET English Certificate — 82/100 (C2 Proficient)', emissor: 'EF SET', area: 'idiomas', ano: '2024',
