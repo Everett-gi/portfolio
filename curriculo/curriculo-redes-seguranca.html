@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Redes e Cibersegurança · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão focada em redes, infraestrutura e segurança da informação.
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Coluna única e texto real (nada em imagem) para os sistemas de triagem (ATS).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 14mm 15mm 13mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; --fundo:#f6f1ec; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.6pt; line-height: 1.42; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 9pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 9pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+
+  section { margin-bottom: 8.5pt; }
+  section.inteira { break-inside: avoid; }
+  h2 { break-after: avoid; font-size: 8.4pt; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); margin: 0 0 5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 6pt; height: 6pt; background: var(--brand); margin-right: 6pt; vertical-align: 0.5pt; }
+
+  .resumo { margin: 0; text-align: justify; hyphens: auto; }
+  strong { color: var(--ink); font-weight: 600; }
+
+  .destaques { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin-top: 7pt; }
+  .destaques div { background: var(--fundo); border-radius: 5pt; padding: 6pt 8pt 7pt; }
+  .destaques b { display: block; font-size: 13pt; font-weight: 700; color: var(--brand); line-height: 1.1; letter-spacing: -0.01em; }
+  .destaques span { display: block; font-size: 8.2pt; color: var(--ink-2); line-height: 1.3; margin-top: 2pt; }
+
+  .item { margin-bottom: 6pt; break-inside: avoid; }
+  .item.longo { break-inside: auto; }
+  .item.longo li { break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 2pt; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.6pt; }
+  li::marker { color: var(--brand); }
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 2pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 33mm 1fr; column-gap: 8pt; row-gap: 2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  .rodape { font-size: 8.4pt; color: var(--muted); margin-top: 6pt; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 14mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Redes de Computadores · Cibersegurança · Infraestrutura Linux</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span>WhatsApp (24) 98131-2273</span>
+      <span>Ligações (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://github.com/Everett-gi">github.com/Everett-gi</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Estudante na reta final do <strong>Tecnólogo em Tecnologia da Informação e Comunicação (FAETERJ)</strong>, graduação de 2.420 h
+      com ênfase em redes de computadores, sistemas operacionais e segurança da informação. Na prática, <strong>administro um servidor
+      Linux em produção na Oracle Cloud</strong> que hospeda o Hub Atlética Dragões, a plataforma dos alunos de TIC: acesso por SSH com
+      chave, containers Docker, proxy reverso com HTTPS automático, backups com cópia externa e endurecimento (hardening) da aplicação.
+      Tenho a <strong>certificação de Ethical Hacking da HackerX</strong> (17 módulos), badges da <strong>Cisco Networking Academy</strong>
+      e estou na formação <strong>Hackers do Bem (MCTI/RNP)</strong>. Trago 6+ anos de atendimento e liderança, calma para resolver
+      incidentes e inglês C2. Busco <strong>estágio ou vaga júnior</strong> em suporte e infraestrutura, NOC, administração de redes
+      ou segurança da informação (SOC, análise de vulnerabilidades).
+    </p>
+    <div class="destaques">
+      <div><b>28 de 31</b><span>disciplinas da graduação em TIC concluídas</span></div>
+      <div><b>17 módulos</b><span>de Ethical Hacking, com certificação final</span></div>
+      <div><b>R$ 170 → 0</b><span>custo mensal após migrar o servidor da AWS para a Oracle</span></div>
+      <div><b>Inglês C2</b><span>EF SET 82/100, leitura de documentação técnica</span></div>
+    </div>
+  </section>
+
+  <section class="inteira">
+    <h2>Formação acadêmica</h2>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Tecnólogo em Tecnologia da Informação e Comunicação <em>· FAETERJ Petrópolis</em></p>
+        <span class="item-data">mar/2024 – previsão 2027</span>
+      </div>
+      <p class="item-sub">Graduação tecnológica (FAETEC) · 2.420 h · 28 de 31 disciplinas concluídas</p>
+      <ul>
+        <li><strong>Redes de Computadores 1 e 2:</strong> TCP/IP, endereçamento IP, cabeamento estruturado, equipamentos (switch e roteador),
+          roteamento estático e dinâmico (RIP, OSPF, BGP), Fast/Gigabit Ethernet, gerência com SNMP (MIBs, RMON, SNMPv3), projeto e documentação de redes.</li>
+        <li><strong>Comunicação de Dados:</strong> modelo OSI, IPv6 e ICMPv6, TCP e UDP, multiplexação, comutação de circuitos e pacotes, LAN, Wi-Fi e
+          fibra óptica; sockets, threads e programação concorrente, com um scanner de portas como projeto.</li>
+        <li><strong>Segurança da Informação:</strong> tipos de ataque, criptografia simétrica e assimétrica, hash, assinatura e certificados digitais,
+          IDS, firewall com iptables, malware, forense computacional, buffer overflow e negação de serviço (DoS).</li>
+        <li><strong>Segurança e Auditoria de Sistemas:</strong> ciclo de vida e classificação de ativos da informação, segurança física e lógica,
+          controle de acesso, metodologia e ferramentas de auditoria de sistemas e gerenciamento de serviços com ITIL v3.</li>
+        <li><strong>Sistemas Operacionais 1 e 2:</strong> processos, memória e sistemas de arquivos; administração de servidores Linux (usuários e grupos,
+          pacotes DEB/RPM, SSH, DNS, DHCP, Apache, NFS, iptables, logs), virtualização, clusters e computação em nuvem.</li>
+        <li>Também: Organização de Computadores 1 e 2, Banco de Dados 1 e 2, C, C++ e Java. Conselheiro Acadêmico e Presidente da Atlética Dragões.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência prática em infraestrutura e segurança</h2>
+    <div class="item longo">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Administrador do servidor e desenvolvedor (projeto próprio)</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub">atleticadragoes.com.br · Ubuntu Linux, Oracle Cloud, Docker Compose, Caddy, PostgreSQL, GitHub Actions, Cloudflare R2 · 80+ contas ativas</p>
+      <ul>
+        <li>Administro por SSH, com chave,  um servidor Linux (Ubuntu) na Oracle Cloud com três containers (proxy, aplicação e
+          banco). O Caddy faz o proxy reverso com certificado TLS automático (HTTPS) para o domínio próprio, e só ele fica exposto à internet.</li>
+        <li>Migrei o sistema da AWS EC2 para a Oracle Cloud com cerca de 2 minutos de indisponibilidade,
+          <strong>reduzindo o custo mensal de ~R$ 170 para R$ 0</strong>.</li>
+        <li>Escrevi o backup em Bash, agendado no cron: dump diário do PostgreSQL, validação do arquivo (o script falha se o dump
+          vier vazio ou com erro), gravação com permissões restritas (umask 077, pastas 700) e cópia externa no Cloudflare R2 com rclone;
+          retenção de 7 dias local e 30 dias externa, com restauração testada.</li>
+        <li>Fiz o hardening da aplicação: rotas protegidas por padrão (default-deny), JWT + BCrypt, OAuth2, rate limiting, cabeçalhos CSP e HSTS,
+          login que não revela se a conta existe, defesa contra XSS e SQL injection, exportação e exclusão de dados do titular (LGPD).</li>
+        <li>Em varreduras nos meus próprios sistemas, encontrei e corrigi um <strong>XSS armazenado</strong> e uma
+          rota que expunha dados sem autenticação; testes automatizados impedem que a falha volte.</li>
+        <li>Defini a rotação e o prazo de guarda dos logs de acesso (21 dias) e tirei deles matrícula, e-mail e IP em texto claro, com testes
+          que verificam o código-fonte; a política de privacidade descreve cada registro técnico.</li>
+        <li>Publico por CI/CD (GitHub Actions + registro de imagens GHCR) com rollback por versão. Cada mudança de banco
+          é ensaiada antes numa cópia isolada de produção e, depois do deploy, confiro health check, logs sem erro e a integridade dos arquivos por SHA-256.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="inteira">
+    <h2>Certificações em segurança e redes</h2>
+    <ul>
+      <li><strong>Hackers do Bem (MCTI / RNP)</strong>: formação nacional em cibersegurança, <strong>em andamento desde abr/2026</strong>.</li>
+      <li><strong>Ethical Hacking &amp; Cybersecurity, HackerX</strong> (certificação final, mar/2026), 17 módulos: varredura e relatório de
+        vulnerabilidades, sniffing e man-in-the-middle, Wi-Fi WPA/WPA2 e WEP, quebra de senhas, XSS, ataques a bancos de dados (SQL injection),
+        DoS, keyloggers, Android, esteganografia, fraudes com cartões, engenharia social e IA aplicada à segurança.</li>
+      <li><strong>Cisco Networking Academy</strong> (badges Credly, nov/2026): Introdução à Cibersegurança, Sensibilização para a Segurança
+        Digital e Fundamentos da Análise de Dados.</li>
+      <li><strong>Fundação Bradesco</strong>: Segurança em Tecnologia da Informação (12 h) e LGPD (2 h), 2024.</li>
+      <li><strong>Academia Estapar</strong>: trilha de conscientização em cibersegurança (engenharia social, phishing, malware e ameaças internas), 2026.</li>
+    </ul>
+  </section>
+
+  <section class="inteira">
+    <h2>Competências técnicas</h2>
+    <dl class="skills">
+      <dt>Redes</dt><dd>TCP/IP, modelo OSI, IPv4/IPv6, roteamento (RIP, OSPF, BGP), DNS, DHCP, SNMP, TLS/HTTPS, proxy reverso, cabeamento estruturado, LAN e Wi-Fi</dd>
+      <dt>Sistemas</dt><dd>Linux Ubuntu (SSH, usuários, pacotes, serviços, cron, logs), Windows, Docker e Docker Compose, Oracle Cloud, AWS EC2</dd>
+      <dt>Segurança defensiva</dt><dd>Hardening, firewall (iptables) e IDS, criptografia e certificados digitais, backup e recuperação, controle de acesso, LGPD, CSP/HSTS, JWT/BCrypt, OAuth2</dd>
+      <dt>Segurança ofensiva</dt><dd>OWASP Top 10, pentest web (XSS, SQL injection), varredura de vulnerabilidades, sniffing e MITM, auditoria de Wi-Fi, quebra de senhas, OSINT</dd>
+      <dt>Gestão</dt><dd>Auditoria de sistemas, classificação de ativos, ITIL v3, documentação de redes e de incidentes</dd>
+      <dt>Programação</dt><dd>Bash, Python, Java, C, SQL (PostgreSQL); sockets e threads</dd>
+      <dt>Idiomas</dt><dd>Português (nativo), Inglês C2 (EF SET 82/100), Italiano A1</dd>
+    </dl>
+  </section>
+
+  <section class="inteira">
+    <h2>Experiência profissional</h2>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Estapar <em>· Controlador de Estacionamento · Petrópolis, RJ</em></p>
+        <span class="item-data">nov/2025 – atual</span>
+      </div>
+      <ul>
+        <li>Opero sistemas de controle de acesso e monitoramento de fluxo em local de grande circulação, tratando ocorrências em tempo real
+          conforme os protocolos de segurança.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li>Liderei a operação de uma unidade com <strong>700+ clientes por dia</strong>: escala da equipe, priorização sob pressão e resolução de
+          problemas no turno. Promovido após atuar como Atendente (ago/2018 – dez/2020).</li>
+      </ul>
+    </div>
+    <ul class="compacto">
+      <li><span><b>Odonto Company</b> · Recepcionista · Petrópolis, RJ: atendimento e agendamentos.</span><span class="item-data">mar/2025 – jul/2025</span></li>
+      <li><span><b>CIEE</b> · Jovem Aprendiz · Petrópolis, RJ: atendimento e rotinas administrativas.</span><span class="item-data">jun/2024 – mar/2025</span></li>
+    </ul>
+    <p class="rodape">Disponível para atuação presencial, híbrida ou remota. Lista completa de certificados em portfolio-ten-livid-56.vercel.app/certificados</p>
+  </section>
+
+</main>
+</body>
+</html>
