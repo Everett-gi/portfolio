@@ -60,7 +60,7 @@
     's1.quote': "I don't just want to write code. I want to ship things people actually use.",
     's1.cardAria': 'Quick profile',
     's1.k1': 'Goal', 's1.v1': 'Internship or Junior Dev', 's1.k2': 'Location', 's1.k3': 'Work model', 's1.v3': 'On-site · Hybrid · Remote',
-    's1.k4': 'Education', 's1.v4': 'ICT technologist · FAETERJ (2027)', 's1.k5': 'Main stack', 's1.k6': 'Languages', 's1.v6': 'Portuguese native · English C2',
+    's1.k4': 'Education', 's1.v4': 'ICT technologist · FAETERJ (2027)', 's1.k5': 'Main stack', 's1.k6': 'Languages', 's1.v6': 'Portuguese native · Advanced English',
     's1.v7': 'Available for interviews', 's1.whats': 'Chat on WhatsApp',
     's1.whatsHref': 'https://wa.me/5524981312273?text=Hi%2C%20Gildean!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk.',
     'm1': 'active accounts in the Hub', 'm2': 'automated tests in the Hub', 'm3': 'IT certificates', 'm4': 'customers a day led',
@@ -78,7 +78,7 @@
     's2.c2a': 'Real production experience: deploys, backups, monitoring and incident fixes',
     's2.c2b': 'Attention to security and privacy from the first commit',
     's2.c2c': 'Clear communication, from years of customer service and team leadership',
-    's2.c2d': 'C2 English for documentation, meetings and international teams',
+    's2.c2d': 'Advanced English for reading documentation and talking with international teams',
 
     /* § 03 */
     's3.label': 'What I can do',
@@ -192,7 +192,7 @@
     'c1s': 'In progress', 'c1t': 'Cybersecurity Training', 'c1d': 'since Apr 2026',
     'c2s': 'Final certification', 'c2e': 'HackerX · 17 modules', 'c2d': 'Mar 2026',
     'c3s': '70 hours', 'c3t': 'Beginner Programming Track G8', 'c3d': 'Mar 2025',
-    'c4s': 'C2 Proficient', 'c4t': 'English · EF SET 82/100', 'c4d': 'Apr 2024',
+    'c4s': 'Reading and listening', 'c4t': 'English · EF SET 82/100', 'c4d': 'Apr 2024',
     's8.cta': 'See all 40+ certificates',
 
     /* § 09 */
@@ -211,7 +211,7 @@
     'q5': 'How do you use AI in development?',
     'a5': 'As a productivity tool, always with review, tests and validation before deploying. I also integrate LLMs into products: the Hub’s assistant answers students’ questions at a controlled cost.',
     'q6': 'What is your English level?',
-    'a6': 'C2 (Proficient) on the EF SET, scoring 82/100. I read technical documentation, write and speak fluently.',
+    'a6': 'Advanced. My reading and comprehension are advanced, with a score of 82/100 on the EF SET (a reading and listening test), and my speaking is advanced too. I read technical documentation in English every day.',
 
     /* contato */
     'ct.label': "Let's talk",
