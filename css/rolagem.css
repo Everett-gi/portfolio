@@ -253,3 +253,52 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
   .js .terminal-corpo { clip-path: none; }
 }
 .projetos-preso > .container { width: 100%; }
+
+/* ============================================================
+   TRAJETÓRIA · linhas do tempo com ponto que desce
+   ============================================================ */
+.tempo-blocos { display: grid; gap: 72px; margin-bottom: 56px; }
+.tempo-titulo { font-size: clamp(22px, 2.4vw, 30px); font-weight: 500; letter-spacing: -0.02em; margin-bottom: 28px; }
+.tempo { position: relative; padding-left: 44px; }
+.tempo-linha { position: absolute; left: 9px; top: 6px; bottom: 6px; width: 2px; background: var(--line-2); border-radius: 2px; }
+.tempo-cheio { position: absolute; inset: 0; background: linear-gradient(var(--brand), var(--brand-2)); transform-origin: 50% 0; transform: scaleY(0); will-change: transform; }
+.tempo-ponto {
+  position: absolute; left: 50%; top: 0; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%;
+  background: var(--brand-2); box-shadow: 0 0 0 5px rgba(255, 106, 77, .18), 0 0 24px rgba(255, 106, 77, .6); will-change: transform;
+}
+.tempo ol { display: grid; }
+.tempo li {
+  display: grid; grid-template-columns: minmax(0, 1.15fr) 170px minmax(0, 1.4fr); grid-template-areas: "titulo data desc";
+  gap: 8px 32px; padding: 26px 0; border-bottom: 1px solid var(--line);
+}
+.tempo li:first-child { padding-top: 0; }
+.tempo li:last-child { border-bottom: 0; }
+.tempo li h4 { grid-area: titulo; font-size: clamp(17px, 1.6vw, 21px); font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; }
+.tempo li h4 em { display: block; margin-top: 4px; font-family: var(--font-sans); font-style: normal; font-weight: 400; font-size: 14px; color: var(--brand-2); }
+.tempo .lt-data { grid-area: data; margin: 3px 0 0; font-family: var(--font-mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+.tempo li p { grid-area: desc; font-size: 14.5px; color: var(--muted); line-height: 1.65; }
+.tempo li p a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
+.js .tempo li { opacity: .38; transition: opacity .5s ease; }
+.js .tempo li.ativo { opacity: 1; }
+
+@media (max-width: 860px) {
+  .tempo { padding-left: 34px; }
+  .tempo-linha { left: 6px; }
+  .tempo li { grid-template-columns: 1fr; grid-template-areas: "data" "titulo" "desc"; gap: 6px; }
+}
+
+/* ============================================================
+   PROCESSO · linha que se preenche e passos que acendem
+   ============================================================ */
+.processo { position: relative; }
+.processo::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px; z-index: 1;
+  background: linear-gradient(90deg, var(--brand), var(--brand-2)); transform-origin: 0 50%; transform: scaleX(var(--q, 0));
+}
+html:not(.js) .processo::before { display: none; }
+.js .processo li { transition: background-color .5s ease; }
+.js .processo li .processo-num { color: var(--subtle); transition: color .5s ease; }
+.js .processo li h3, .js .processo li p { opacity: .5; transition: opacity .5s ease; }
+.js .processo li.aceso { background: rgba(255, 106, 77, .04); }
+.js .processo li.aceso .processo-num { color: var(--brand-2); }
+.js .processo li.aceso h3, .js .processo li.aceso p { opacity: 1; }

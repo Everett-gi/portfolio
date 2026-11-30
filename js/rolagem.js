@@ -278,4 +278,40 @@
     });
     medir();
   }
+
+  /* ---------- trajetória: a linha se preenche e o ponto desce junto com a rolagem ---------- */
+  document.querySelectorAll('.tempo').forEach(function (tempo) {
+    var cheio = tempo.querySelector('.tempo-cheio');
+    var ponto = tempo.querySelector('.tempo-ponto');
+    var linha = tempo.querySelector('.tempo-linha');
+    var itens = Array.prototype.slice.call(tempo.querySelectorAll('ol > li'));
+    var topo = 0, alt = 1, altLinha = 0, offsets = [];
+    R.aoMedir.push(function () {
+      topo = tempo.getBoundingClientRect().top + window.scrollY;
+      alt = tempo.offsetHeight || 1;
+      altLinha = linha ? linha.offsetHeight : alt;
+      offsets = itens.map(function (li) { return li.offsetTop; });
+    });
+    registrar(tempo, 'vista', function () {
+      var q = R.reduzido ? 1 : clamp((window.scrollY + window.innerHeight * 0.6 - topo) / alt, 0, 1);
+      if (cheio) cheio.style.transform = 'scaleY(' + q.toFixed(4) + ')';
+      if (ponto) ponto.style.transform = 'translate3d(0,' + (q * altLinha).toFixed(1) + 'px,0)';
+      for (var i = 0; i < itens.length; i++) itens[i].classList.toggle('ativo', offsets[i] <= q * alt + 1 && q > 0);
+    });
+  });
+
+  /* ---------- processo: a linha corre e cada passo acende quando ela chega ---------- */
+  var processo = document.querySelector('ol.processo');
+  if (processo) {
+    var passos = Array.prototype.slice.call(processo.children);
+    var topoProc = 0;
+    R.aoMedir.push(function () { topoProc = processo.getBoundingClientRect().top + window.scrollY; });
+    registrar(processo, 'vista', function () {
+      var q = R.reduzido ? 1 : clamp((window.scrollY + window.innerHeight * 0.8 - topoProc) / (window.innerHeight * 0.5), 0, 1);
+      processo.style.setProperty('--q', q.toFixed(4));
+      var n = passos.length - 1;
+      for (var i = 0; i < passos.length; i++) passos[i].classList.toggle('aceso', q > 0 && q >= i / n - 0.001);
+    });
+  }
+  medir();
 })();
