@@ -43,6 +43,8 @@
     'hero.local': 'Petrópolis · RJ, Brazil · on-site, hybrid or remote',
     'hero.tagL': 'Internship · Junior dev · Security',
     'hero.stack': 'java · spring boot · networking · security',
+    'hero.nomeSr': 'Gildean Monteiro, full stack developer',
+    'mob.aria': 'Contact shortcuts',
     'hero.h1': 'Full Stack Developer who builds, <em>secures</em> and keeps real systems running.',
     'hero.bio': 'Finishing a <strong>technologist degree in ICT at FAETERJ</strong>, grounded in networking and security, and owner of <strong>Hub Atlética Dragões</strong>, a production platform built with Java 25, Spring Boot, PostgreSQL and <strong>1,600+ automated tests</strong>. Certified in <strong>Ethical Hacking</strong> and training in the <strong>Hackers do Bem</strong> program. Looking for an internship or junior role to add value to a team and learn fast.',
     'hero.cta1': 'Download resume (PDF)', 'hero.cvHref': 'curriculo/Gildean_Monteiro_Resume_EN.pdf',

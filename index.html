@@ -79,7 +79,8 @@
 
       <div class="hero-palco">
         <p class="hero-stack" data-i18n="hero.stack">java · spring boot · redes · segurança</p>
-        <h1 class="nome-gigante" aria-label="Gildean Monteiro">
+        <h1 class="nome-gigante">
+          <span class="sr-only" data-i18n="hero.nomeSr">Gildean Monteiro, desenvolvedor full stack</span>
           <span class="nome-a" aria-hidden="true">Gildean</span>
           <span class="nome-b" aria-hidden="true">Monteiro</span>
         </h1>
@@ -394,7 +395,7 @@
 
         <div class="terminal" role="img" aria-label="Terminal com o estado do Hub em produção" data-i18n-al="hub.termAria">
           <div class="terminal-barra"><i></i><i></i><i></i><span>ubuntu@oracle-sp: ~/hub-atletica</span></div>
-<pre class="terminal-corpo"><span class="t-prompt">$</span> curl -s atleticadragoes.com.br/api/health
+<pre class="terminal-corpo" tabindex="0"><span class="t-prompt">$</span> curl -s atleticadragoes.com.br/api/health
 <span class="t-out">{ "status": "<b>UP</b>", "banco": "<b>UP</b>",
   "draco": { "estado": "<b>ok</b>" }, "email": { "estado": "<b>ok</b>" } }</span>
 
@@ -710,10 +711,10 @@ postgres:     Up (<b>healthy</b>)</span>
 </footer>
 
 <!-- CTA fixo no celular -->
-<div class="cta-movel">
+<aside class="cta-movel" aria-label="Atalhos de contato" data-i18n-al="mob.aria">
   <a class="btn btn-whats" href="https://wa.me/5524981312273" target="_blank" rel="noopener" data-i18n="mob.whats">WhatsApp</a>
   <a class="btn btn-ghost" href="curriculo/Gildean_Monteiro_Curriculo.pdf" download data-i18n-href="hero.cvHref" data-i18n="mob.cv">Currículo</a>
-</div>
+</aside>
 
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>

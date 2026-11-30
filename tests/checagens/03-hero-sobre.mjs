@@ -3,7 +3,7 @@ import { checagem, ferramentas as f } from '../nucleo.mjs';
 checagem('hero-nome', async () => {
   const page = await f.abrir('/');
   const label = await page.evaluate(() => document.querySelector('h1')?.getAttribute('aria-label'));
-  f.afirmar(label === 'Gildean Monteiro', `aria-label do h1: ${label}`);
+  f.afirmar(label === null, 'h1 não deveria depender de aria-label');
   const h = await page.evaluate(() => document.getElementById('inicio').offsetHeight);
   await f.rolarPara(page, h * 0.9);
   const op = await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('.nome-a')).opacity));

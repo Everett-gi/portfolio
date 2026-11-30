@@ -258,29 +258,63 @@
     };
     var livre = function () { return R.movel || R.reduzido; };
 
+    // Onde a pessoa estava no carrossel, anotado só durante a rolagem normal (não no meio
+    // de um redimensionamento), para voltar ao mesmo ponto quando o modo muda
+    var eraLivre = null, altPalco = 0, redimensionando = false, fimRedim = null;
+    var lugar = { dentro: false, frac: 0 };
+    var anotar = function (frac) {
+      if (redimensionando) return;
+      var meio = window.scrollY + window.innerHeight * 0.5;
+      lugar.dentro = meio >= topoPalco && meio < topoPalco + altPalco;
+      lugar.frac = frac;
+    };
+    window.addEventListener('resize', function () {
+      redimensionando = true;
+      clearTimeout(fimRedim);
+      fimRedim = setTimeout(function () { redimensionando = false; }, 400);
+    });
+
     R.aoMedir.push(function () {
-      secProj.classList.toggle('projetos-livre', livre());
+      var agora = livre(), mudou = eraLivre !== null && eraLivre !== agora;
+      secProj.classList.toggle('projetos-livre', agora);
       larguraJanela = janela.clientWidth;
       posCards = cardsProj.map(function (li) { return [li.offsetLeft, li.offsetWidth]; });
-      if (livre()) { palco.style.height = ''; trilho.style.transform = ''; return; }
-      var ultimo = cardsProj[cardsProj.length - 1];
-      var borda = parseFloat(getComputedStyle(trilho).paddingLeft) || 0;
-      desloc = Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + borda - janela.clientWidth);
-      palco.style.height = (desloc + window.innerHeight) + 'px';
+      if (agora) {
+        palco.style.height = '';
+        trilho.style.transform = '';
+      } else {
+        var ultimo = cardsProj[cardsProj.length - 1];
+        var borda = parseFloat(getComputedStyle(trilho).paddingLeft) || 0;
+        desloc = Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + borda - janela.clientWidth);
+        var altura = (desloc + window.innerHeight) + 'px';
+        if (palco.style.height !== altura) palco.style.height = altura;
+      }
       topoPalco = palco.getBoundingClientRect().top + window.scrollY;
+      altPalco = palco.offsetHeight;
+      eraLivre = agora;
+      if (!mudou || !lugar.dentro) return;
+      if (agora) {
+        janela.scrollLeft = lugar.frac * (janela.scrollWidth - janela.clientWidth);
+        window.scrollTo({ top: topoPalco, behavior: 'instant' });
+      } else {
+        window.scrollTo({ top: topoPalco + lugar.frac * (altPalco - window.innerHeight), behavior: 'instant' });
+      }
     });
 
     registrar(palco, 'preso', function (p) {
-      if (livre()) return;
+      if (livre()) { anotar(lugar.frac); return; }
       trilho.style.transform = 'translate3d(' + (-p * desloc).toFixed(1) + 'px,0,0)';
       mostrarAtual(p, p * desloc);
+      anotar(p);
     });
 
     // No modo livre o contador acompanha o deslize do trilho
     janela.addEventListener('scroll', function () {
       if (!livre()) return;
       var max = janela.scrollWidth - janela.clientWidth;
-      mostrarAtual(max > 0 ? Math.min(1, janela.scrollLeft / max) : 0, janela.scrollLeft);
+      var frac = max > 0 ? Math.min(1, janela.scrollLeft / max) : 0;
+      mostrarAtual(frac, janela.scrollLeft);
+      anotar(frac);
     }, { passive: true });
 
     // Foco por teclado num card: rola a página até ele aparecer

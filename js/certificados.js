@@ -307,7 +307,7 @@
 
   /* ---------- monta um card (DOM API + textContent: à prova de XSS) ---------- */
   function montarCard(cred, indice, ordem) {
-    var card = document.createElement('article');
+    var card = document.createElement('div');
     card.className = 'acred';
     card.setAttribute('role', 'button');
     card.setAttribute('tabindex', '0');
@@ -345,7 +345,8 @@
     topo.appendChild(num);
     topo.appendChild(area);
 
-    var titulo = document.createElement('h3');
+    var titulo = document.createElement('p');
+    titulo.className = 'acred-titulo';
     titulo.textContent = cred.titulo;
 
     var emissor = document.createElement('p');
