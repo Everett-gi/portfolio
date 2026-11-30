@@ -1,0 +1,6 @@
+/* ============================================================
+   Portfólio · camada "viva na rolagem"
+   Tudo que anima fica sob html.js e é anulado com
+   prefers-reduced-motion. O progresso de cada bloco chega do
+   js/rolagem.js pela variável --p (0 a 1).
+   ============================================================ */
