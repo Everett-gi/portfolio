@@ -135,9 +135,11 @@
   <section class="faixa-inst" aria-labelledby="instTitulo">
     <div class="container">
       <p class="faixa-rotulo" id="instTitulo" data-i18n="inst.label">Formação e certificações por</p>
-      <ul class="faixa-lista">
+      <div class="faixa-janela">
+      <ul class="faixa-lista" data-loop>
         <li>FAETERJ</li><li>Serratec</li><li>Hackers do Bem</li><li>HackerX</li><li>Cisco Networking Academy</li><li>Oracle ONE</li><li>Alura</li><li>Fundação Bradesco</li><li>EF SET</li>
       </ul>
+      </div>
     </div>
   </section>
 
@@ -631,6 +633,7 @@ postgres:     Up (<b>healthy</b>)</span>
   <!-- ============ CONTATO ============ -->
   <section id="contato" class="secao">
     <div class="container">
+      <p class="contato-gigante reveal" aria-hidden="true"><span data-i18n="ct.big">Vamos <em>conversar</em></span></p>
       <div class="contato-cartao reveal">
         <div class="contato-texto">
           <p class="contato-rotulo"><span class="quadrado"></span><span data-i18n="ct.label">Vamos conversar</span></p>

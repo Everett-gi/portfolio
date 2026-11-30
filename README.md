@@ -6,6 +6,10 @@ Portfólio pessoal de Gildean Monteiro do Nascimento, desenvolvedor full stack j
 
 **Design:** fundo escuro quente, coral de destaque, títulos em Geist com uma palavra em Instrument Serif itálico e rótulos em JetBrains Mono, com seções numeradas (§ 01, § 02…). Inspirado no layout de thainanprado.com.br; todo o conteúdo é meu.
 
+**Rolagem viva:** o site reage à rolagem: o nome gigante se abre no topo, o manifesto do Sobre acende palavra por palavra, as habilidades viram sanfona com uma tela de código, os projetos passam num carrossel horizontal, as linhas do tempo se preenchem com um ponto que desce e a troca de idioma passa por uma cortina. A coreografia foi inspirada no portfólio do [JhotaDev](https://github.com/JhotaDev/portfolio); o código é próprio, sem bibliotecas. Quem usa "reduzir movimento" no sistema vê tudo pronto, sem nada preso na tela, e sem JavaScript o conteúdo inteiro continua aparecendo.
+
+**Ícones de tecnologia:** [Devicon](https://github.com/devicons/devicon) (licença MIT), hospedados em `img/tech/`; os que não existem lá foram desenhados à mão no mesmo diretório.
+
 ## Estrutura
 
 ```
@@ -13,12 +17,15 @@ portfolio/
 ├── index.html               # página principal (hero + § 01 a § 09 + contato)
 ├── certificados.html        # arquivo completo de certificados, com filtro, busca e modal
 ├── css/styles.css           # identidade visual (tokens em :root, no topo)
+├── css/rolagem.css          # tudo que é animado pela rolagem (hero, manifesto, sanfona, carrossel, linhas do tempo, ícones, cortina)
 ├── js/
 │   ├── i18n.js              # português (no HTML) + dicionário em inglês
-│   ├── main.js              # animações, números, menu ativo, foto opcional, formulário → WhatsApp
+│   ├── main.js              # revelações, números, menu ativo, foto opcional, sanfona, terminal, formulário → WhatsApp
+│   ├── rolagem.js           # motor de rolagem: progresso de cada bloco (--p), hero, manifesto, carrossel, linhas do tempo
 │   └── certificados.js      # dados dos certificados + filtros + busca + modal
 ├── img/
 │   ├── og-image.png         # imagem de pré-visualização (LinkedIn, WhatsApp)
+│   ├── tech/                # ícones das tecnologias (SVG)
 │   └── certificados/        # imagens dos certificados
 ├── curriculo/
 │   ├── curriculo.html       # fonte do currículo em português
@@ -26,6 +33,8 @@ portfolio/
 │   ├── gerar-pdf.js         # gera os dois PDFs a partir dos HTMLs
 │   ├── Gildean_Monteiro_Curriculo.pdf
 │   └── Gildean_Monteiro_Resume_EN.pdf
+├── tests/                   # provas no navegador (Playwright): node tests/verifica.mjs
+├── docs/                    # design e plano da rolagem viva (fora do deploy)
 └── vercel.json              # cleanUrls + cabeçalhos de segurança
 ```
 
@@ -53,10 +62,23 @@ Para mudar um texto: edite o português no HTML e a mesma chave no bloco `EN` de
 | **Colocar sua foto**        | salve em `img/perfil.jpg` (3:4, ~800×1066) e preencha `data-foto="img/perfil.jpg"` no `<div class="retrato">` do `index.html`. Sem foto, aparece o monograma. |
 | Cores                       | `css/styles.css` → bloco `:root` |
 | Números da seção Sobre      | `index.html` → atributos `data-contar` |
-| Projetos                    | `index.html` → § 04, cards `<article class="projeto">` |
+| Projetos                    | `index.html` → § 04, cada `<li>` do `.projetos-trilho` é um card do carrossel (a ordem do HTML é a ordem na tela; o contador se ajusta sozinho) |
+| Manifesto do Sobre          | `index.html` → `.manifesto-texto` (PT) e `s1.manifesto` em `js/i18n.js` (EN); `<strong>` fica em coral |
+| Habilidades (sanfona)       | `index.html` → § 03, `<article class="hab">` com título, descrição e `<ul class="tags">` |
+| Ícones da stack             | `img/tech/<nome>.svg` + o `<img>` no § 06 do `index.html` |
 | Certificados                | `js/certificados.js` → array `CREDENCIAIS` (a imagem vai em `img/certificados/`) |
 | Perguntas do FAQ            | `index.html` → § 09, blocos `<details>` |
 | Número do WhatsApp          | `js/main.js` → constante `WHATSAPP`, os links `wa.me` do `index.html` e `s1.whatsHref` em `js/i18n.js` (hoje: WhatsApp (24) 98131-2273, ligações (11) 98295-3630) |
+
+## Provas
+
+```bash
+node tests/verifica.mjs              # todas as checagens
+node tests/verifica.mjs --so=nome    # uma só
+node tests/verifica.mjs --fotos      # também salva capturas em tests/saida/
+```
+
+As checagens ficam em `tests/checagens/` (rolagem horizontal, erros de console, i18n completo, sem travessão, sem JS, modo reduzido, carrossel, sanfona, linhas do tempo, cortina, página de certificados).
 
 ## Currículo em PDF
 

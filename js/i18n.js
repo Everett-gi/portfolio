@@ -54,6 +54,7 @@
 
     /* § 01 */
     's1.label': 'Who will join your team',
+    'ct.big': "Let's <em>talk</em>",
     's1.manifesto': 'I learn by building. I keep <strong>Hub Atlética Dragões</strong> running, used by more than 80 students, with Java, Spring Boot and PostgreSQL. I come from <strong>networking and security</strong>, so I protect every route from the very first commit. Before IT, I led an operation serving 700 customers a day. Now I want to <strong>join your team</strong> and ship things people actually use.',
     's1.lead': "I'm <strong>Gildean Monteiro</strong>, a full stack developer in training who <em>learns by building</em> and keeps what he builds running.",
     's1.p1': "I'm in the final stretch of a <strong>technologist degree in Information and Communication Technology at FAETERJ</strong>, a 2,420-hour program centered on computer networks, operating systems and information security, and I own <strong>Hub Atlética Dragões</strong>, the platform IT students use for grades, class schedules, study content, a digital student ID, room booking and e-sports championships. I model the database, write the back end, build the interface, configure the server and ship it.",
@@ -332,7 +333,31 @@
   }
 
   var botao = document.getElementById('trocaIdioma');
-  if (botao) botao.addEventListener('click', function () { definir(atual === 'pt' ? 'en' : 'pt'); });
+  // Troca com cortina: um painel sobe com a sigla, os textos trocam por trás e ele sai por cima
+  var cortina = null, trocando = false;
+  function trocarComCortina(lang) {
+    var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduzido || !document.body) { definir(lang); return; }
+    if (trocando) return;
+    trocando = true;
+    if (!cortina) {
+      cortina = document.createElement('div');
+      cortina.className = 'cortina';
+      cortina.setAttribute('aria-hidden', 'true');
+      cortina.appendChild(document.createElement('span'));
+      document.body.appendChild(cortina);
+    }
+    cortina.firstChild.textContent = lang.toUpperCase();
+    void cortina.offsetWidth;
+    cortina.classList.add('cortina-sobe');
+    setTimeout(function () {
+      definir(lang);
+      cortina.classList.remove('cortina-sobe');
+      cortina.classList.add('cortina-sai');
+      setTimeout(function () { cortina.classList.remove('cortina-sai'); trocando = false; }, 460);
+    }, 400);
+  }
+  if (botao) botao.addEventListener('click', function () { trocarComCortina(atual === 'pt' ? 'en' : 'pt'); });
 
   window.i18n = {
     t: t,

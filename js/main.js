@@ -78,15 +78,15 @@
     secoes.forEach(function (s) { obsNav.observe(s); });
   }
 
-  /* ---------- faixa de tecnologias: duplica para o loop ---------- */
-  var trilho = document.getElementById('marquee');
-  if (trilho) {
+  /* ---------- faixas em loop (tecnologias e instituições): duplica os itens ---------- */
+  document.querySelectorAll('#marquee, [data-loop]').forEach(function (trilho) {
     Array.prototype.slice.call(trilho.children).forEach(function (item) {
       var copia = item.cloneNode(true);
       copia.setAttribute('aria-hidden', 'true');
+      copia.removeAttribute('data-i18n');
       trilho.appendChild(copia);
     });
-  }
+  });
 
   /* ---------- foto opcional (data-foto no .retrato) ---------- */
   var retrato = document.querySelector('.retrato[data-foto]');

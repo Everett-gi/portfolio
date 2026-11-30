@@ -313,5 +313,15 @@
       for (var i = 0; i < passos.length; i++) passos[i].classList.toggle('aceso', q > 0 && q >= i / n - 0.001);
     });
   }
+  /* ---------- contato: o título gigante desliza de leve com a rolagem ---------- */
+  var gigante = document.querySelector('.contato-gigante');
+  if (gigante && gigante.firstElementChild) {
+    var miolo = gigante.firstElementChild;
+    registrar(gigante, 'vista', function (p) {
+      if (R.reduzido) return;
+      miolo.style.transform = 'translate3d(' + ((0.5 - p) * 10).toFixed(2) + 'vw,0,0)';
+    });
+  }
+
   medir();
 })();

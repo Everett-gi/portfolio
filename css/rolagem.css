@@ -19,7 +19,7 @@
 .mascara { display: block; overflow: hidden; padding-bottom: .1em; margin-bottom: -.1em; }
 .mascara > span { display: block; }
 .js .titulo .mascara > span { transform: translateY(110%); transition: transform .9s var(--ease-out); }
-.js .titulo.visivel .mascara > span { transform: none; }
+.js .titulo.visivel .mascara > span, .js .visivel .titulo:not(.reveal) .mascara > span { transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .js .titulo .mascara > span { transform: none; }
@@ -330,3 +330,48 @@ html:not(.js) .processo::before { display: none; }
 @media (max-width: 1020px) { .tec-grupos { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .tec-grupos { grid-template-columns: 1fr; gap: 40px; } .tec-grade { grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .js .tec-grupo .tec-grade li { opacity: 1; transform: none; } }
+
+/* ============================================================
+   ACABAMENTO · faixa em loop, certificados, FAQ, contato, cortina
+   ============================================================ */
+.faixa-janela { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.js .faixa-lista[data-loop] { flex-wrap: nowrap; justify-content: flex-start; gap: 0; width: max-content; animation: marquee 42s linear infinite reverse; }
+.js .faixa-lista[data-loop] li { margin-right: 44px; white-space: nowrap; }
+.faixa-janela:hover .faixa-lista { animation-play-state: paused; }
+
+.js .grade-cert .cert.reveal { transition: opacity .7s ease, transform .7s var(--ease-out), border-color .3s ease, box-shadow .3s ease; }
+.js .grade-cert .cert:nth-child(2) { transition-delay: .08s; }
+.js .grade-cert .cert:nth-child(3) { transition-delay: .16s; }
+.js .grade-cert .cert:nth-child(4) { transition-delay: .24s; }
+@media (hover: hover) and (pointer: fine) {
+  .js .grade-cert .cert.reveal.visivel:hover {
+    transform: perspective(900px) rotateX(3deg) rotateY(-4deg) translateY(-4px); transition-delay: 0s;
+    border-color: var(--line-2); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .8), 0 16px 40px -24px rgba(255, 106, 77, .35);
+  }
+}
+
+:root { interpolate-size: allow-keywords; }
+.faq details::details-content { height: 0; overflow: clip; transition: height .35s var(--ease-out), content-visibility .35s allow-discrete; }
+.faq details[open]::details-content { height: auto; }
+.faq details[open] p { animation: fadeUp .45s var(--ease-out) both; }
+
+.contato-gigante {
+  margin: 0 0 40px; font-size: clamp(56px, 12.5vw, 210px); font-weight: 600; line-height: .9; letter-spacing: -0.05em;
+  white-space: nowrap; color: var(--ink);
+}
+.contato-gigante span { display: inline-block; will-change: transform; }
+.contato-gigante em { font-weight: 400; letter-spacing: -0.03em; }
+
+.cortina {
+  position: fixed; inset: 0; z-index: 300; display: grid; place-items: center; pointer-events: none;
+  background: var(--brand); transform: translateY(100%); visibility: hidden;
+}
+.cortina span { font-family: var(--font-serif); font-style: italic; font-size: clamp(80px, 18vw, 240px); color: var(--bg); line-height: 1; }
+.cortina.cortina-sobe { visibility: visible; transform: none; transition: transform .4s var(--ease-in-out); }
+.cortina.cortina-sai { visibility: visible; transform: translateY(-100%); transition: transform .45s var(--ease-in-out); }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .faixa-lista[data-loop] { flex-wrap: wrap; justify-content: center; width: auto; }
+  .js .faixa-lista[data-loop] li[aria-hidden="true"] { display: none; }
+  .faixa-janela { -webkit-mask-image: none; mask-image: none; }
+}
