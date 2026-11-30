@@ -49,9 +49,9 @@
 <nav class="nav" aria-label="Navegação principal" data-i18n-al="nav.aria">
   <a href="#inicio" class="nav-link ativo" data-i18n="nav.inicio">Início</a>
   <a href="#sobre" class="nav-link nav-some" data-i18n="nav.sobre">Sobre</a>
-  <a href="#habilidades" class="nav-link nav-some" data-i18n="nav.habilidades">Habilidades</a>
   <a href="#projetos" class="nav-link nav-some" data-i18n="nav.projetos">Projetos</a>
   <a href="#trajetoria" class="nav-link nav-some" data-i18n="nav.trajetoria">Trajetória</a>
+  <a href="#habilidades" class="nav-link nav-some" data-i18n="nav.habilidades">Habilidades</a>
   <a href="#faq" class="nav-link nav-some" data-i18n="nav.faq">FAQ</a>
   <span class="nav-sep nav-some" aria-hidden="true"></span>
   <button type="button" class="nav-lang" id="trocaIdioma" data-i18n="nav.lang" data-i18n-al="nav.langAria" aria-label="Ver em inglês">EN</button>
@@ -227,79 +227,12 @@
     </div>
   </section>
 
-  <!-- ============ § 03 HABILIDADES ============ -->
-  <section id="habilidades" class="secao secao-alt">
-    <div class="container">
-      <div class="secao-cab reveal"><span class="secao-num">§ 03</span><span class="secao-rotulo" data-i18n="s3.label">O que eu sei fazer</span></div>
-      <h2 class="titulo titulo-misto reveal" data-i18n="s3.mix">O que eu <em>entrego</em> para o <b>seu time</b></h2>
-      <p class="subtitulo reveal" data-i18n="s3.sub">Cada item abaixo já está em uso num sistema em produção. Não é uma lista de tecnologias que eu “sei mexer”.</p>
-
-      <div class="hab-grade">
-        <div class="tela-codigo" aria-hidden="true">
-          <div class="tela-moldura">
-            <div class="tela-barra"><i></i><i></i><i></i><span>~/gildean/habilidades</span></div>
-            <div class="tela-cab"><span class="tela-hab-num">01</span><span class="tela-total">/ 09</span><span class="tela-hab-nome">Back-end Java &amp; Spring Boot</span></div>
-            <div class="tela-linhas"><div class="tela-rolo"></div></div>
-          </div>
-          <div class="tela-pe"></div>
-        </div>
-        <div class="hab-lista reveal">
-          <article class="hab aberto">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="true" aria-controls="hab1"><span class="hab-num">01</span><span class="hab-titulo" data-i18n="h1t">Back-end Java &amp; Spring Boot</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab1"><div><p data-i18n="h1d">APIs REST com Java 25 e Spring Boot 4.1 (migrei do 3.5 comparando as respostas das duas versões): controllers, serviços, JPA/Hibernate e regras de negócio cobertas por testes.</p><ul class="tags"><li>Java 25</li><li>Spring Boot 4.1</li><li>JPA</li><li>Hibernate</li><li>JUnit 5</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab2"><span class="hab-num">02</span><span class="hab-titulo" data-i18n="h2t">APIs &amp; integrações</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab2"><div><p data-i18n="h2d">Integração com LLM (Groq), login Google (OAuth2), e-mail SMTP, armazenamento S3 (Cloudflare R2) e notificações Web Push.</p><ul class="tags"><li>REST</li><li>OAuth2</li><li>SMTP</li><li>S3 / R2</li><li>Web Push</li><li>Groq</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab3"><span class="hab-num">03</span><span class="hab-titulo" data-i18n="h3t">Banco de dados PostgreSQL</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab3"><div><p data-i18n="h3d">Modelagem, índices e constraints, com schema versionado em 54 migrações Flyway, ensaiadas numa cópia do banco antes de ir ao ar.</p><ul class="tags"><li>PostgreSQL</li><li>Flyway</li><li>SQL</li><li>Índices</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab4"><span class="hab-num">04</span><span class="hab-titulo" data-i18n="h4t">Front-end &amp; PWA</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab4"><div><p data-i18n="h4d">Interfaces responsivas em HTML, CSS e JavaScript, PWA instalável, React 18 com Vite e cuidado com acessibilidade (teclado e contraste AA).</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React 18</li><li>Vite</li><li>PWA</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab5"><span class="hab-num">05</span><span class="hab-titulo" data-i18n="h5t">Redes, Linux &amp; Cloud</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab5"><div><p data-i18n="h5d">Servidor Linux na Oracle Cloud administrado por SSH, Caddy como proxy reverso com TLS automático, domínio próprio, Docker Compose e CI/CD com GitHub Actions + GHCR, com rollback por versão.</p><ul class="tags"><li>Linux</li><li>SSH</li><li>Caddy</li><li>Docker</li><li>GitHub Actions</li><li>Oracle Cloud</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab6"><span class="hab-num">06</span><span class="hab-titulo" data-i18n="h6t">Segurança &amp; LGPD</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab6"><div><p data-i18n="h6d">JWT + BCrypt, OAuth2, rotas protegidas por padrão, rate limiting, CSP/HSTS, defesa contra XSS e SQL injection, exportação e exclusão de dados do titular.</p><ul class="tags"><li>JWT</li><li>BCrypt</li><li>CSP</li><li>OWASP Top 10</li><li>LGPD</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab7"><span class="hab-num">07</span><span class="hab-titulo" data-i18n="h7t">Qualidade &amp; testes</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab7"><div><p data-i18n="h7d">1.600+ testes automatizados (JUnit 5 e Mockito) e o hábito de provar que a correção funciona antes de fazer o deploy.</p><ul class="tags"><li>JUnit 5</li><li>Mockito</li><li>CI</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab8"><span class="hab-num">08</span><span class="hab-titulo" data-i18n="h8t">IA aplicada</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab8"><div><p data-i18n="h8d">Assistente com LLM, FAQ determinístico e cache para reduzir custo, degradação controlada quando a cota acaba e noções de RAG.</p><ul class="tags"><li>LLM</li><li>Groq</li><li>RAG</li><li>Cache</li></ul></div></div>
-          </article>
-          <article class="hab">
-            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
-            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab9"><span class="hab-num">09</span><span class="hab-titulo" data-i18n="h9t">Comunicação &amp; liderança</span><span class="chev" aria-hidden="true"></span></button></h3>
-            <div class="hab-corpo" id="hab9"><div><p data-i18n="h9d">Dois anos como subgerente (700+ clientes/dia) e representação estudantil: explicar, negociar prioridades e trabalhar em equipe.</p><ul class="tags"><li data-i18n="h9tag1">Comunicação</li><li data-i18n="h9tag2">Liderança</li><li data-i18n="h9tag3">Atendimento</li></ul></div></div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ § 04 PROJETOS ============ -->
-  <section id="projetos" class="secao">
+  <!-- ============ § 03 PROJETOS ============ -->
+  <section id="projetos" class="secao secao-alt">
     <div class="projetos-palco">
       <div class="projetos-preso">
         <div class="container">
-          <div class="secao-cab reveal"><span class="secao-num">§ 04</span><span class="secao-rotulo" data-i18n="s4.label">Projetos</span></div>
+          <div class="secao-cab reveal"><span class="secao-num">§ 03</span><span class="secao-rotulo" data-i18n="s4.label">Projetos</span></div>
           <div class="projetos-cabeca">
             <div>
               <h2 class="titulo reveal" data-i18n="s4.title">Projetos reais, <em>não só exercícios</em></h2>
@@ -416,10 +349,10 @@ postgres:     Up (<b>healthy</b>)</span>
     </div>
   </section>
 
-  <!-- ============ § 05 PROCESSO ============ -->
-  <section id="processo" class="secao secao-alt">
+  <!-- ============ § 04 PROCESSO ============ -->
+  <section id="processo" class="secao">
     <div class="container">
-      <div class="secao-cab reveal"><span class="secao-num">§ 05</span><span class="secao-rotulo" data-i18n="s5.label">Como eu trabalho</span></div>
+      <div class="secao-cab reveal"><span class="secao-num">§ 04</span><span class="secao-rotulo" data-i18n="s5.label">Como eu trabalho</span></div>
       <h2 class="titulo reveal" data-i18n="s5.title">Um jeito de trabalhar <em>previsível</em>, sem surpresas no deploy</h2>
 
       <ol class="processo reveal">
@@ -432,27 +365,10 @@ postgres:     Up (<b>healthy</b>)</span>
     </div>
   </section>
 
-  <!-- ============ § 06 STACK ============ -->
-  <section id="stack" class="secao">
-    <div class="container">
-      <div class="secao-cab reveal"><span class="secao-num">§ 06</span><span class="secao-rotulo" data-i18n="s6.label">Stack técnica</span></div>
-      <h2 class="titulo reveal" data-i18n="s6.title">Tecnologias que uso <em>em produção</em>, não só no currículo</h2>
-
-      <div class="tec-grupos">
-        <div class="tec-grupo reveal"><h3>Back-end</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/java.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Java 25</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/spring.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Spring Boot 4.1</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/seguranca.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Spring Security</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/hibernate.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JPA / Hibernate</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/junit.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JUnit 5 · Mockito</span></li></ul></div>
-        <div class="tec-grupo reveal"><h3>Front-end</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/javascript.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JavaScript</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/html5.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">HTML &amp; CSS</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/react.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">React 18</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/vite.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Vite</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/pwa.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">PWA</span></li></ul></div>
-        <div class="tec-grupo reveal"><h3 data-i18n="st3">Dados</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/postgresql.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">PostgreSQL</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/migracoes.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Flyway</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/sql.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">SQL</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/neon.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Neon</span></li></ul></div>
-        <div class="tec-grupo reveal"><h3 data-i18n="st6">Redes &amp; Linux</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/ubuntu.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Linux · Ubuntu</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/ssh.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">SSH</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/rede.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">TCP/IP · DNS</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/cadeado.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">TLS · HTTPS</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/proxy.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome" data-i18n="st6p">Proxy reverso</span></li></ul></div>
-        <div class="tec-grupo reveal"><h3>Cloud &amp; DevOps</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/oracle.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Oracle Cloud</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/aws.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">AWS EC2</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/docker.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Docker</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/caddy.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Caddy</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/githubactions.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">GitHub Actions</span></li></ul></div>
-        <div class="tec-grupo reveal"><h3 data-i18n="st5">Segurança &amp; IA</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/owasp.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">OWASP Top 10</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/chave.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JWT · OAuth2</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/lgpd.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">LGPD</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/llm.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">LLMs · Groq</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/python.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Python</span></li></ul></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ § 07 TRAJETÓRIA ============ -->
+  <!-- ============ § 05 TRAJETÓRIA ============ -->
   <section id="trajetoria" class="secao secao-alt">
     <div class="container">
-      <div class="secao-cab reveal"><span class="secao-num">§ 07</span><span class="secao-rotulo" data-i18n="s7.label">Experiência e formação</span></div>
+      <div class="secao-cab reveal"><span class="secao-num">§ 05</span><span class="secao-rotulo" data-i18n="s7.label">Experiência e formação</span></div>
       <h2 class="titulo reveal" data-i18n="s7.title">Uma trajetória <em>construída na prática</em></h2>
       <p class="subtitulo reveal" data-i18n="s7.sub">Tecnologia no estudo e nos projetos; atendimento e liderança no trabalho. As duas coisas aparecem no jeito como eu trabalho.</p>
 
@@ -546,10 +462,10 @@ postgres:     Up (<b>healthy</b>)</span>
     </div>
   </section>
 
-  <!-- ============ § 08 CERTIFICADOS ============ -->
+  <!-- ============ § 06 CERTIFICADOS ============ -->
   <section id="certificados" class="secao">
     <div class="container">
-      <div class="secao-cab reveal"><span class="secao-num">§ 08</span><span class="secao-rotulo" data-i18n="s8.label">Certificados em destaque</span></div>
+      <div class="secao-cab reveal"><span class="secao-num">§ 06</span><span class="secao-rotulo" data-i18n="s8.label">Certificados em destaque</span></div>
       <h2 class="titulo reveal" data-i18n="s8.title">Estudo contínuo, <em>comprovado</em></h2>
 
       <div class="grade-cert">
@@ -588,6 +504,90 @@ postgres:     Up (<b>healthy</b>)</span>
           <span data-i18n="s8.cta">Ver todos os 40+ certificados</span>
           <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></svg>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ § 07 HABILIDADES ============ -->
+  <section id="habilidades" class="secao secao-alt">
+    <div class="container">
+      <div class="secao-cab reveal"><span class="secao-num">§ 07</span><span class="secao-rotulo" data-i18n="s3.label">O que eu sei fazer</span></div>
+      <h2 class="titulo titulo-misto reveal" data-i18n="s3.mix">O que eu <em>entrego</em> para o <b>seu time</b></h2>
+      <p class="subtitulo reveal" data-i18n="s3.sub">Cada item abaixo já está em uso num sistema em produção. Não é uma lista de tecnologias que eu “sei mexer”.</p>
+
+      <div class="hab-grade">
+        <div class="tela-codigo" aria-hidden="true">
+          <div class="tela-moldura">
+            <div class="tela-barra"><i></i><i></i><i></i><span>~/gildean/habilidades</span></div>
+            <div class="tela-cab"><span class="tela-hab-num">01</span><span class="tela-total">/ 09</span><span class="tela-hab-nome">Back-end Java &amp; Spring Boot</span></div>
+            <div class="tela-linhas"><div class="tela-rolo"></div></div>
+          </div>
+          <div class="tela-pe"></div>
+        </div>
+        <div class="hab-lista reveal">
+          <article class="hab aberto">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="true" aria-controls="hab1"><span class="hab-num">01</span><span class="hab-titulo" data-i18n="h1t">Back-end Java &amp; Spring Boot</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab1"><div><p data-i18n="h1d">APIs REST com Java 25 e Spring Boot 4.1 (migrei do 3.5 comparando as respostas das duas versões): controllers, serviços, JPA/Hibernate e regras de negócio cobertas por testes.</p><ul class="tags"><li>Java 25</li><li>Spring Boot 4.1</li><li>JPA</li><li>Hibernate</li><li>JUnit 5</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab2"><span class="hab-num">02</span><span class="hab-titulo" data-i18n="h2t">APIs &amp; integrações</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab2"><div><p data-i18n="h2d">Integração com LLM (Groq), login Google (OAuth2), e-mail SMTP, armazenamento S3 (Cloudflare R2) e notificações Web Push.</p><ul class="tags"><li>REST</li><li>OAuth2</li><li>SMTP</li><li>S3 / R2</li><li>Web Push</li><li>Groq</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab3"><span class="hab-num">03</span><span class="hab-titulo" data-i18n="h3t">Banco de dados PostgreSQL</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab3"><div><p data-i18n="h3d">Modelagem, índices e constraints, com schema versionado em 54 migrações Flyway, ensaiadas numa cópia do banco antes de ir ao ar.</p><ul class="tags"><li>PostgreSQL</li><li>Flyway</li><li>SQL</li><li>Índices</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab4"><span class="hab-num">04</span><span class="hab-titulo" data-i18n="h4t">Front-end &amp; PWA</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab4"><div><p data-i18n="h4d">Interfaces responsivas em HTML, CSS e JavaScript, PWA instalável, React 18 com Vite e cuidado com acessibilidade (teclado e contraste AA).</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React 18</li><li>Vite</li><li>PWA</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab5"><span class="hab-num">05</span><span class="hab-titulo" data-i18n="h5t">Redes, Linux &amp; Cloud</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab5"><div><p data-i18n="h5d">Servidor Linux na Oracle Cloud administrado por SSH, Caddy como proxy reverso com TLS automático, domínio próprio, Docker Compose e CI/CD com GitHub Actions + GHCR, com rollback por versão.</p><ul class="tags"><li>Linux</li><li>SSH</li><li>Caddy</li><li>Docker</li><li>GitHub Actions</li><li>Oracle Cloud</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab6"><span class="hab-num">06</span><span class="hab-titulo" data-i18n="h6t">Segurança &amp; LGPD</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab6"><div><p data-i18n="h6d">JWT + BCrypt, OAuth2, rotas protegidas por padrão, rate limiting, CSP/HSTS, defesa contra XSS e SQL injection, exportação e exclusão de dados do titular.</p><ul class="tags"><li>JWT</li><li>BCrypt</li><li>CSP</li><li>OWASP Top 10</li><li>LGPD</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab7"><span class="hab-num">07</span><span class="hab-titulo" data-i18n="h7t">Qualidade &amp; testes</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab7"><div><p data-i18n="h7d">1.600+ testes automatizados (JUnit 5 e Mockito) e o hábito de provar que a correção funciona antes de fazer o deploy.</p><ul class="tags"><li>JUnit 5</li><li>Mockito</li><li>CI</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab8"><span class="hab-num">08</span><span class="hab-titulo" data-i18n="h8t">IA aplicada</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab8"><div><p data-i18n="h8d">Assistente com LLM, FAQ determinístico e cache para reduzir custo, degradação controlada quando a cota acaba e noções de RAG.</p><ul class="tags"><li>LLM</li><li>Groq</li><li>RAG</li><li>Cache</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab9"><span class="hab-num">09</span><span class="hab-titulo" data-i18n="h9t">Comunicação &amp; liderança</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab9"><div><p data-i18n="h9d">Dois anos como subgerente (700+ clientes/dia) e representação estudantil: explicar, negociar prioridades e trabalhar em equipe.</p><ul class="tags"><li data-i18n="h9tag1">Comunicação</li><li data-i18n="h9tag2">Liderança</li><li data-i18n="h9tag3">Atendimento</li></ul></div></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ § 08 STACK ============ -->
+  <section id="stack" class="secao">
+    <div class="container">
+      <div class="secao-cab reveal"><span class="secao-num">§ 08</span><span class="secao-rotulo" data-i18n="s6.label">Stack técnica</span></div>
+      <h2 class="titulo reveal" data-i18n="s6.title">Tecnologias que uso <em>em produção</em>, não só no currículo</h2>
+
+      <div class="tec-grupos">
+        <div class="tec-grupo reveal"><h3>Back-end</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/java.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Java 25</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/spring.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Spring Boot 4.1</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/seguranca.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Spring Security</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/hibernate.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JPA / Hibernate</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/junit.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JUnit 5 · Mockito</span></li></ul></div>
+        <div class="tec-grupo reveal"><h3>Front-end</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/javascript.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JavaScript</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/html5.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">HTML &amp; CSS</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/react.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">React 18</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/vite.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Vite</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/pwa.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">PWA</span></li></ul></div>
+        <div class="tec-grupo reveal"><h3 data-i18n="st3">Dados</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/postgresql.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">PostgreSQL</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/migracoes.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Flyway</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/sql.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">SQL</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/neon.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Neon</span></li></ul></div>
+        <div class="tec-grupo reveal"><h3 data-i18n="st6">Redes &amp; Linux</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/ubuntu.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Linux · Ubuntu</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/ssh.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">SSH</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/rede.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">TCP/IP · DNS</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/cadeado.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">TLS · HTTPS</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/proxy.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome" data-i18n="st6p">Proxy reverso</span></li></ul></div>
+        <div class="tec-grupo reveal"><h3>Cloud &amp; DevOps</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/oracle.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Oracle Cloud</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/aws.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">AWS EC2</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/docker.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Docker</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/caddy.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Caddy</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/githubactions.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">GitHub Actions</span></li></ul></div>
+        <div class="tec-grupo reveal"><h3 data-i18n="st5">Segurança &amp; IA</h3><ul class="tec-grade"><li style="--i:0"><span class="tec-circulo"><img src="img/tech/owasp.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">OWASP Top 10</span></li><li style="--i:1"><span class="tec-circulo"><img src="img/tech/chave.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">JWT · OAuth2</span></li><li style="--i:2"><span class="tec-circulo"><img src="img/tech/lgpd.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">LGPD</span></li><li style="--i:3"><span class="tec-circulo"><img src="img/tech/llm.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">LLMs · Groq</span></li><li style="--i:4"><span class="tec-circulo"><img src="img/tech/python.svg" alt="" width="30" height="30" loading="lazy"></span><span class="tec-nome">Python</span></li></ul></div>
       </div>
     </div>
   </section>
@@ -695,7 +695,7 @@ postgres:     Up (<b>healthy</b>)</span>
     <div class="rodape-colunas">
       <div>
         <p class="rodape-titulo" data-i18n="ft.nav">Navegação</p>
-        <ul><li><a href="#inicio" data-i18n="nav.inicio">Início</a></li><li><a href="#sobre" data-i18n="nav.sobre">Sobre</a></li><li><a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a></li><li><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li><li><a href="#trajetoria" data-i18n="nav.trajetoria">Trajetória</a></li><li><a href="#faq" data-i18n="nav.faq">FAQ</a></li></ul>
+        <ul><li><a href="#inicio" data-i18n="nav.inicio">Início</a></li><li><a href="#sobre" data-i18n="nav.sobre">Sobre</a></li><li><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li><li><a href="#trajetoria" data-i18n="nav.trajetoria">Trajetória</a></li><li><a href="#habilidades" data-i18n="nav.habilidades">Habilidades</a></li><li><a href="#faq" data-i18n="nav.faq">FAQ</a></li></ul>
       </div>
       <div>
         <p class="rodape-titulo" data-i18n="ft.proj">Projetos e credenciais</p>

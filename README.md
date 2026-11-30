@@ -14,7 +14,7 @@ Portfólio pessoal de Gildean Monteiro do Nascimento, desenvolvedor full stack j
 
 ```
 portfolio/
-├── index.html               # página principal (hero + § 01 a § 09 + contato)
+├── index.html               # página principal: hero, § 01 Sobre, § 02 Encaixe, § 03 Projetos, § 04 Processo, § 05 Trajetória, § 06 Certificados, § 07 Habilidades, § 08 Stack, § 09 FAQ, contato
 ├── certificados.html        # arquivo completo de certificados, com filtro, busca e modal
 ├── css/styles.css           # identidade visual (tokens em :root, no topo)
 ├── css/rolagem.css          # tudo que é animado pela rolagem (hero, manifesto, sanfona, carrossel, linhas do tempo, ícones, cortina)
@@ -62,10 +62,10 @@ Para mudar um texto: edite o português no HTML e a mesma chave no bloco `EN` de
 | **Colocar sua foto**        | salve em `img/perfil.jpg` (3:4, ~800×1066) e preencha `data-foto="img/perfil.jpg"` no `<div class="retrato">` do `index.html`. Sem foto, aparece o monograma. |
 | Cores                       | `css/styles.css` → bloco `:root` |
 | Números da seção Sobre      | `index.html` → atributos `data-contar` |
-| Projetos                    | `index.html` → § 04, cada `<li>` do `.projetos-trilho` é um card do carrossel (a ordem do HTML é a ordem na tela; o contador se ajusta sozinho) |
+| Projetos                    | `index.html` → § 03, cada `<li>` do `.projetos-trilho` é um card do carrossel (a ordem do HTML é a ordem na tela; o contador se ajusta sozinho) |
 | Manifesto do Sobre          | `index.html` → `.manifesto-texto` (PT) e `s1.manifesto` em `js/i18n.js` (EN); `<strong>` fica em coral |
-| Habilidades (sanfona)       | `index.html` → § 03, `<article class="hab">` com título, descrição e `<ul class="tags">` |
-| Ícones da stack             | `img/tech/<nome>.svg` + o `<img>` no § 06 do `index.html` |
+| Habilidades (sanfona)       | `index.html` → § 07, `<article class="hab">` com título, descrição e `<ul class="tags">` |
+| Ícones da stack             | `img/tech/<nome>.svg` + o `<img>` no § 08 do `index.html` |
 | Certificados                | `js/certificados.js` → array `CREDENCIAIS` (a imagem vai em `img/certificados/`) |
 | Perguntas do FAQ            | `index.html` → § 09, blocos `<details>` |
 | Número do WhatsApp          | `js/main.js` → constante `WHATSAPP`, os links `wa.me` do `index.html` e `s1.whatsHref` em `js/i18n.js` (hoje: WhatsApp (24) 98131-2273, ligações (11) 98295-3630) |

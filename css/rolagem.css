@@ -91,7 +91,7 @@
 #sobre { padding-top: 0; }
 .manifesto-preso { display: flex; align-items: center; min-height: 100vh; padding: 110px 0 60px; }
 .manifesto-texto {
-  max-width: 1160px; font-size: clamp(28px, 4.3vw, 62px); font-weight: 500; line-height: 1.12;
+  max-width: 1100px; font-size: clamp(22px, min(3.5vw, 5.4vh), 52px); font-weight: 500; line-height: 1.14;
   letter-spacing: -0.028em; text-wrap: pretty; color: var(--ink);
 }
 .manifesto-texto strong { font-weight: 600; color: var(--brand-2); }
@@ -105,7 +105,7 @@
 @media (max-width: 860px) {
   .js .manifesto { height: 200vh; }
   .manifesto-preso { padding: 84px 0 96px; }
-  .manifesto-texto { font-size: clamp(23px, 6.8vw, 40px); line-height: 1.16; }
+  .manifesto-texto { font-size: clamp(19px, min(6.2vw, 3.6vh), 34px); line-height: 1.18; }
 }
 
 @media (prefers-reduced-motion: reduce) {
