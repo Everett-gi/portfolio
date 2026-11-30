@@ -196,7 +196,7 @@
       <p class="subtitulo reveal" data-i18n="s2.sub">Antes de me chamar, veja o que eu procuro e o que eu levo. Isso poupa o seu tempo e o meu.</p>
 
       <div class="encaixe-grid">
-        <div class="cartao encaixe reveal">
+        <div class="cartao encaixe de-lado reveal" data-lado="esq">
           <h3 class="encaixe-titulo encaixe-sim">
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12 5 5L20 7"/></svg>
             <span data-i18n="s2.c1t">Sou um bom encaixe se você</span>
@@ -208,7 +208,7 @@
             <li data-i18n="s2.c1d">Valoriza quem já colocou sistema em produção e cuida dele depois do deploy</li>
           </ul>
         </div>
-        <div class="cartao encaixe reveal">
+        <div class="cartao encaixe de-lado reveal" data-lado="dir">
           <h3 class="encaixe-titulo encaixe-leva">
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></svg>
             <span data-i18n="s2.c2t">O que eu levo para o time</span>
@@ -228,19 +228,65 @@
   <section id="habilidades" class="secao secao-alt">
     <div class="container">
       <div class="secao-cab reveal"><span class="secao-num">§ 03</span><span class="secao-rotulo" data-i18n="s3.label">O que eu sei fazer</span></div>
-      <h2 class="titulo reveal" data-i18n="s3.title">O que eu entrego <em>para o seu time</em></h2>
+      <h2 class="titulo titulo-misto reveal" data-i18n="s3.mix">O que eu <em>entrego</em> para o <b>seu time</b></h2>
       <p class="subtitulo reveal" data-i18n="s3.sub">Cada item abaixo já está em uso num sistema em produção. Não é uma lista de tecnologias que eu “sei mexer”.</p>
 
-      <div class="grade-servicos reveal">
-        <article class="servico"><span class="servico-num">01 / 09</span><h3 data-i18n="h1t">Back-end Java &amp; Spring Boot</h3><p data-i18n="h1d">APIs REST com Java 25 e Spring Boot 4.1 (migrei do 3.5 comparando as respostas das duas versões): controllers, serviços, JPA/Hibernate e regras de negócio cobertas por testes.</p></article>
-        <article class="servico"><span class="servico-num">02 / 09</span><h3 data-i18n="h2t">APIs &amp; integrações</h3><p data-i18n="h2d">Integração com LLM (Groq), login Google (OAuth2), e-mail SMTP, armazenamento S3 (Cloudflare R2) e notificações Web Push.</p></article>
-        <article class="servico"><span class="servico-num">03 / 09</span><h3 data-i18n="h3t">Banco de dados PostgreSQL</h3><p data-i18n="h3d">Modelagem, índices e constraints, com schema versionado em 54 migrações Flyway, ensaiadas numa cópia do banco antes de ir ao ar.</p></article>
-        <article class="servico"><span class="servico-num">04 / 09</span><h3 data-i18n="h4t">Front-end &amp; PWA</h3><p data-i18n="h4d">Interfaces responsivas em HTML, CSS e JavaScript, PWA instalável, React 18 com Vite e cuidado com acessibilidade (teclado e contraste AA).</p></article>
-        <article class="servico"><span class="servico-num">05 / 09</span><h3 data-i18n="h5t">Redes, Linux &amp; Cloud</h3><p data-i18n="h5d">Servidor Linux na Oracle Cloud administrado por SSH, Caddy como proxy reverso com TLS automático, domínio próprio, Docker Compose e CI/CD com GitHub Actions + GHCR, com rollback por versão.</p></article>
-        <article class="servico"><span class="servico-num">06 / 09</span><h3 data-i18n="h6t">Segurança &amp; LGPD</h3><p data-i18n="h6d">JWT + BCrypt, OAuth2, rotas protegidas por padrão, rate limiting, CSP/HSTS, defesa contra XSS e SQL injection, exportação e exclusão de dados do titular.</p></article>
-        <article class="servico"><span class="servico-num">07 / 09</span><h3 data-i18n="h7t">Qualidade &amp; testes</h3><p data-i18n="h7d">1.600+ testes automatizados (JUnit 5 e Mockito) e o hábito de provar que a correção funciona antes de fazer o deploy.</p></article>
-        <article class="servico"><span class="servico-num">08 / 09</span><h3 data-i18n="h8t">IA aplicada</h3><p data-i18n="h8d">Assistente com LLM, FAQ determinístico e cache para reduzir custo, degradação controlada quando a cota acaba e noções de RAG.</p></article>
-        <article class="servico"><span class="servico-num">09 / 09</span><h3 data-i18n="h9t">Comunicação &amp; liderança</h3><p data-i18n="h9d">Dois anos como subgerente (700+ clientes/dia) e representação estudantil: explicar, negociar prioridades e trabalhar em equipe.</p></article>
+      <div class="hab-grade">
+        <div class="tela-codigo" aria-hidden="true">
+          <div class="tela-moldura">
+            <div class="tela-barra"><i></i><i></i><i></i><span>~/gildean/habilidades</span></div>
+            <div class="tela-cab"><span class="tela-hab-num">01</span><span class="tela-total">/ 09</span><span class="tela-hab-nome">Back-end Java &amp; Spring Boot</span></div>
+            <div class="tela-linhas"><div class="tela-rolo"></div></div>
+          </div>
+          <div class="tela-pe"></div>
+        </div>
+        <div class="hab-lista reveal">
+          <article class="hab aberto">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="true" aria-controls="hab1"><span class="hab-num">01</span><span class="hab-titulo" data-i18n="h1t">Back-end Java &amp; Spring Boot</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab1"><div><p data-i18n="h1d">APIs REST com Java 25 e Spring Boot 4.1 (migrei do 3.5 comparando as respostas das duas versões): controllers, serviços, JPA/Hibernate e regras de negócio cobertas por testes.</p><ul class="tags"><li>Java 25</li><li>Spring Boot 4.1</li><li>JPA</li><li>Hibernate</li><li>JUnit 5</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab2"><span class="hab-num">02</span><span class="hab-titulo" data-i18n="h2t">APIs &amp; integrações</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab2"><div><p data-i18n="h2d">Integração com LLM (Groq), login Google (OAuth2), e-mail SMTP, armazenamento S3 (Cloudflare R2) e notificações Web Push.</p><ul class="tags"><li>REST</li><li>OAuth2</li><li>SMTP</li><li>S3 / R2</li><li>Web Push</li><li>Groq</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab3"><span class="hab-num">03</span><span class="hab-titulo" data-i18n="h3t">Banco de dados PostgreSQL</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab3"><div><p data-i18n="h3d">Modelagem, índices e constraints, com schema versionado em 54 migrações Flyway, ensaiadas numa cópia do banco antes de ir ao ar.</p><ul class="tags"><li>PostgreSQL</li><li>Flyway</li><li>SQL</li><li>Índices</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab4"><span class="hab-num">04</span><span class="hab-titulo" data-i18n="h4t">Front-end &amp; PWA</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab4"><div><p data-i18n="h4d">Interfaces responsivas em HTML, CSS e JavaScript, PWA instalável, React 18 com Vite e cuidado com acessibilidade (teclado e contraste AA).</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React 18</li><li>Vite</li><li>PWA</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab5"><span class="hab-num">05</span><span class="hab-titulo" data-i18n="h5t">Redes, Linux &amp; Cloud</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab5"><div><p data-i18n="h5d">Servidor Linux na Oracle Cloud administrado por SSH, Caddy como proxy reverso com TLS automático, domínio próprio, Docker Compose e CI/CD com GitHub Actions + GHCR, com rollback por versão.</p><ul class="tags"><li>Linux</li><li>SSH</li><li>Caddy</li><li>Docker</li><li>GitHub Actions</li><li>Oracle Cloud</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab6"><span class="hab-num">06</span><span class="hab-titulo" data-i18n="h6t">Segurança &amp; LGPD</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab6"><div><p data-i18n="h6d">JWT + BCrypt, OAuth2, rotas protegidas por padrão, rate limiting, CSP/HSTS, defesa contra XSS e SQL injection, exportação e exclusão de dados do titular.</p><ul class="tags"><li>JWT</li><li>BCrypt</li><li>CSP</li><li>OWASP Top 10</li><li>LGPD</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab7"><span class="hab-num">07</span><span class="hab-titulo" data-i18n="h7t">Qualidade &amp; testes</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab7"><div><p data-i18n="h7d">1.600+ testes automatizados (JUnit 5 e Mockito) e o hábito de provar que a correção funciona antes de fazer o deploy.</p><ul class="tags"><li>JUnit 5</li><li>Mockito</li><li>CI</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab8"><span class="hab-num">08</span><span class="hab-titulo" data-i18n="h8t">IA aplicada</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab8"><div><p data-i18n="h8d">Assistente com LLM, FAQ determinístico e cache para reduzir custo, degradação controlada quando a cota acaba e noções de RAG.</p><ul class="tags"><li>LLM</li><li>Groq</li><li>RAG</li><li>Cache</li></ul></div></div>
+          </article>
+          <article class="hab">
+            <i class="canto c1"></i><i class="canto c2"></i><i class="canto c3"></i><i class="canto c4"></i>
+            <h3><button type="button" class="hab-cab" aria-expanded="false" aria-controls="hab9"><span class="hab-num">09</span><span class="hab-titulo" data-i18n="h9t">Comunicação &amp; liderança</span><span class="chev" aria-hidden="true"></span></button></h3>
+            <div class="hab-corpo" id="hab9"><div><p data-i18n="h9d">Dois anos como subgerente (700+ clientes/dia) e representação estudantil: explicar, negociar prioridades e trabalhar em equipe.</p><ul class="tags"><li data-i18n="h9tag1">Comunicação</li><li data-i18n="h9tag2">Liderança</li><li data-i18n="h9tag3">Atendimento</li></ul></div></div>
+          </article>
+        </div>
       </div>
     </div>
   </section>

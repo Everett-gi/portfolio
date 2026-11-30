@@ -85,6 +85,8 @@
     /* § 03 */
     's3.label': 'What I can do',
     's3.title': 'What I deliver <em>for your team</em>',
+    's3.mix': 'What I <em>deliver</em> to <b>your team</b>',
+    'h9tag1': 'Communication', 'h9tag2': 'Leadership', 'h9tag3': 'Customer service',
     's3.sub': 'Every item below is already in use in a production system. This is not a list of technologies I have “played with”.',
     'h1t': 'Java &amp; Spring Boot back end', 'h1d': 'REST APIs with Java 25 and Spring Boot 4.1 (I upgraded from 3.5 by comparing the responses of both versions): controllers, services, JPA/Hibernate and business rules covered by tests.',
     'h2t': 'APIs &amp; integrations', 'h2d': 'Integrations with an LLM (Groq), Google sign-in (OAuth2), SMTP email, S3 storage (Cloudflare R2) and Web Push notifications.',

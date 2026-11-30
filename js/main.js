@@ -137,4 +137,62 @@
       window.open(url, '_blank', 'noopener');
     });
   }
+
+  /* ---------- habilidades: sanfona + tela de código ---------- */
+  var habs = Array.prototype.slice.call(document.querySelectorAll('.hab'));
+  if (habs.length) {
+    var telaNum = document.querySelector('.tela-hab-num');
+    var telaNome = document.querySelector('.tela-hab-nome');
+    var ultimoPonteiro = '';
+    var atualHab = habs[0];
+
+    var mostrarNaTela = function (card) {
+      if (!telaNum || !card) return;
+      telaNum.textContent = card.querySelector('.hab-num').textContent;
+      telaNome.textContent = card.querySelector('.hab-titulo').textContent;
+    };
+    var abrirHab = function (card, abrir) {
+      habs.forEach(function (c) {
+        var aberto = c === card && abrir !== false;
+        c.classList.toggle('aberto', aberto);
+        c.querySelector('.hab-cab').setAttribute('aria-expanded', aberto ? 'true' : 'false');
+      });
+      if (abrir !== false) { atualHab = card; mostrarNaTela(card); }
+    };
+
+    habs.forEach(function (card) {
+      var botao = card.querySelector('.hab-cab');
+      var espera = null;
+      botao.addEventListener('pointerdown', function (ev) { ultimoPonteiro = ev.pointerType; });
+      // Mouse só abre (um sempre fica aberto); teclado e toque abrem e fecham
+      botao.addEventListener('click', function (ev) {
+        var aberto = card.classList.contains('aberto');
+        if (ev.detail > 0 && ultimoPonteiro === 'mouse') abrirHab(card);
+        else abrirHab(card, !aberto);
+      });
+      // Hover só abre depois de 120 ms parado: passar de raspão não troca o card
+      card.addEventListener('pointerenter', function (ev) {
+        if (ev.pointerType !== 'mouse') return;
+        clearTimeout(espera);
+        espera = setTimeout(function () { if (!card.classList.contains('aberto')) abrirHab(card); }, 120);
+      });
+      card.addEventListener('pointerleave', function () { clearTimeout(espera); });
+    });
+
+    document.addEventListener('i18n:changed', function () { mostrarNaTela(atualHab); });
+
+    // Linhas da tela: larguras e cores fixas (semente), repetidas para o loop
+    var rolo = document.querySelector('.tela-rolo');
+    if (rolo) {
+      var cores = ['var(--brand-2)', 'var(--mint)', 'rgba(245,236,226,.55)', '#b99bff', 'rgba(245,236,226,.3)'];
+      var semente = 7;
+      var aleatorio = function () { semente = (semente * 9301 + 49297) % 233280; return semente / 233280; };
+      var html = '';
+      for (var i = 0; i < 24; i++) {
+        html += '<i style="--w:' + Math.round(22 + aleatorio() * 58) + '%;--c:' + cores[Math.floor(aleatorio() * cores.length)] +
+          ';--r:' + (Math.floor(aleatorio() * 4) * 16) + 'px"></i>';
+      }
+      rolo.innerHTML = html + html;
+    }
+  }
 })();

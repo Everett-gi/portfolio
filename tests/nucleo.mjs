@@ -60,7 +60,7 @@ async function abrir(caminho = '/', { largura = 1440, altura = 900, reduzido = f
 
 // Rola até y e espera dois quadros
 async function rolarPara(page, y) {
-  await page.evaluate((v) => window.scrollTo(0, v), y);
+  await page.evaluate((v) => window.scrollTo({ top: v, behavior: 'instant' }), y);
   await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
   await page.waitForTimeout(60);
 }
