@@ -375,3 +375,7 @@ html:not(.js) .processo::before { display: none; }
   .js .faixa-lista[data-loop] li[aria-hidden="true"] { display: none; }
   .faixa-janela { -webkit-mask-image: none; mask-image: none; }
 }
+
+/* o card que o contador aponta */
+.projetos-trilho .projeto { transition: border-color .3s ease, box-shadow .3s ease, transform .25s; }
+.projetos-trilho .projeto.atual { border-color: rgba(255, 106, 77, .45); box-shadow: 0 24px 60px -34px rgba(255, 106, 77, .55); }

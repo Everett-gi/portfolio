@@ -236,8 +236,23 @@
     var dois = function (n) { return (n < 10 ? '0' : '') + n; };
     if (totalEl) totalEl.textContent = dois(cardsProj.length);
 
-    var mostrarAtual = function (p) {
-      var n = Math.min(cardsProj.length, Math.floor(p * cardsProj.length) + 1);
+    // O contador aponta um card destacado que avança por igual de 01 até o último,
+    // mas nunca um card cortado: fica preso entre o primeiro e o último inteiros na tela
+    var destacado = -1, larguraJanela = 0, posCards = [];
+    var mostrarAtual = function (p, deslocado) {
+      var i = Math.round(p * (cardsProj.length - 1));
+      var primeiro = -1, ultimoVisivel = -1;
+      for (var k = 0; k < posCards.length; k++) {
+        var esq = posCards[k][0] - deslocado, dir = esq + posCards[k][1];
+        if (esq >= -1 && dir <= larguraJanela + 1) { if (primeiro < 0) primeiro = k; ultimoVisivel = k; }
+      }
+      if (primeiro >= 0) i = Math.min(Math.max(i, primeiro), ultimoVisivel);
+      if (i !== destacado) {
+        if (destacado >= 0) cardsProj[destacado].firstElementChild.classList.remove('atual');
+        cardsProj[i].firstElementChild.classList.add('atual');
+        destacado = i;
+      }
+      var n = i + 1;
       if (contador && contador.textContent !== dois(n)) contador.textContent = dois(n);
       if (barraProj) barraProj.style.setProperty('--p', p.toFixed(4));
     };
@@ -245,6 +260,8 @@
 
     R.aoMedir.push(function () {
       secProj.classList.toggle('projetos-livre', livre());
+      larguraJanela = janela.clientWidth;
+      posCards = cardsProj.map(function (li) { return [li.offsetLeft, li.offsetWidth]; });
       if (livre()) { palco.style.height = ''; trilho.style.transform = ''; return; }
       var ultimo = cardsProj[cardsProj.length - 1];
       var borda = parseFloat(getComputedStyle(trilho).paddingLeft) || 0;
@@ -256,14 +273,14 @@
     registrar(palco, 'preso', function (p) {
       if (livre()) return;
       trilho.style.transform = 'translate3d(' + (-p * desloc).toFixed(1) + 'px,0,0)';
-      mostrarAtual(p);
+      mostrarAtual(p, p * desloc);
     });
 
     // No modo livre o contador acompanha o deslize do trilho
     janela.addEventListener('scroll', function () {
       if (!livre()) return;
       var max = janela.scrollWidth - janela.clientWidth;
-      mostrarAtual(max > 0 ? Math.min(0.9999, janela.scrollLeft / max) : 0);
+      mostrarAtual(max > 0 ? Math.min(1, janela.scrollLeft / max) : 0, janela.scrollLeft);
     }, { passive: true });
 
     // Foco por teclado num card: rola a página até ele aparecer
@@ -272,8 +289,7 @@
       var li = ev.target.closest('.projetos-trilho > li');
       var i = cardsProj.indexOf(li);
       if (i < 0) return;
-      var alvoX = Math.max(0, li.offsetLeft - parseFloat(getComputedStyle(trilho).paddingLeft || 0));
-      var p = desloc ? Math.min(1, alvoX / desloc) : 0;
+      var p = cardsProj.length > 1 ? i / (cardsProj.length - 1) : 0;
       window.scrollTo({ top: topoPalco + p * (palco.offsetHeight - window.innerHeight), behavior: 'instant' });
     });
     medir();
@@ -322,6 +338,45 @@
       miolo.style.transform = 'translate3d(' + ((0.5 - p) * 10).toFixed(2) + 'vw,0,0)';
     });
   }
+
+  /* ---------- recarregar ou voltar: a posição é restaurada aqui, não pelo navegador ----------
+     O navegador restaura antes das fontes carregarem (texto mais alto) e se ancora em algo
+     dentro dos palcos presos, então caía depois do carrossel. Guardamos a seção e a fração
+     dentro dela e reaplicamos depois que as fontes chegam, se a pessoa ainda não rolou. */
+  (function () {
+    var CHAVE = 'gm_rolagem';
+    var secoes = function () { return Array.prototype.slice.call(document.querySelectorAll('#conteudo > [id]')); };
+    var guardar = function () {
+      var y = window.scrollY, lista = secoes(), dado = { u: location.pathname, y: y };
+      for (var i = 0; i < lista.length; i++) {
+        var r = lista[i].getBoundingClientRect(), topo = r.top + y;
+        if (y >= topo && y < topo + lista[i].offsetHeight) { dado.id = lista[i].id; dado.f = (y - topo) / lista[i].offsetHeight; break; }
+      }
+      try { sessionStorage.setItem(CHAVE, JSON.stringify(dado)); } catch (e) { /* modo privado */ }
+    };
+    var lido = null;
+    try { lido = JSON.parse(sessionStorage.getItem(CHAVE) || 'null'); } catch (e) { lido = null; }
+    var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var tipo = nav ? nav.type : '';
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.addEventListener('pagehide', guardar);
+    if (!lido || lido.u !== location.pathname || (tipo !== 'reload' && tipo !== 'back_forward')) return;
+
+    var mexeu = false;
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) {
+      window.addEventListener(ev, function () { mexeu = true; }, { passive: true, once: true });
+    });
+    var restaurar = function () {
+      if (mexeu) return;
+      var alvo = lido.y, sec = lido.id && document.getElementById(lido.id);
+      if (sec) alvo = sec.getBoundingClientRect().top + window.scrollY + lido.f * sec.offsetHeight;
+      window.scrollTo({ top: alvo, behavior: 'instant' });
+      medir();
+    };
+    restaurar();
+    window.addEventListener('load', restaurar);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(restaurar);
+  })();
 
   medir();
 })();
