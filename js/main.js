@@ -195,4 +195,21 @@
       rolo.innerHTML = html + html;
     }
   }
+
+  /* ---------- terminal do Hub: as linhas aparecem quando ele entra na tela ---------- */
+  var terminal = document.querySelector('.terminal');
+  if (terminal) {
+    var corpoTerm = terminal.querySelector('.terminal-corpo');
+    if (corpoTerm) terminal.style.setProperty('--linhas', corpoTerm.textContent.split('\n').length);
+    if ('IntersectionObserver' in window && !semAnimacao) {
+      var obsTerm = new IntersectionObserver(function (ent) {
+        if (!ent[0].isIntersecting) return;
+        terminal.classList.add('digitando');
+        obsTerm.disconnect();
+      }, { threshold: 0.35 });
+      obsTerm.observe(terminal);
+    } else {
+      terminal.classList.add('digitando');
+    }
+  }
 })();

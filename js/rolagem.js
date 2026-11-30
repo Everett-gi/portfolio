@@ -221,4 +221,61 @@
     document.addEventListener('i18n:changed', preparar);
     registrar(manifesto, 'preso', acender);
   }
+
+  /* ---------- projetos: carrossel horizontal guiado pela rolagem ---------- */
+  var secProj = document.getElementById('projetos');
+  var palco = document.querySelector('.projetos-palco');
+  var trilho = document.querySelector('.projetos-trilho');
+  var janela = document.querySelector('.projetos-janela');
+  if (secProj && palco && trilho && janela) {
+    var cardsProj = Array.prototype.slice.call(trilho.children);
+    var contador = secProj.querySelector('[data-atual]');
+    var totalEl = secProj.querySelector('[data-total]');
+    var barraProj = secProj.querySelector('.projetos-progresso');
+    var desloc = 0, topoPalco = 0;
+    var dois = function (n) { return (n < 10 ? '0' : '') + n; };
+    if (totalEl) totalEl.textContent = dois(cardsProj.length);
+
+    var mostrarAtual = function (p) {
+      var n = Math.min(cardsProj.length, Math.floor(p * cardsProj.length) + 1);
+      if (contador && contador.textContent !== dois(n)) contador.textContent = dois(n);
+      if (barraProj) barraProj.style.setProperty('--p', p.toFixed(4));
+    };
+    var livre = function () { return R.movel || R.reduzido; };
+
+    R.aoMedir.push(function () {
+      secProj.classList.toggle('projetos-livre', livre());
+      if (livre()) { palco.style.height = ''; trilho.style.transform = ''; return; }
+      var ultimo = cardsProj[cardsProj.length - 1];
+      var borda = parseFloat(getComputedStyle(trilho).paddingLeft) || 0;
+      desloc = Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + borda - janela.clientWidth);
+      palco.style.height = (desloc + window.innerHeight) + 'px';
+      topoPalco = palco.getBoundingClientRect().top + window.scrollY;
+    });
+
+    registrar(palco, 'preso', function (p) {
+      if (livre()) return;
+      trilho.style.transform = 'translate3d(' + (-p * desloc).toFixed(1) + 'px,0,0)';
+      mostrarAtual(p);
+    });
+
+    // No modo livre o contador acompanha o deslize do trilho
+    janela.addEventListener('scroll', function () {
+      if (!livre()) return;
+      var max = janela.scrollWidth - janela.clientWidth;
+      mostrarAtual(max > 0 ? Math.min(0.9999, janela.scrollLeft / max) : 0);
+    }, { passive: true });
+
+    // Foco por teclado num card: rola a página até ele aparecer
+    trilho.addEventListener('focusin', function (ev) {
+      if (livre()) return;
+      var li = ev.target.closest('.projetos-trilho > li');
+      var i = cardsProj.indexOf(li);
+      if (i < 0) return;
+      var alvoX = Math.max(0, li.offsetLeft - parseFloat(getComputedStyle(trilho).paddingLeft || 0));
+      var p = desloc ? Math.min(1, alvoX / desloc) : 0;
+      window.scrollTo({ top: topoPalco + p * (palco.offsetHeight - window.innerHeight), behavior: 'instant' });
+    });
+    medir();
+  }
 })();

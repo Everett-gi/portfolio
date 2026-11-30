@@ -208,3 +208,48 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 
 /* entradas laterais não podem criar rolagem horizontal (clip não quebra o sticky) */
 #conteudo { overflow-x: clip; }
+
+/* ============================================================
+   PROJETOS · carrossel horizontal movido pela rolagem vertical
+   ============================================================ */
+#projetos { padding-top: 0; }
+.projetos-preso { padding: 110px 0 40px; }
+.projetos-cabeca { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+.projetos-cabeca .subtitulo { margin-bottom: 0; }
+.projetos-progresso { display: flex; flex-direction: column; align-items: flex-end; gap: 10px; min-width: 160px; padding-bottom: 6px; }
+.projetos-contagem { font-family: var(--font-mono); font-size: 13px; color: var(--muted); letter-spacing: .06em; }
+.projetos-contagem b { font-size: 30px; font-weight: 500; color: var(--ink); letter-spacing: -0.02em; }
+.projetos-barra { display: block; width: 160px; height: 2px; background: var(--line-2); border-radius: 2px; overflow: hidden; }
+.projetos-barra span { display: block; height: 100%; background: var(--brand-2); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; }
+
+.projetos-janela { overflow: clip; margin-top: 40px; }
+.projetos-trilho {
+  --borda: max(20px, calc((100vw - var(--max)) / 2 + 20px));
+  display: flex; gap: 20px; width: max-content; padding: 6px var(--borda) 10px; will-change: transform;
+}
+.projetos-trilho > li { display: flex; width: clamp(290px, 31vw, 420px); }
+.projetos-trilho .projeto { width: 100%; min-height: 360px; }
+
+.js #projetos:not(.projetos-livre) .projetos-preso { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-bottom: 20px; }
+
+/* celular e modo reduzido: deslize lateral nativo */
+.projetos-livre .projetos-janela, html:not(.js) .projetos-janela { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.projetos-livre .projetos-janela::-webkit-scrollbar { display: none; }
+.projetos-livre .projetos-trilho > li, html:not(.js) .projetos-trilho > li { scroll-snap-align: start; scroll-margin-left: var(--borda); }
+.projetos-livre .projetos-trilho { transform: none !important; }
+
+@media (max-width: 860px) {
+  .projetos-cabeca { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .projetos-progresso { align-items: flex-start; }
+  .projetos-trilho > li { width: min(84vw, 380px); }
+  .projetos-preso { padding-top: 84px; }
+}
+
+/* terminal: as linhas aparecem uma a uma */
+.js .terminal-corpo { clip-path: inset(0 0 100% 0); }
+.js .terminal.digitando .terminal-corpo { animation: revelarLinhas 2.4s steps(var(--linhas, 16), end) .2s forwards; }
+@keyframes revelarLinhas { to { clip-path: inset(0 0 0 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .js .terminal-corpo { clip-path: none; }
+}
+.projetos-preso > .container { width: 100%; }

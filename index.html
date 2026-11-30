@@ -293,63 +293,85 @@
 
   <!-- ============ § 04 PROJETOS ============ -->
   <section id="projetos" class="secao">
-    <div class="container">
-      <div class="secao-cab reveal"><span class="secao-num">§ 04</span><span class="secao-rotulo" data-i18n="s4.label">Projetos</span></div>
-      <h2 class="titulo reveal" data-i18n="s4.title">Projetos reais, <em>não só exercícios</em></h2>
-      <p class="subtitulo reveal" data-i18n="s4.sub">Uma amostra do que eu já construí e coloquei no ar.</p>
-
-      <div class="grade-projetos">
-        <article class="projeto reveal">
-          <div class="projeto-topo"><span class="etiqueta" data-i18n="p1.tag">Plataforma em produção</span><span class="projeto-nota" data-i18n="p1.note">80+ contas</span></div>
-          <h3>Hub Atlética Dragões</h3>
-          <p data-i18n="p1.d">Plataforma web dos alunos de TIC da FAETERJ: notas e simulador de aprovação, cronograma, conteúdos, carteirinha com QR verificável, reserva de salas, e-sports e assistente de IA.</p>
-          <ul class="tags"><li>Java 25</li><li>Spring Boot 4</li><li>PostgreSQL</li><li>Docker</li><li>Oracle Cloud</li></ul>
-          <a class="projeto-link" href="https://atleticadragoes.com.br" target="_blank" rel="noopener" data-i18n="p1.link">Ver ao vivo ↗</a>
-        </article>
-
-        <article class="projeto reveal">
-          <div class="projeto-topo"><span class="etiqueta" data-i18n="p2.tag">Projeto pessoal</span><span class="projeto-nota projeto-off" data-i18n="p2.note">fora do ar no momento</span></div>
-          <h3>OmniRate</h3>
-          <p data-i18n="p2.d">Plataforma de avaliações de cultura pop (filmes, séries, jogos, livros, álbuns e HQs) com autenticação JWT, migrações Flyway e aceite de termos conforme a LGPD. Publiquei na Oracle Cloud com Docker Compose e Caddy em 2025.</p>
-          <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>React 18</li><li>PostgreSQL</li><li>Oracle Cloud</li></ul>
-        </article>
-
-        <article class="projeto reveal">
-          <div class="projeto-topo"><span class="etiqueta" data-i18n="p3.tag">Este site</span></div>
-          <h3 data-i18n="p3.t">Portfólio</h3>
-          <p data-i18n="p3.d">HTML, CSS e JavaScript puros, sem dependências nem build, em português e inglês, com cabeçalhos de segurança (CSP, HSTS, X-Frame-Options) configurados na Vercel.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li><li>CSP</li></ul>
-          <a class="projeto-link" href="https://github.com/Everett-gi/portfolio" target="_blank" rel="noopener" data-i18n="p3.link">Ver código ↗</a>
-        </article>
-
-        <article class="projeto reveal">
-          <div class="projeto-topo"><span class="etiqueta etiqueta-dev" data-i18n="p4.tag">Em desenvolvimento</span></div>
-          <h3>DocSage</h3>
-          <p data-i18n="p4.d">Aplicação RAG para perguntar sobre documentos: busca semântica com embeddings e respostas geradas pela API da Anthropic.</p>
-          <ul class="tags"><li>Python</li><li>FastAPI</li><li>pgvector</li><li>RAG</li></ul>
-          <a class="projeto-link" href="https://github.com/Everett-gi" target="_blank" rel="noopener" data-i18n="p4.link">Acompanhar no GitHub ↗</a>
-        </article>
-
-        <article class="projeto reveal">
-          <div class="projeto-topo"><span class="etiqueta etiqueta-estudo" data-i18n="p5.tag">Estudo</span></div>
-          <h3>Ping-Pong</h3>
-          <p data-i18n="p5.d">O clássico recriado em JavaScript puro: canvas, colisões e placar construídos do zero para consolidar lógica e manipulação do DOM.</p>
-          <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>HTML</li><li>CSS</li></ul>
-          <a class="projeto-link" href="https://github.com/Everett-gi/Ping-Pong" target="_blank" rel="noopener" data-i18n="p5.link">Ver código ↗</a>
-        </article>
-
-        <article class="projeto reveal">
-          <div class="projeto-topo"><span class="etiqueta etiqueta-estudo">Oracle ONE</span></div>
-          <h3 data-i18n="p6.t">Desafios ONE</h3>
-          <p data-i18n="p6.d">Projetos do programa Oracle Next Education com a Alura: Jogo do Número Secreto e Amigo Secreto, com funções, arrays e eventos em JavaScript.</p>
-          <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li data-i18n="p6.tag">Lógica</li></ul>
-          <div class="projeto-links">
-            <a class="projeto-link" href="https://github.com/Everett-gi/ONE-jogoDoNumeroSecreto" target="_blank" rel="noopener" data-i18n="p6.l1">Número Secreto ↗</a>
-            <a class="projeto-link" href="https://github.com/Everett-gi/ONE-challengeAmigoSecreto" target="_blank" rel="noopener" data-i18n="p6.l2">Amigo Secreto ↗</a>
+    <div class="projetos-palco">
+      <div class="projetos-preso">
+        <div class="container">
+          <div class="secao-cab reveal"><span class="secao-num">§ 04</span><span class="secao-rotulo" data-i18n="s4.label">Projetos</span></div>
+          <div class="projetos-cabeca">
+            <div>
+              <h2 class="titulo reveal" data-i18n="s4.title">Projetos reais, <em>não só exercícios</em></h2>
+              <p class="subtitulo reveal" data-i18n="s4.sub">Uma amostra do que eu já construí e coloquei no ar.</p>
+            </div>
+            <div class="projetos-progresso" aria-hidden="true">
+              <p class="projetos-contagem"><b data-atual>01</b> / <span data-total>06</span></p>
+              <span class="projetos-barra"><span></span></span>
+            </div>
           </div>
-        </article>
+        </div>
+        <div class="projetos-janela">
+          <ul class="projetos-trilho">
+          <li>
+          <article class="projeto">
+            <div class="projeto-topo"><span class="etiqueta" data-i18n="p1.tag">Plataforma em produção</span><span class="projeto-nota" data-i18n="p1.note">80+ contas</span></div>
+            <h3>Hub Atlética Dragões</h3>
+            <p data-i18n="p1.d">Plataforma web dos alunos de TIC da FAETERJ: notas e simulador de aprovação, cronograma, conteúdos, carteirinha com QR verificável, reserva de salas, e-sports e assistente de IA.</p>
+            <ul class="tags"><li>Java 25</li><li>Spring Boot 4</li><li>PostgreSQL</li><li>Docker</li><li>Oracle Cloud</li></ul>
+            <a class="projeto-link" href="https://atleticadragoes.com.br" target="_blank" rel="noopener" data-i18n="p1.link">Ver ao vivo ↗</a>
+          </article>
+          </li>
+          <li>
+          <article class="projeto">
+            <div class="projeto-topo"><span class="etiqueta" data-i18n="p2.tag">Projeto pessoal</span><span class="projeto-nota projeto-off" data-i18n="p2.note">fora do ar no momento</span></div>
+            <h3>OmniRate</h3>
+            <p data-i18n="p2.d">Plataforma de avaliações de cultura pop (filmes, séries, jogos, livros, álbuns e HQs) com autenticação JWT, migrações Flyway e aceite de termos conforme a LGPD. Publiquei na Oracle Cloud com Docker Compose e Caddy em 2025.</p>
+            <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>React 18</li><li>PostgreSQL</li><li>Oracle Cloud</li></ul>
+          </article>
+          </li>
+          <li>
+          <article class="projeto">
+            <div class="projeto-topo"><span class="etiqueta" data-i18n="p3.tag">Este site</span></div>
+            <h3 data-i18n="p3.t">Portfólio</h3>
+            <p data-i18n="p3.d">HTML, CSS e JavaScript puros, sem dependências nem build, em português e inglês, com cabeçalhos de segurança (CSP, HSTS, X-Frame-Options) configurados na Vercel.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li><li>CSP</li></ul>
+            <a class="projeto-link" href="https://github.com/Everett-gi/portfolio" target="_blank" rel="noopener" data-i18n="p3.link">Ver código ↗</a>
+          </article>
+          </li>
+          <li>
+          <article class="projeto">
+            <div class="projeto-topo"><span class="etiqueta etiqueta-dev" data-i18n="p4.tag">Em desenvolvimento</span></div>
+            <h3>DocSage</h3>
+            <p data-i18n="p4.d">Aplicação RAG para perguntar sobre documentos: busca semântica com embeddings e respostas geradas pela API da Anthropic.</p>
+            <ul class="tags"><li>Python</li><li>FastAPI</li><li>pgvector</li><li>RAG</li></ul>
+            <a class="projeto-link" href="https://github.com/Everett-gi" target="_blank" rel="noopener" data-i18n="p4.link">Acompanhar no GitHub ↗</a>
+          </article>
+          </li>
+          <li>
+          <article class="projeto">
+            <div class="projeto-topo"><span class="etiqueta etiqueta-estudo" data-i18n="p5.tag">Estudo</span></div>
+            <h3>Ping-Pong</h3>
+            <p data-i18n="p5.d">O clássico recriado em JavaScript puro: canvas, colisões e placar construídos do zero para consolidar lógica e manipulação do DOM.</p>
+            <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>HTML</li><li>CSS</li></ul>
+            <a class="projeto-link" href="https://github.com/Everett-gi/Ping-Pong" target="_blank" rel="noopener" data-i18n="p5.link">Ver código ↗</a>
+          </article>
+          </li>
+          <li>
+          <article class="projeto">
+            <div class="projeto-topo"><span class="etiqueta etiqueta-estudo">Oracle ONE</span></div>
+            <h3 data-i18n="p6.t">Desafios ONE</h3>
+            <p data-i18n="p6.d">Projetos do programa Oracle Next Education com a Alura: Jogo do Número Secreto e Amigo Secreto, com funções, arrays e eventos em JavaScript.</p>
+            <ul class="tags"><li>JavaScript</li><li>HTML</li><li>CSS</li><li data-i18n="p6.tag">Lógica</li></ul>
+            <div class="projeto-links">
+              <a class="projeto-link" href="https://github.com/Everett-gi/ONE-jogoDoNumeroSecreto" target="_blank" rel="noopener" data-i18n="p6.l1">Número Secreto ↗</a>
+              <a class="projeto-link" href="https://github.com/Everett-gi/ONE-challengeAmigoSecreto" target="_blank" rel="noopener" data-i18n="p6.l2">Amigo Secreto ↗</a>
+            </div>
+          </article>
+          </li>
+          </ul>
+        </div>
       </div>
+    </div>
 
+    <div class="container">
       <!-- destaque: o Hub -->
       <div class="destaque-hub reveal" id="hub">
         <div class="destaque-texto">
