@@ -24,3 +24,95 @@
 @media (prefers-reduced-motion: reduce) {
   .js .titulo .mascara > span { transform: none; }
 }
+
+/* ============================================================
+   HERO · nome gigante dividido, retrato no meio
+   ============================================================ */
+@keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
+@keyframes subirLetra { from { opacity: 0; transform: translateY(.42em); } to { opacity: 1; transform: none; } }
+
+.hero-palco { position: relative; margin-bottom: 64px; }
+.nome-gigante {
+  position: relative; z-index: 3; display: grid; margin: 0; pointer-events: none; font-size: clamp(64px, 13.4vw, 232px); font-weight: 600; line-height: .84;
+  letter-spacing: -0.055em; color: var(--ink);
+}
+.nome-a, .nome-b { display: block; will-change: transform, opacity; }
+.nome-a { justify-self: start; }
+.nome-b {
+  justify-self: end; padding-right: .05em; font-family: var(--font-serif); font-style: italic; font-weight: 400;
+  letter-spacing: -0.035em; color: var(--brand-2);
+}
+.letra { display: inline-block; }
+.js .letra { animation: subirLetra .9s var(--ease-out) both; animation-delay: calc(120ms + var(--i) * 45ms); }
+
+.hero-stack, .papel { font-family: var(--font-mono); text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.hero-stack { position: absolute; top: .6vw; right: 0; max-width: 280px; text-align: right; font-size: 11.5px; line-height: 1.6; animation: aparecer .8s .5s ease both; }
+.papel {
+  position: absolute; left: .2vw; bottom: 3.2vw; display: flex; gap: .6em; align-items: center;
+  font-size: clamp(12px, 1.15vw, 16px); font-weight: 500; color: var(--ink-2); animation: aparecer .8s .6s ease both;
+}
+.papel em { font-family: var(--font-serif); font-size: 1.6em; color: var(--brand-2); letter-spacing: 0; }
+
+.hero-palco .retrato {
+  position: absolute; left: 50%; top: 50%; translate: -50% -50%; margin: 0; z-index: 2;
+  width: clamp(170px, 18vw, 300px); max-width: none; will-change: transform, opacity;
+  animation: aparecer .9s .35s ease both;
+}
+.hero-palco .retrato-mono { font-size: clamp(84px, 9vw, 150px); }
+.hero-palco .retrato-codigo { font-size: 10px; bottom: 14px; left: 14px; right: 14px; }
+.hero-palco .chip { will-change: transform; font-size: 11px; }
+@media (min-width: 861px) {
+  .hero-palco .retrato { z-index: 1; }
+  .hero-palco .chip-1 { top: 3%; left: auto; right: -78%; }
+  .hero-palco .chip-2 { top: auto; bottom: 4%; right: auto; left: -72%; }
+  .hero-palco .chip-3 { display: none; }
+}
+
+.hero-grid { grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: end; }
+.hero-tag { margin-bottom: 20px; }
+.hero-frase {
+  font-size: clamp(26px, 3.1vw, 42px); font-weight: 500; line-height: 1.08; letter-spacing: -0.025em;
+  text-wrap: balance; animation: fadeUp .8s .45s ease both;
+}
+.hero-col .hero-bio { margin-bottom: 26px; }
+
+@media (max-width: 860px) {
+  .hero-palco { display: flex; flex-direction: column; margin-bottom: 44px; }
+  .nome-gigante { font-size: clamp(56px, 19.5vw, 150px); order: 2; }
+  .hero-stack { position: static; order: 1; text-align: left; max-width: none; margin-bottom: 18px; }
+  .papel { position: static; order: 3; margin-top: 18px; }
+  .hero-palco .retrato { position: relative; left: auto; top: auto; translate: none; order: 4; margin: 34px auto 0; width: min(58vw, 240px); }
+  .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* ============================================================
+   SOBRE · manifesto preso que acende palavra por palavra
+   ============================================================ */
+#sobre { padding-top: 0; }
+.manifesto-preso { display: flex; align-items: center; min-height: 100vh; padding: 110px 0 60px; }
+.manifesto-texto {
+  max-width: 1160px; font-size: clamp(28px, 4.3vw, 62px); font-weight: 500; line-height: 1.12;
+  letter-spacing: -0.028em; text-wrap: pretty; color: var(--ink);
+}
+.manifesto-texto strong { font-weight: 600; color: var(--brand-2); }
+.js .manifesto { height: 250vh; }
+.js .manifesto-preso { position: sticky; top: 0; height: 100vh; min-height: 0; }
+.js .palavra { color: rgba(245, 236, 226, .42); transition: color .35s ease; }
+.js .palavra.acesa { color: var(--ink); }
+.js .manifesto-texto strong .palavra.acesa { color: var(--brand-2); }
+#sobre .manifesto + .container { padding-top: 40px; }
+
+@media (max-width: 860px) {
+  .js .manifesto { height: 200vh; }
+  .manifesto-preso { padding: 84px 0 96px; }
+  .manifesto-texto { font-size: clamp(23px, 6.8vw, 40px); line-height: 1.16; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .manifesto { height: auto; }
+  .js .manifesto-preso { position: static; height: auto; min-height: 0; }
+  .js .palavra, .js .palavra.acesa { color: var(--ink); }
+  .js .manifesto-texto strong .palavra { color: var(--brand-2); }
+}
+.hero-palco .retrato-codigo { display: none; }
+@media (min-width: 861px) { .hero-palco .retrato-mono { opacity: .5; } }

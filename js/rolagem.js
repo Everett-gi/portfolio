@@ -113,4 +113,112 @@
   function mascararTodos() { document.querySelectorAll('h2.titulo').forEach(mascarar); }
   mascararTodos();
   document.addEventListener('i18n:changed', mascararTodos);
+
+  /* ---------- hero: letras entram, nome se abre e o retrato inclina ---------- */
+  function dividirLetras(el) {
+    var txt = el.textContent;
+    el.textContent = '';
+    for (var i = 0; i < txt.length; i++) {
+      var s = document.createElement('span');
+      s.className = 'letra';
+      s.style.setProperty('--i', i + (el.classList.contains('nome-b') ? 4 : 0));
+      s.textContent = txt[i];
+      el.appendChild(s);
+    }
+  }
+  var hero = document.getElementById('inicio');
+  var nomeA = document.querySelector('.nome-a');
+  var nomeB = document.querySelector('.nome-b');
+  var retrato = document.querySelector('.hero-palco .retrato');
+  var chips = document.querySelectorAll('.hero-palco .chip');
+  if (hero && nomeA && nomeB) {
+    if (!R.reduzido) { dividirLetras(nomeA); dividirLetras(nomeB); }
+    var sai = 0, rx = 0, ry = 0, alvoX = 0, alvoY = 0, inclinando = false;
+    var fatorChip = [40, 90, 140];
+
+    var desenharRetrato = function () {
+      if (!retrato) return;
+      retrato.style.transform = 'perspective(900px) translate3d(0,' + (-60 * sai).toFixed(1) + 'px,0) scale(' +
+        (1 - 0.22 * sai).toFixed(4) + ') rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+      retrato.style.opacity = (1 - 0.6 * sai).toFixed(3);
+    };
+
+    var aoRolarHero = function () {
+      if (R.reduzido) return;
+      sai = clamp(window.scrollY / (window.innerHeight * 0.9), 0, 1);
+      nomeA.style.transform = 'translate3d(' + (-16 * sai).toFixed(2) + 'vw,0,0)';
+      nomeB.style.transform = 'translate3d(' + (16 * sai).toFixed(2) + 'vw,0,0)';
+      nomeA.style.opacity = nomeB.style.opacity = (1 - sai).toFixed(3);
+      for (var i = 0; i < chips.length; i++) chips[i].style.transform = 'translate3d(0,' + (-fatorChip[i % 3] * sai).toFixed(1) + 'px,0)';
+      desenharRetrato();
+    };
+    registrar(hero, 'vista', aoRolarHero);
+    aoRolarHero();
+
+    // Inclinação pelo cursor: só mouse/caneta em tela grande, no máximo 6 graus
+    var passoInclinacao = function () {
+      rx += (alvoX - rx) * 0.12;
+      ry += (alvoY - ry) * 0.12;
+      desenharRetrato();
+      if (Math.abs(alvoX - rx) > 0.02 || Math.abs(alvoY - ry) > 0.02) requestAnimationFrame(passoInclinacao);
+      else inclinando = false;
+    };
+    var inclinar = function () { if (!inclinando) { inclinando = true; requestAnimationFrame(passoInclinacao); } };
+    hero.addEventListener('pointermove', function (ev) {
+      if (R.reduzido || R.movel || ev.pointerType === 'touch' || !retrato) return;
+      var r = hero.getBoundingClientRect();
+      alvoY = ((ev.clientX - r.left) / r.width - 0.5) * 12;
+      alvoX = -((ev.clientY - r.top) / r.height - 0.5) * 12;
+      inclinar();
+    });
+    hero.addEventListener('pointerleave', function () { alvoX = alvoY = 0; inclinar(); });
+  }
+
+  /* ---------- sobre: manifesto que acende palavra por palavra ---------- */
+  // Idempotente: desfaz as palavras antigas antes de dividir de novo (troca de idioma)
+  function dividirPalavras(el) {
+    el.querySelectorAll('.palavra').forEach(function (s) { s.replaceWith(document.createTextNode(s.textContent)); });
+    el.normalize();
+    var nos = [], walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+    while (walker.nextNode()) nos.push(walker.currentNode);
+    var n = 0;
+    nos.forEach(function (no) {
+      var partes = no.textContent.split(/(\s+)/);
+      var frag = document.createDocumentFragment();
+      partes.forEach(function (parte) {
+        if (!parte) return;
+        if (/^\s+$/.test(parte)) { frag.appendChild(document.createTextNode(parte)); return; }
+        var s = document.createElement('span');
+        s.className = 'palavra';
+        s.textContent = parte;
+        frag.appendChild(s);
+        n++;
+      });
+      no.replaceWith(frag);
+    });
+    return n;
+  }
+
+  var manifesto = document.querySelector('.manifesto');
+  var textoManifesto = document.querySelector('.manifesto-texto');
+  if (manifesto && textoManifesto) {
+    var palavras = [], acesasAgora = 0, ultimoP = 0;
+    var acender = function (p) {
+      ultimoP = p;
+      var alvo = Math.min(palavras.length, Math.round(p * 1.15 * palavras.length));
+      if (alvo === acesasAgora) return;
+      var de = Math.min(alvo, acesasAgora), ate = Math.max(alvo, acesasAgora);
+      for (var i = de; i < ate; i++) palavras[i].classList.toggle('acesa', i < alvo);
+      acesasAgora = alvo;
+    };
+    var preparar = function () {
+      dividirPalavras(textoManifesto);
+      palavras = Array.prototype.slice.call(textoManifesto.querySelectorAll('.palavra'));
+      acesasAgora = 0;
+      acender(ultimoP);
+    };
+    preparar();
+    document.addEventListener('i18n:changed', preparar);
+    registrar(manifesto, 'preso', acender);
+  }
 })();

@@ -42,6 +42,7 @@
     'hero.badge': 'Open to internships and junior roles in 2026',
     'hero.local': 'Petrópolis · RJ, Brazil · on-site, hybrid or remote',
     'hero.tagL': 'Internship · Junior dev · Security',
+    'hero.stack': 'java · spring boot · networking · security',
     'hero.h1': 'Full Stack Developer who builds, <em>secures</em> and keeps real systems running.',
     'hero.bio': 'Finishing a <strong>technologist degree in ICT at FAETERJ</strong>, grounded in networking and security, and owner of <strong>Hub Atlética Dragões</strong>, a production platform built with Java 25, Spring Boot, PostgreSQL and <strong>1,600+ automated tests</strong>. Certified in <strong>Ethical Hacking</strong> and training in the <strong>Hackers do Bem</strong> program. Looking for an internship or junior role to add value to a team and learn fast.',
     'hero.cta1': 'Download resume (PDF)', 'hero.cvHref': 'curriculo/Gildean_Monteiro_Resume_EN.pdf',
@@ -53,6 +54,7 @@
 
     /* § 01 */
     's1.label': 'Who will join your team',
+    's1.manifesto': 'I learn by building. I keep <strong>Hub Atlética Dragões</strong> running, used by more than 80 students, with Java, Spring Boot and PostgreSQL. I come from <strong>networking and security</strong>, so I protect every route from the very first commit. Before IT, I led an operation serving 700 customers a day. Now I want to <strong>join your team</strong> and ship things people actually use.',
     's1.lead': "I'm <strong>Gildean Monteiro</strong>, a full stack developer in training who <em>learns by building</em> and keeps what he builds running.",
     's1.p1': "I'm in the final stretch of a <strong>technologist degree in Information and Communication Technology at FAETERJ</strong>, a 2,420-hour program centered on computer networks, operating systems and information security, and I own <strong>Hub Atlética Dragões</strong>, the platform IT students use for grades, class schedules, study content, a digital student ID, room booking and e-sports championships. I model the database, write the back end, build the interface, configure the server and ship it.",
     's1.p2': "Security is my edge: I hold the <strong>HackerX Ethical Hacking certification</strong> and I've been in the <strong>Hackers do Bem</strong> program (Brazilian Ministry of Science and Technology / RNP) since April 2026. It changes how I write code: routes protected by default, personal data handled under LGPD (Brazil's GDPR) and security reviews of my own systems.",
