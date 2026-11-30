@@ -205,3 +205,6 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 @media (prefers-reduced-motion: reduce) {
   .js .de-lado.reveal, .js .de-lado.reveal[data-lado="dir"], .js .de-lado li { transform: none; opacity: 1; }
 }
+
+/* entradas laterais não podem criar rolagem horizontal (clip não quebra o sticky) */
+#conteudo { overflow-x: clip; }
