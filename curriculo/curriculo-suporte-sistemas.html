@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Suporte a Sistemas · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão focada em suporte técnico a sistemas (ERP), banco de dados e atendimento.
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Coluna única e texto real (nada em imagem) para os sistemas de triagem (ATS).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 14mm 15mm 13mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; --fundo:#f6f1ec; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.6pt; line-height: 1.42; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 9pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 9pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+
+  section { margin-bottom: 8.5pt; }
+  section.inteira { break-inside: avoid; }
+  h2 { break-after: avoid; font-size: 8.4pt; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); margin: 0 0 5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 6pt; height: 6pt; background: var(--brand); margin-right: 6pt; vertical-align: 0.5pt; }
+
+  .resumo { margin: 0; text-align: justify; hyphens: auto; }
+  strong { color: var(--ink); font-weight: 600; }
+
+  .destaques { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin-top: 7pt; }
+  .destaques div { background: var(--fundo); border-radius: 5pt; padding: 6pt 8pt 7pt; }
+  .destaques b { display: block; font-size: 13pt; font-weight: 700; color: var(--brand); line-height: 1.1; letter-spacing: -0.01em; }
+  .destaques span { display: block; font-size: 8.2pt; color: var(--ink-2); line-height: 1.3; margin-top: 2pt; }
+
+  .item { margin-bottom: 6pt; break-inside: avoid; }
+  .item.longo { break-inside: auto; }
+  .item.longo li { break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 2pt; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.6pt; }
+  li::marker { color: var(--brand); }
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 2pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 30mm 1fr; column-gap: 8pt; row-gap: 2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  .rodape { font-size: 8.4pt; color: var(--muted); margin-top: 6pt; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 14mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Suporte Técnico a Sistemas · Banco de Dados e SQL · Linux · Atendimento ao Cliente</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span>WhatsApp (24) 98131-2273</span>
+      <span>Ligações (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://github.com/Everett-gi">github.com/Everett-gi</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Estudante na reta final do <strong>Tecnólogo em Tecnologia da Informação e Comunicação (FAETERJ)</strong>, com
+      <strong>mais de 6 anos de atendimento ao cliente</strong> (presencial, telefone e on-line) e experiência de liderança como
+      subgerente de uma operação com 700+ clientes por dia. Na parte técnica, <strong>mantenho em produção um sistema web usado
+      por 80+ pessoas</strong>: atualizo versões, aplico mudanças no banco de dados com <strong>SQL e scripts</strong>, analiso logs
+      para encontrar a causa raiz dos erros e confiro cada atualização antes e depois de publicar. Gosto de investigar um problema
+      até o fim e de explicar a solução em linguagem simples para quem não é da área. Busco <strong>vaga júnior em suporte técnico
+      a sistemas</strong>, com disponibilidade para atualizações e demandas críticas fora do horário comercial.
+    </p>
+    <div class="destaques">
+      <div><b>6+ anos</b><span>de atendimento ao cliente, com promoção a subgerente</span></div>
+      <div><b>54</b><span>atualizações de banco (SQL) aplicadas em produção, todas testadas antes</span></div>
+      <div><b>1.600+</b><span>testes automatizados que pegam erros antes do cliente</span></div>
+      <div><b>28 de 31</b><span>disciplinas concluídas na graduação em TIC</span></div>
+    </div>
+  </section>
+
+  <section class="inteira">
+    <h2>Competências técnicas</h2>
+    <dl class="skills">
+      <dt>Banco de dados</dt><dd>SQL (SELECT com JOIN, agregações, UPDATE/DELETE seguros), PostgreSQL, modelagem ER, normalização, índices,
+        procedures e triggers, otimização de consultas, backup e restauração</dd>
+      <dt>Scripts</dt><dd>Scripts SQL de correção e de migração (Flyway), Bash (rotinas agendadas no cron), Python</dd>
+      <dt>Suporte e diagnóstico</dt><dd>Análise de logs e mensagens de erro, reprodução do problema, causa raiz, health check, atualização de versão com
+        rollback, documentação do atendimento</dd>
+      <dt>Sistemas</dt><dd>Linux (SSH, serviços, permissões, logs), Windows, Docker, redes TCP/IP, DNS, HTTPS, Oracle Cloud e AWS</dd>
+      <dt>Desenvolvimento</dt><dd>Java e Spring Boot, APIs REST, JavaScript, HTML e CSS, Git e GitHub</dd>
+      <dt>Gestão de serviços</dt><dd>ITIL v3 (incidente, problema e mudança), auditoria de sistemas, LGPD e sigilo de dados do cliente</dd>
+      <dt>Idiomas</dt><dd>Português (nativo), Inglês avançado (leitura, compreensão e conversação), Italiano A1</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Experiência prática com sistemas</h2>
+    <div class="item longo">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Manutenção e suporte do sistema (projeto próprio)</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub">atleticadragoes.com.br · plataforma web dos alunos de TIC da FAETERJ · 80+ contas ativas · PostgreSQL, Java, Linux, Docker, Oracle Cloud</p>
+      <ul>
+        <li><strong>Atualizações do sistema:</strong> apliquei <strong>54 atualizações de banco de dados</strong> (scripts SQL versionados com Flyway),
+          cada uma ensaiada antes numa cópia do banco de produção. Atualizei a plataforma de Java 21 / Spring Boot 3.5 para
+          <strong>Java 25 / Spring Boot 4.1</strong>, comparando as respostas das duas versões para garantir que nada mudou para o usuário.</li>
+        <li><strong>Diagnóstico de erros:</strong> investigo falhas pelos logs do servidor e por consultas SQL, reproduzo o problema,
+          corrijo a causa raiz e crio um teste automatizado para que ele não volte. Assim encontrei e corrigi uma falha de segurança (XSS)
+          e uma rota que expunha dados sem login.</li>
+        <li><strong>Publicação segura:</strong> cada versão sai por um processo automatizado (CI/CD com GitHub Actions) com volta à versão anterior
+          (rollback) se algo der errado; depois de publicar, confiro o health check, os logs sem erro e a integridade dos arquivos.</li>
+        <li><strong>Banco de dados e scripts:</strong> 64 tabelas modeladas no PostgreSQL. Escrevi em Bash a rotina diária de backup, agendada no cron,
+          que valida o arquivo gerado, guarda cópia externa e tem a <strong>restauração testada</strong>.</li>
+        <li><strong>Infraestrutura:</strong> administro o servidor Linux por SSH na Oracle Cloud. Migrei o sistema da AWS para a Oracle com cerca de
+          2 minutos fora do ar, <strong>reduzindo o custo mensal de ~R$ 170 para R$ 0</strong>.</li>
+        <li><strong>Atendimento ao usuário:</strong> criei um assistente com respostas prontas para as dúvidas mais frequentes dos alunos (FAQ),
+          que responde na hora e reduz as demandas repetidas.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Estapar <em>· Controlador de Estacionamento · Petrópolis, RJ</em></p>
+        <span class="item-data">nov/2025 – set/2026</span>
+      </div>
+      <ul>
+        <li>Operei o sistema de controle de acesso e de fluxo, atendi e orientei clientes e resolvi ocorrências em tempo real conforme os protocolos.</li>
+        <li>Concluí a trilha de segurança da informação da empresa (phishing, engenharia social, malware e ameaças internas).</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Odonto Company <em>· Recepcionista · Petrópolis, RJ</em></p>
+        <span class="item-data">mar/2025 – jul/2025</span>
+      </div>
+      <ul>
+        <li>Atendimento de pacientes presencialmente, por telefone e on-line; agendamento de consultas e organização da agenda.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li>Liderei a operação de uma unidade com <strong>700+ clientes por dia</strong>: escala da equipe, priorização sob pressão e resolução de
+          problemas no turno.</li>
+        <li>Promovido após atuar como Atendente (ago/2018 – dez/2020), com atendimento ágil em alto volume.</li>
+      </ul>
+    </div>
+    <ul class="compacto">
+      <li><span><b>CIEE</b> · Jovem Aprendiz · Petrópolis, RJ: atendimento ao público e rotinas administrativas.</span><span class="item-data">jun/2024 – mar/2025</span></li>
+    </ul>
+  </section>
+
+  <section class="inteira">
+    <h2>Formação acadêmica</h2>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Tecnólogo em Tecnologia da Informação e Comunicação <em>· FAETERJ Petrópolis</em></p>
+        <span class="item-data">mar/2024 – previsão 2027</span>
+      </div>
+      <p class="item-sub">Graduação tecnológica (FAETEC) · 2.420 h · 28 de 31 disciplinas concluídas</p>
+      <ul>
+        <li><strong>Banco de Dados 1 e 2:</strong> modelagem ER, normalização, SQL, procedures, triggers e otimização de consultas.</li>
+        <li><strong>Sistemas Operacionais e Redes:</strong> administração de servidores Linux, TCP/IP, DNS, DHCP; <strong>Segurança e Auditoria
+          de Sistemas</strong> com gerenciamento de serviços em ITIL v3.</li>
+        <li>Presidente da Atlética Dragões e Conselheiro Acadêmico (mai/2024 – atual): faço a ponte entre alunos e direção e organizo eventos.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Serratec <em>· Residência em Tecnologia: Python, IoT, Inteligência Artificial e Cloud</em></p>
+        <span class="item-data">mai/2025 – jul/2025</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="inteira">
+    <h2>Cursos e certificações</h2>
+    <ul>
+      <li><strong>Oracle Next Education (Oracle + Alura)</strong>: Formação Iniciante em Programação G8, 70 h (2025).</li>
+      <li><strong>Cisco Networking Academy</strong> (2026): Fundamentos da Análise de Dados, Introdução à Cibersegurança e Segurança Digital.</li>
+      <li><strong>Ethical Hacking &amp; Cybersecurity, HackerX</strong> (mar/2026), incluindo SQL Injection e segurança de bancos de dados ·
+        <strong>Hackers do Bem (MCTI / RNP)</strong>, em andamento.</li>
+      <li><strong>Fundação Bradesco</strong>: Segurança em TI (12 h) e LGPD (2 h), 2024 · <strong>EF SET English Certificate</strong>: 82/100 (2024).</li>
+    </ul>
+    <p class="rodape">Disponível para atuação presencial e para atualizações ou demandas críticas fora do horário comercial. Certificados em portfolio-ten-livid-56.vercel.app/certificados</p>
+  </section>
+
+</main>
+</body>
+</html>
