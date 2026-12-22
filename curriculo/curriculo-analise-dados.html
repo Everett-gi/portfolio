@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Análise de Dados · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão focada em análise de dados, indicadores e automação de processos (hotelaria).
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Coluna única e texto real (nada em imagem) para os sistemas de triagem (ATS).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 14mm 15mm 13mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; --fundo:#f6f1ec; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.6pt; line-height: 1.42; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 9pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 9pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+
+  section { margin-bottom: 8.5pt; }
+  section.inteira { break-inside: avoid; }
+  h2 { break-after: avoid; font-size: 8.4pt; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); margin: 0 0 5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 6pt; height: 6pt; background: var(--brand); margin-right: 6pt; vertical-align: 0.5pt; }
+
+  .resumo { margin: 0; text-align: justify; hyphens: auto; }
+  strong { color: var(--ink); font-weight: 600; }
+
+  .destaques { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin-top: 7pt; }
+  .destaques div { background: var(--fundo); border-radius: 5pt; padding: 6pt 8pt 7pt; }
+  .destaques b { display: block; font-size: 13pt; font-weight: 700; color: var(--brand); line-height: 1.1; letter-spacing: -0.01em; }
+  .destaques span { display: block; font-size: 8.2pt; color: var(--ink-2); line-height: 1.3; margin-top: 2pt; }
+
+  .item { margin-bottom: 6pt; break-inside: avoid; }
+  .item.longo { break-inside: auto; }
+  .item.longo li { break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 2pt; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.6pt; }
+  li::marker { color: var(--brand); }
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 2pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 30mm 1fr; column-gap: 8pt; row-gap: 2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  .rodape { font-size: 8.4pt; color: var(--muted); margin-top: 6pt; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 14mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Análise de Dados · SQL e Python · Automação de Processos · Tecnologia</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span>WhatsApp (24) 98131-2273</span>
+      <span>Ligações (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://github.com/Everett-gi">github.com/Everett-gi</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Estudante na reta final do <strong>Tecnólogo em Tecnologia da Informação e Comunicação (FAETERJ)</strong>, com perfil analítico
+      e prática em <strong>SQL, Python e automação de processos</strong>. Criei e mantenho uma plataforma web usada por 80+ pessoas,
+      onde modelei o banco de dados, automatizei rotinas (publicação, backup e respostas a dúvidas frequentes), integrei sistemas
+      externos e <strong>cortei o custo mensal de infraestrutura de ~R$ 170 para R$ 0</strong>. Trago também
+      <strong>mais de 6 anos de atendimento e gestão</strong>, incluindo a subgerência de uma operação com 700+ clientes por dia,
+      o que me dá visão do negócio além dos números. Busco <strong>vaga de analista júnior</strong> para transformar dados em
+      decisões de preço, ocupação e rentabilidade.
+    </p>
+    <div class="destaques">
+      <div><b>R$ 170 → 0</b><span>custo mensal de infraestrutura após análise e migração</span></div>
+      <div><b>1.600+</b><span>testes automatizados garantindo dados confiáveis</span></div>
+      <div><b>700+</b><span>clientes por dia na operação que gerenciei</span></div>
+      <div><b>28 de 31</b><span>disciplinas concluídas na graduação em TIC</span></div>
+    </div>
+  </section>
+
+  <section class="inteira">
+    <h2>Competências técnicas</h2>
+    <dl class="skills">
+      <dt>Dados e SQL</dt><dd>Consultas SQL (JOIN, agregações, subconsultas), PostgreSQL, modelagem ER, normalização, índices e otimização de consultas,
+        validação e integridade dos dados, backup e restauração</dd>
+      <dt>Python</dt><dd>Scripts e automação de rotinas; Residência em Python, IoT, IA e Cloud (Serratec)</dd>
+      <dt>Relatórios</dt><dd>Planilhas (Excel e Google Sheets), indicadores, relatórios e apresentações; Fundamentos da Análise de Dados (Cisco)</dd>
+      <dt>Automação e integração</dt><dd>APIs REST, integração com serviços externos (IA, armazenamento em nuvem, notificações), Bash e cron,
+        CI/CD com GitHub Actions, Docker</dd>
+      <dt>Desenvolvimento</dt><dd>Java e Spring Boot, JavaScript, HTML e CSS, Git e GitHub</dd>
+      <dt>Inteligência artificial</dt><dd>Integração com LLMs (Groq, Anthropic), agentes de IA e desenvolvimento assistido por IA</dd>
+      <dt>Gestão</dt><dd>Atendimento ao cliente, gestão de equipe e de recursos, controle de custos, melhoria de processos, LGPD</dd>
+      <dt>Idiomas</dt><dd>Português (nativo), Inglês avançado (leitura, compreensão e conversação), Italiano A1</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Experiência prática com dados e automação</h2>
+    <div class="item longo">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Criador e responsável pela plataforma (projeto próprio)</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub">atleticadragoes.com.br · plataforma web dos alunos de TIC da FAETERJ · 80+ contas ativas · PostgreSQL, SQL, Java, Python, Docker</p>
+      <ul>
+        <li><strong>Banco de dados:</strong> modelei no PostgreSQL as 64 tabelas da plataforma (notas, agenda, reservas, votações, torneios) e uso SQL
+          para extrair, cruzar e conferir as informações, incluindo o módulo de notas com simulador de aprovação.</li>
+        <li><strong>Qualidade e confiabilidade dos dados:</strong> cada uma das <strong>54 alterações no banco</strong> foi ensaiada antes numa cópia
+          dos dados reais; <strong>1.600+ testes automatizados</strong> conferem as regras do sistema, e o backup diário é validado
+          automaticamente, com restauração testada.</li>
+        <li><strong>Automação de processos:</strong> automatizei a publicação de novas versões (CI/CD), o backup diário agendado e os lembretes
+          da agenda por notificação. Um assistente com respostas prontas (FAQ e cache) atende as dúvidas mais frequentes na hora e sem custo de IA.</li>
+        <li><strong>Integração de sistemas:</strong> back-end com ~380 endpoints de API REST, conexão com serviço de IA (LLM), armazenamento externo
+          em nuvem (Cloudflare R2) e login seguro com OAuth2.</li>
+        <li><strong>Custo e resultado:</strong> analisei os custos e migrei a infraestrutura da AWS para a Oracle Cloud com cerca de 2 minutos fora do ar,
+          <strong>reduzindo o custo mensal de ~R$ 170 para R$ 0</strong>. Acompanho logs e métricas depois de cada publicação e ajusto pelo uso real.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Estapar <em>· Controlador de Estacionamento · Petrópolis, RJ</em></p>
+        <span class="item-data">nov/2025 – set/2026</span>
+      </div>
+      <ul>
+        <li>Operei os sistemas de controle de acesso e de monitoramento de fluxo de veículos, atendendo clientes e resolvendo ocorrências em tempo real.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Odonto Company <em>· Recepcionista · Petrópolis, RJ</em></p>
+        <span class="item-data">mar/2025 – jul/2025</span>
+      </div>
+      <ul>
+        <li>Recepção de pacientes (presencial, telefone e on-line), agendamento de consultas e organização da agenda.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li>Gerenciei a operação de uma unidade com <strong>700+ clientes por dia</strong>: escala da equipe, gestão de recursos e melhoria de
+          processos, com foco em eficiência e na qualidade do atendimento.</li>
+        <li>Promovido após atuar como Atendente (ago/2018 – dez/2020), com atendimento ágil em alto volume.</li>
+      </ul>
+    </div>
+    <ul class="compacto">
+      <li><span><b>CIEE</b> · Jovem Aprendiz · Petrópolis, RJ: atendimento ao público e rotinas administrativas.</span><span class="item-data">jun/2024 – mar/2025</span></li>
+    </ul>
+  </section>
+
+  <section class="inteira">
+    <h2>Formação acadêmica</h2>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Tecnólogo em Tecnologia da Informação e Comunicação <em>· FAETERJ Petrópolis</em></p>
+        <span class="item-data">mar/2024 – previsão 2027</span>
+      </div>
+      <p class="item-sub">Graduação tecnológica (FAETEC) · 2.420 h · 28 de 31 disciplinas concluídas</p>
+      <ul>
+        <li><strong>Banco de Dados 1 e 2:</strong> modelagem ER, normalização, SQL, procedures, triggers e otimização de consultas.</li>
+        <li>Também: Empreendedorismo, Psicologia Aplicada, Inglês Técnico, programação (C, C++, Java) e sistemas.</li>
+        <li>Presidente da Atlética Dragões e Conselheiro Acadêmico (mai/2024 – atual): organizo eventos e campeonatos e faço a ponte entre alunos e direção.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Serratec <em>· Residência em Tecnologia: Python, IoT, Inteligência Artificial e Cloud</em></p>
+        <span class="item-data">mai/2025 – jul/2025</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="inteira">
+    <h2>Cursos e certificações</h2>
+    <ul>
+      <li><strong>Cisco Networking Academy</strong>: Fundamentos da Análise de Dados (Data Analytics Essentials), 2026.</li>
+      <li><strong>Oracle Next Education (Oracle + Alura)</strong>: Formação Iniciante em Programação G8, 70 h (2025).</li>
+      <li><strong>Hashtag</strong>: Imersão Agentes de IA (8 h), 2026 · <strong>Fundação Bradesco</strong>: Introdução à Administração e LGPD, 2024.</li>
+      <li><strong>EF SET English Certificate</strong>: 82/100 em leitura e compreensão auditiva (2024).</li>
+    </ul>
+    <p class="rodape">Disponível para trabalho presencial e para plantões aos finais de semana. Certificados em portfolio-ten-livid-56.vercel.app/certificados</p>
+  </section>
+
+</main>
+</body>
+</html>
