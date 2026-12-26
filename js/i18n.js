@@ -39,10 +39,8 @@
 
     /* hero */
     'hero.avail': 'Available',
-    'hero.badge': 'Open to internships and junior roles in 2026',
+    'hero.badge': 'Open to internships and junior roles',
     'hero.local': 'Petrópolis · RJ, Brazil · on-site, hybrid or remote',
-    'hero.tagL': 'Internship · Junior dev · Security',
-    'hero.stack': 'java · spring boot · networking · security',
     'hero.nomeSr': 'Gildean Monteiro, full stack developer',
     'mob.aria': 'Contact shortcuts',
     'hero.h1': 'Full Stack Developer who builds, <em>secures</em> and keeps real systems running.',
@@ -50,8 +48,6 @@
     'hero.cta1': 'Download resume (PDF)', 'hero.cvHref': 'curriculo/Gildean_Monteiro_Resume_EN.pdf',
     'hero.cta2': 'See projects',
     'hero.fotoAlt': 'Photo of Gildean Monteiro',
-    'hero.chip1': 'Java 25 · Spring Boot 4', 'hero.chip2': 'Live system · 80+ users', 'hero.chip3': 'Ethical Hacking · HackerX',
-    'hero.marqueeAria': 'Technologies',
     'inst.label': 'Education and certifications from',
 
     /* § 01 */
@@ -111,7 +107,7 @@
     'p7.tag': 'Own product', 'p7.note': 'live',
     'p7.d': 'Physiotherapy study platform where every piece of information shows its source and page: a 3D lab with 1,830 body structures, spaced repetition, quizzes, clinical cases and offline study.',
     'p7.l1': 'See it live ↗', 'p7.l2': 'See the code ↗',
-    'p2.tag': 'Personal project', 'p2.note': 'currently offline',
+    'p2.tag': 'Personal project', 'p2.note': 'offline',
     'p2.d': 'Pop culture review platform (movies, series, games, books, albums and comics) with JWT authentication, Flyway migrations and LGPD-compliant terms acceptance. I deployed it on Oracle Cloud with Docker Compose and Caddy in 2025.',
     'p3.tag': 'This website', 'p3.t': 'Portfolio',
     'p3.d': 'Plain HTML, CSS and JavaScript with no dependencies or build step, in Portuguese and English, with security headers (CSP, HSTS, X-Frame-Options) set on Vercel.',
@@ -132,6 +128,13 @@
     'hub.cta': 'Visit the Hub',
     'hub.obs': 'The code is private because the system stores real students’ data. I walk through the architecture and the code in a technical interview.',
     'hub.termAria': 'Terminal showing the state of the Hub in production',
+    'fis.pill': 'Own product · live',
+    'fis.title': '3D anatomy where <em>every piece of information</em> shows its source',
+    'fis.desc': 'Physiotherapy study platform with 1,830 body structures, spaced repetition, quizzes and clinical cases. Kotlin and Spring Boot 4.2 on the back end, React 19 and Three.js on the front end, an encrypted SQLite database. Installs as an app and works offline.',
+    'fis.cta': 'Open the 3D lab', 'fis.cod': 'See the code',
+    'fis.telaAria': 'Open the Fisionation 3D lab',
+    'fis.alt': 'Fisionation 3D lab with the deltoid muscle highlighted and, beside it, the card with origin, insertion, action and innervation',
+    'fis.obs': 'Real app screen. 3D models from Anatomed, Z-Anatomy and BodyParts3D, <a href="https://github.com/Everett-gi/FisioVision/blob/main/content/anatomia/LICENCA.md" target="_blank" rel="noopener">CC BY-SA</a>.',
 
     /* § 05 */
     's5.label': 'How I work',
@@ -194,7 +197,7 @@
     'f6p': 'Introduction to Cybersecurity, Digital Safety and Security Awareness, and Data Analytics Essentials.',
     'f4d': 'May 2025 → Jul 2025', 'f4t': 'Technology Residency <em>· Serratec</em>', 'f4p': 'Immersion in Python, IoT, Artificial Intelligence and Cloud, with team projects.',
     'f5t': 'Beginner Programming Track G8 <em>· Oracle ONE + Alura</em>', 'f5p': '70 hours of JavaScript logic, responsive HTML and CSS, Git and GitHub.',
-    's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a> , the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>networking and security version (in Portuguese)</a>.',
+    's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a>, the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>networking and security version (in Portuguese)</a>.',
 
     /* § 08 */
     's8.label': 'Featured certificates',
@@ -224,7 +227,6 @@
     'a6': 'Advanced. My reading and comprehension are advanced, with a score of 82/100 on the EF SET (a reading and listening test), and my speaking is advanced too. I read technical documentation in English every day.',
 
     /* contato */
-    'ct.label': "Let's talk",
     'ct.title': 'Have an opening? Tell me and <em>I’ll reply fast</em>',
     'ct.sub': 'Send me the job description or book a call. I usually reply the same day.',
     'f.nome': 'Your name', 'f.empresa': 'Company (optional)', 'f.msg': 'Tell me about the role or opportunity',

@@ -2,7 +2,7 @@
    Portfólio · interações
    - revela as seções ao rolar e anima os números
    - destaca na navegação a seção visível
-   - duplica a faixa de tecnologias para o loop contínuo
+   - duplica a faixa de instituições para o loop contínuo
    - mostra a foto (img/perfil.jpg) se ela existir
    - formulário de contato: monta a mensagem e abre o WhatsApp
    ============================================================ */
@@ -30,7 +30,7 @@
     el.dataset.animado = '1';
     var alvo = +el.dataset.contar;
     if (semAnimacao || alvo < 3) { el.textContent = formatar(alvo); return; }
-    var inicio = null, duracao = 1400;
+    var inicio = null, duracao = 700;
     function passo(ts) {
       if (!inicio) inicio = ts;
       var p = Math.min((ts - inicio) / duracao, 1);
@@ -68,8 +68,14 @@
   linksNav.forEach(function (a) { mapa[a.getAttribute('href').slice(1)] = a; });
   var secoes = Object.keys(mapa).map(function (id) { return document.getElementById(id); }).filter(Boolean);
 
+  var trilhoNav = document.querySelector('.nav-links');
   function marcar(id) {
     linksNav.forEach(function (a) { a.classList.toggle('ativo', a === mapa[id]); });
+    // No celular o menu desliza de lado: mantém a seção atual à vista
+    var link = mapa[id];
+    if (trilhoNav && link && trilhoNav.scrollWidth > trilhoNav.clientWidth) {
+      trilhoNav.scrollTo({ left: link.offsetLeft - trilhoNav.offsetLeft - (trilhoNav.clientWidth - link.offsetWidth) / 2, behavior: semAnimacao ? 'auto' : 'smooth' });
+    }
   }
   if ('IntersectionObserver' in window && secoes.length) {
     var obsNav = new IntersectionObserver(function (entradas) {
@@ -78,8 +84,8 @@
     secoes.forEach(function (s) { obsNav.observe(s); });
   }
 
-  /* ---------- faixas em loop (tecnologias e instituições): duplica os itens ---------- */
-  document.querySelectorAll('#marquee, [data-loop]').forEach(function (trilho) {
+  /* ---------- faixa de instituições em loop: duplica os itens ---------- */
+  document.querySelectorAll('[data-loop]').forEach(function (trilho) {
     Array.prototype.slice.call(trilho.children).forEach(function (item) {
       var copia = item.cloneNode(true);
       copia.setAttribute('aria-hidden', 'true');

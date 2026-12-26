@@ -3,6 +3,8 @@ import { checagem, ferramentas as f } from '../nucleo.mjs';
 checagem('retrato-esmaece', async () => {
   const page = await f.abrir('/');
   await page.waitForTimeout(1500);
+  // o retrato só aparece com foto (data-foto); aqui a classe simula uma
+  await page.evaluate(() => document.querySelector('.hero-palco .retrato').classList.add('com-foto'));
   await f.rolarPara(page, 600);
   const op = await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('.hero-palco .retrato')).opacity));
   f.afirmar(op < 0.9, `opacidade do retrato depois de rolar: ${op}`);
@@ -85,7 +87,7 @@ checagem('contraste-textos', async () => {
   await page.evaluate(CONTRASTE);
   const ruins = await page.evaluate(() => {
     const sels = ['.faixa-rotulo', '.rodape-base', '.terminal-barra span', '.tela-barra span', '.tela-total', '.cert-data', '.canal-rotulo',
-      '.graduacao-numeros dt', '.cartao-ficha dt', '.destaque-obs', '.form-obs', '.graduacao-rodape', '.mono-rotulo', '.hero-stack', '.tec-nome', '.lt-data'];
+      '.graduacao-numeros dt', '.cartao-ficha dt', '.destaque-obs', '.form-obs', '.graduacao-rodape', '.mono-rotulo', '.tec-nome', '.lt-data'];
     const out = [];
     sels.forEach((s) => document.querySelectorAll(s).forEach((el) => { const c = window.__contraste(el); if (c < 4.5) out.push(`${s} ${c.toFixed(2)}`); }));
     return [...new Set(out)];

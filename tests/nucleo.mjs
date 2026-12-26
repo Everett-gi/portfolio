@@ -19,7 +19,7 @@ const args = process.argv.slice(2);
 const SO = (args.find((a) => a.startsWith('--so=')) || '').slice(5);
 export const FOTOS = args.includes('--fotos');
 
-const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.pdf': 'application/pdf', '.json': 'application/json' };
+const TIPOS = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.pdf': 'application/pdf', '.json': 'application/json' };
 
 // Servidor estático que imita o cleanUrls da Vercel
 function servidor() {
@@ -45,8 +45,6 @@ const abertas = [];
 async function abrir(caminho = '/', { largura = 1440, altura = 900, reduzido = false, semJs = false, idioma = 'pt', aparelho = null } = {}) {
   const opcoes = aparelho ? { ...devices[aparelho] } : { viewport: { width: largura, height: altura } };
   const ctx = await navegador.newContext({ ...opcoes, reducedMotion: reduzido ? 'reduce' : 'no-preference', javaScriptEnabled: !semJs });
-  // Fontes do Google ficam de fora (a prova não depende de rede externa)
-  await ctx.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
   if (idioma === 'en') await ctx.addInitScript(() => { try { localStorage.setItem('gm_lang', 'en'); } catch (e) {} });
   const page = await ctx.newPage();
   page.erros = [];
