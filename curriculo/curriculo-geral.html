@@ -10,9 +10,7 @@
   O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
   Uma página, coluna única e texto real para os sistemas de triagem (ATS).
 -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/fontes-cv.css">
 <style>
   @page { size: A4; margin: 11mm 15mm 10mm; }
   :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; --fundo:#f6f1ec; }
@@ -30,10 +28,10 @@
   .contato b { font-weight: 600; color: var(--ink); }
 
   section { margin-bottom: 6.5pt; }
-  h2 { break-after: avoid; font-size: 8.4pt; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); margin: 0 0 4.5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
-  h2::before { content: ""; display: inline-block; width: 6pt; height: 6pt; background: var(--brand); margin-right: 6pt; vertical-align: 0.5pt; }
+  h2 { break-after: avoid; font-size: 11pt; line-height: 1.15; color: var(--ink); margin: 0 0 4.5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 5.5pt; height: 5.5pt; background: var(--brand); margin-right: 6pt; vertical-align: 1pt; }
 
-  .resumo { margin: 0; text-align: justify; hyphens: auto; }
+  .resumo { margin: 0; text-wrap: pretty; }
   strong { color: var(--ink); font-weight: 600; }
 
   .destaques { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin-top: 7pt; }

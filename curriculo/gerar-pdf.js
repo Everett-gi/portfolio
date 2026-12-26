@@ -25,7 +25,7 @@ const ARQUIVOS = [
     await pagina.goto('file://' + fonte, { waitUntil: 'networkidle' });
     await pagina.evaluate(() => document.fonts.ready);
     await pagina.emulateMedia({ media: 'print' });
-    await pagina.pdf({ path: path.join(__dirname, destino), format: 'A4', printBackground: true, preferCSSPageSize: true });
+    await pagina.pdf({ path: path.join(__dirname, destino), format: 'A4', printBackground: true, preferCSSPageSize: true, tagged: true });
     console.log('gerado:', destino);
   }
   await navegador.close();
