@@ -41,9 +41,9 @@ checagem('carrossel-contador', async () => {
       f.afirmar(e.dentro, `${largura}px q=${q}: card destacado fora da tela`);
     }
     await f.rolarPara(page, topo + 2);
-    await page.evaluate(() => document.querySelectorAll('.projetos-trilho .projeto')[2].querySelector('a').focus());
+    await page.evaluate(() => document.querySelectorAll('.projetos-trilho .projeto')[3].querySelector('a').focus());
     await page.waitForTimeout(300);
     const e = await estado(page);
-    f.afirmar(e.contador === '03' && e.i === 2 && e.dentro, `${largura}px foco no 3º: contador ${e.contador}, destacado ${e.i + 1}`);
+    f.afirmar(e.contador === '04' && e.i === 3 && e.dentro, `${largura}px foco no 4º: contador ${e.contador}, destacado ${e.i + 1}`);
   }
 });
