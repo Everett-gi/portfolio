@@ -22,7 +22,7 @@ checagem('carrossel-avanca', async () => {
   await f.rolarPara(page, (topo + fim) / 2);
   await f.foto(page, 'projetos-meio');
   await f.rolarPara(page, fim);
-  f.afirmar(await atual(page) === '06', 'fim: ' + await atual(page));
+  f.afirmar(await atual(page) === '07', 'fim: ' + await atual(page));
   f.afirmar(await ultimoDentro(page), 'o último card não ficou visível no fim');
   await f.foto(page, 'projetos-fim');
 });
