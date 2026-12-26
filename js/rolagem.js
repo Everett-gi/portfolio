@@ -130,11 +130,9 @@
   var nomeA = document.querySelector('.nome-a');
   var nomeB = document.querySelector('.nome-b');
   var retrato = document.querySelector('.hero-palco .retrato');
-  var chips = document.querySelectorAll('.hero-palco .chip');
   if (hero && nomeA && nomeB) {
     if (!R.reduzido) { dividirLetras(nomeA); dividirLetras(nomeB); }
     var sai = 0, rx = 0, ry = 0, alvoX = 0, alvoY = 0, inclinando = false;
-    var fatorChip = [40, 90, 140];
 
     var desenharRetrato = function () {
       if (!retrato) return;
@@ -149,7 +147,6 @@
       nomeA.style.transform = 'translate3d(' + (-16 * sai).toFixed(2) + 'vw,0,0)';
       nomeB.style.transform = 'translate3d(' + (16 * sai).toFixed(2) + 'vw,0,0)';
       nomeA.style.opacity = nomeB.style.opacity = (1 - sai).toFixed(3);
-      for (var i = 0; i < chips.length; i++) chips[i].style.transform = 'translate3d(0,' + (-fatorChip[i % 3] * sai).toFixed(1) + 'px,0)';
       desenharRetrato();
     };
     registrar(hero, 'vista', aoRolarHero);
@@ -369,7 +366,7 @@
     var miolo = gigante.firstElementChild;
     registrar(gigante, 'vista', function (p) {
       if (R.reduzido) return;
-      miolo.style.transform = 'translate3d(' + ((0.5 - p) * 10).toFixed(2) + 'vw,0,0)';
+      miolo.style.transform = 'translate3d(' + ((0.5 - p) * 3).toFixed(2) + 'vw,0,0)';
     });
   }
 

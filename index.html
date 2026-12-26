@@ -20,9 +20,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0807">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0807'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-style='italic' font-size='21' fill='%23ff6a4d' text-anchor='middle'%3Eg%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fontes.css">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="css/rolagem.css">
 <script type="application/ld+json">
@@ -46,13 +46,15 @@
 <a class="pular" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
 
 <!-- ============ NAV ============ -->
-<nav class="nav" aria-label="Navegação principal" data-i18n-al="nav.aria">
+<nav class="nav nav-inicial" aria-label="Navegação principal" data-i18n-al="nav.aria">
+  <div class="nav-links">
   <a href="#inicio" class="nav-link ativo" data-i18n="nav.inicio">Início</a>
   <a href="#sobre" class="nav-link nav-some" data-i18n="nav.sobre">Sobre</a>
   <a href="#projetos" class="nav-link nav-some" data-i18n="nav.projetos">Projetos</a>
   <a href="#trajetoria" class="nav-link nav-some" data-i18n="nav.trajetoria">Trajetória</a>
   <a href="#habilidades" class="nav-link nav-some" data-i18n="nav.habilidades">Habilidades</a>
   <a href="#faq" class="nav-link nav-some" data-i18n="nav.faq">FAQ</a>
+  </div>
   <span class="nav-sep nav-some" aria-hidden="true"></span>
   <button type="button" class="nav-lang" id="trocaIdioma" data-i18n="nav.lang" data-i18n-al="nav.langAria" aria-label="Ver em inglês">EN</button>
   <a href="#contato" class="nav-cta">
@@ -65,20 +67,16 @@
 
   <!-- ============ HERO ============ -->
   <header id="inicio" class="hero">
-    <div class="hero-orbes" aria-hidden="true"><span class="orbe orbe-1"></span><span class="orbe orbe-2"></span></div>
-    <div class="hero-brilho" aria-hidden="true"></div>
-
     <div class="container">
       <div class="hero-topo">
         <span class="selo-disponivel">
           <span class="selo-status"><span class="pulso"></span><span data-i18n="hero.avail">Disponível</span></span>
-          <span data-i18n="hero.badge">Aberto a estágio e vagas júnior em 2026</span>
+          <span data-i18n="hero.badge">Aberto a estágio e vagas júnior</span>
         </span>
         <span class="mono-rotulo" data-i18n="hero.local">Petrópolis · RJ, Brasil · presencial, híbrido ou remoto</span>
       </div>
 
       <div class="hero-palco">
-        <p class="hero-stack" data-i18n="hero.stack">java · spring boot · redes · segurança</p>
         <h1 class="nome-gigante">
           <span class="sr-only" data-i18n="hero.nomeSr">Gildean Monteiro, desenvolvedor full stack</span>
           <span class="nome-a" aria-hidden="true">Gildean</span>
@@ -87,21 +85,11 @@
         <p class="papel" aria-hidden="true"><span>Full Stack</span><em>·</em><span>Developer</span></p>
 
         <!-- Para mostrar sua foto: salve em img/perfil.jpg e preencha data-foto="img/perfil.jpg" -->
-        <div class="retrato" data-foto="">
-          <div class="retrato-arte" aria-hidden="true">
-            <span class="retrato-grade"></span>
-            <span class="retrato-mono">g<em>m</em></span>
-            <span class="retrato-codigo">&lt;dev fullstack=<b>"java"</b> seguranca=<b>"sim"</b> /&gt;</span>
-          </div>
-          <span class="chip chip-1"><span class="ponto"></span><span data-i18n="hero.chip1">Java 25 · Spring Boot 4</span></span>
-          <span class="chip chip-2"><span class="ponto"></span><span data-i18n="hero.chip2">Sistema no ar · 80+ usuários</span></span>
-          <span class="chip chip-3"><span class="ponto"></span><span data-i18n="hero.chip3">Ethical Hacking · HackerX</span></span>
-        </div>
+        <div class="retrato" data-foto=""></div>
       </div>
 
       <div class="hero-grid">
         <div class="hero-col">
-          <p class="hero-tag"><span class="destaque" data-i18n="hero.tagL">Estágio · Dev júnior · Segurança</span><span class="traco" aria-hidden="true"></span><span>Java · Spring · TCP/IP · Cloud</span></p>
           <p class="hero-frase" data-i18n="hero.h1">Desenvolvedor Full Stack que constrói, <em>protege</em> e mantém sistemas reais no ar.</p>
         </div>
         <div class="hero-col">
@@ -119,14 +107,6 @@
             </a>
             <a class="btn btn-ghost" href="#projetos" data-i18n="hero.cta2">Ver projetos</a>
           </div>
-        </div>
-      </div>
-
-      <div class="marquee" aria-label="Tecnologias" data-i18n-al="hero.marqueeAria">
-        <div class="marquee-trilho" id="marquee">
-          <span>Java 25</span><span>Spring Boot</span><span>Spring Security</span><span>PostgreSQL</span><span>Flyway</span>
-          <span>Docker</span><span>Oracle Cloud</span><span>AWS</span><span>Caddy</span><span>GitHub Actions</span>
-          <span>React</span><span>JavaScript</span><span>Python</span><span>JUnit 5</span><span>OWASP Top 10</span><span>Linux</span><span>TCP/IP</span><span>iptables</span><span>Git</span>
         </div>
       </div>
     </div>
@@ -269,7 +249,7 @@
           </li>
           <li>
           <article class="projeto">
-            <div class="projeto-topo"><span class="etiqueta" data-i18n="p2.tag">Projeto pessoal</span><span class="projeto-nota projeto-off" data-i18n="p2.note">fora do ar no momento</span></div>
+            <div class="projeto-topo"><span class="etiqueta" data-i18n="p2.tag">Projeto pessoal</span><span class="projeto-nota projeto-off" data-i18n="p2.note">fora do ar</span></div>
             <h3>OmniRate</h3>
             <p data-i18n="p2.d">Plataforma de avaliações de cultura pop (filmes, séries, jogos, livros, álbuns e HQs) com autenticação JWT, migrações Flyway e aceite de termos conforme a LGPD. Publiquei na Oracle Cloud com Docker Compose e Caddy em 2025.</p>
             <ul class="tags"><li>Java 21</li><li>Spring Boot</li><li>React 18</li><li>PostgreSQL</li><li>Oracle Cloud</li></ul>
@@ -358,6 +338,28 @@ postgres:     Up (<b>healthy</b>)</span>
 <span class="t-prompt">$</span> <span class="t-cursor"></span></pre>
         </div>
       </div>
+
+      <!-- destaque: o Fisionation -->
+      <div class="destaque-fisio reveal" id="fisionation">
+        <figure class="fisio-tela">
+          <a href="https://fisionation.com.br/laboratorio" target="_blank" rel="noopener" aria-label="Abrir o laboratório 3D do Fisionation" data-i18n-al="fis.telaAria">
+            <picture>
+              <source media="(max-width: 640px)" srcset="img/fisionation-laboratorio-movel.webp" width="830" height="803">
+              <img src="img/fisionation-laboratorio.webp" width="1312" height="915" loading="lazy" decoding="async" alt="Laboratório 3D do Fisionation com o músculo deltoide em destaque e, ao lado, a ficha com origem, inserção, ação e inervação" data-i18n-alt="fis.alt">
+            </picture>
+          </a>
+        </figure>
+        <div class="fisio-texto">
+          <p class="destaque-marca"><span class="destaque-logo">Fisionation</span><span class="mono-pilula" data-i18n="fis.pill">Projeto próprio · no ar</span></p>
+          <h3 class="destaque-titulo" data-i18n="fis.title">Anatomia em 3D em que <em>cada informação</em> mostra a fonte</h3>
+          <p class="destaque-desc" data-i18n="fis.desc">Plataforma de estudos de Fisioterapia com 1.830 estruturas do corpo, revisão espaçada, questões e casos clínicos. Kotlin e Spring Boot 4.2 no back-end, React 19 e Three.js no front-end, banco SQLite cifrado. Instala como app e funciona sem internet.</p>
+          <div class="fisio-acoes">
+            <a class="btn btn-brand" href="https://fisionation.com.br/laboratorio" target="_blank" rel="noopener" data-i18n="fis.cta">Abrir o laboratório 3D</a>
+            <a class="btn btn-ghost" href="https://github.com/Everett-gi/FisioVision" target="_blank" rel="noopener" data-i18n="fis.cod">Ver código</a>
+          </div>
+          <p class="destaque-obs" data-i18n="fis.obs">Tela real do app. Modelos 3D de Anatomed, Z-Anatomy e BodyParts3D, <a href="https://github.com/Everett-gi/FisioVision/blob/main/content/anatomia/LICENCA.md" target="_blank" rel="noopener">CC BY-SA</a>.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -419,8 +421,8 @@ postgres:     Up (<b>healthy</b>)</span>
       <div class="graduacao cartao reveal" id="graduacao">
         <div class="graduacao-cab">
           <div>
-            <p class="graduacao-rotulo" data-i18n="gr.label">Graduação · FAETERJ Petrópolis (FAETEC)</p>
             <h3 class="graduacao-titulo" data-i18n="gr.title">A base de <em>redes e segurança</em> por trás do código</h3>
+            <p class="graduacao-rotulo" data-i18n="gr.label">Graduação · FAETERJ Petrópolis (FAETEC)</p>
             <p class="graduacao-desc" data-i18n="gr.desc">Tecnólogo em Tecnologia da Informação e Comunicação, curso superior reconhecido pelo Conselho Estadual de Educação do RJ. Cinco períodos que vão do cabeamento ao firewall, passando por sistema operacional, banco de dados e programação.</p>
           </div>
           <dl class="graduacao-numeros">
@@ -470,7 +472,7 @@ postgres:     Up (<b>healthy</b>)</span>
         </div>
         <p class="graduacao-rodape" data-i18n="gr.foot">Último período: Métodos Quantitativos, Programação em Ambiente Visual e Legislação em Informática.</p>
       </div>
-      <p class="nota-rodape reveal" data-i18n="s7.note">Quer tudo num documento só? <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Baixe o currículo em PDF</a> , a <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>versão em inglês</a> ou a <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>versão focada em redes e segurança</a>.</p>
+      <p class="nota-rodape reveal" data-i18n="s7.note">Quer tudo num documento só? <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Baixe o currículo em PDF</a>, a <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>versão em inglês</a> ou a <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>versão focada em redes e segurança</a>.</p>
     </div>
   </section>
 
@@ -649,17 +651,16 @@ postgres:     Up (<b>healthy</b>)</span>
       <p class="contato-gigante reveal" aria-hidden="true"><span data-i18n="ct.big">Vamos <em>conversar</em></span></p>
       <div class="contato-cartao reveal">
         <div class="contato-texto">
-          <p class="contato-rotulo"><span class="quadrado"></span><span data-i18n="ct.label">Vamos conversar</span></p>
           <h2 class="titulo" data-i18n="ct.title">Tem uma vaga? Me conte e <em>respondo rápido</em></h2>
           <p class="subtitulo" data-i18n="ct.sub">Mande a descrição da vaga ou marque uma conversa. Costumo responder no mesmo dia.</p>
 
           <form class="form-contato" id="formContato" novalidate>
-            <label class="sr-only" for="fNome" data-i18n="f.nome">Seu nome</label>
-            <input id="fNome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" data-i18n-ph="f.nome" required>
-            <label class="sr-only" for="fEmpresa" data-i18n="f.empresa">Empresa (opcional)</label>
-            <input id="fEmpresa" name="empresa" type="text" autocomplete="organization" placeholder="Empresa (opcional)" data-i18n-ph="f.empresa">
-            <label class="sr-only" for="fMsg" data-i18n="f.msg">Conte sobre a vaga</label>
-            <textarea id="fMsg" name="mensagem" rows="4" placeholder="Conte sobre a vaga ou a oportunidade" data-i18n-ph="f.msg" required></textarea>
+            <label for="fNome" data-i18n="f.nome">Seu nome</label>
+            <input id="fNome" name="nome" type="text" autocomplete="name" aria-describedby="formErro" required>
+            <label for="fEmpresa" data-i18n="f.empresa">Empresa (opcional)</label>
+            <input id="fEmpresa" name="empresa" type="text" autocomplete="organization">
+            <label for="fMsg" data-i18n="f.msg">Conte sobre a vaga ou a oportunidade</label>
+            <textarea id="fMsg" name="mensagem" rows="4" aria-describedby="formErro" required></textarea>
             <p class="form-erro" id="formErro" role="alert" hidden data-i18n="f.erro">Preencha seu nome e a mensagem.</p>
             <button type="submit" class="btn btn-brand btn-bloco" data-i18n="f.enviar">Enviar pelo WhatsApp</button>
             <p class="form-obs" data-i18n="f.obs">Nada é salvo neste site: o formulário só monta a mensagem e abre o WhatsApp.</p>
@@ -711,7 +712,7 @@ postgres:     Up (<b>healthy</b>)</span>
       </div>
       <div>
         <p class="rodape-titulo" data-i18n="ft.proj">Projetos e credenciais</p>
-        <ul><li><a href="https://atleticadragoes.com.br" target="_blank" rel="noopener">Hub Atlética Dragões</a></li><li><a href="certificados.html" data-i18n="ft.certs">Todos os certificados</a></li><li><a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download data-i18n="ft.resumeEn">Resume in English (PDF)</a></li></ul>
+        <ul><li><a href="https://atleticadragoes.com.br" target="_blank" rel="noopener">Hub Atlética Dragões</a></li><li><a href="https://fisionation.com.br" target="_blank" rel="noopener">Fisionation</a></li><li><a href="certificados.html" data-i18n="ft.certs">Todos os certificados</a></li><li><a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download data-i18n="ft.resumeEn">Resume in English (PDF)</a></li></ul>
       </div>
       <div>
         <p class="rodape-titulo" data-i18n="ft.ct">Contato</p>

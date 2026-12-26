@@ -4,9 +4,13 @@ Portfólio pessoal de Gildean Monteiro do Nascimento, desenvolvedor full stack j
 
 **Stack:** HTML, CSS e JavaScript puros. Sem dependências e sem build. Deploy estático na Vercel com cabeçalhos de segurança (CSP, HSTS, X-Frame-Options).
 
-**Design:** fundo escuro quente, coral de destaque, títulos em Geist com uma palavra em Instrument Serif itálico e rótulos em JetBrains Mono, com seções numeradas (§ 01, § 02…). Inspirado no layout de thainanprado.com.br; todo o conteúdo é meu.
+**Design:** fundo escuro quente, coral de destaque, títulos em Geist com uma palavra em Instrument Serif itálico e rótulos em JetBrains Mono, com seções numeradas (§ 01, § 02…). Botões chapados com texto escuro sobre o coral (contraste acima de 7:1), nenhum texto abaixo de 12 px e uma sombra só, sem brilhos. Inspirado no layout de thainanprado.com.br; todo o conteúdo é meu.
 
 **Rolagem viva:** o site reage à rolagem: o nome gigante se abre no topo, o manifesto do Sobre acende palavra por palavra, as habilidades viram sanfona com uma tela de código, os projetos passam num carrossel horizontal, as linhas do tempo se preenchem com um ponto que desce e a troca de idioma passa por uma cortina. A coreografia foi inspirada no portfólio do [JhotaDev](https://github.com/JhotaDev/portfolio); o código é próprio, sem bibliotecas. Quem usa "reduzir movimento" no sistema vê tudo pronto, sem nada preso na tela, e sem JavaScript o conteúdo inteiro continua aparecendo.
+
+**Fontes:** Geist, Instrument Serif e JetBrains Mono (SIL Open Font License, em `fonts/OFL.txt`), hospedadas no próprio site: nenhuma página pede nada a outro servidor.
+
+**Imagem do Fisionation:** tela real do app. Os modelos 3D são de Anatomed, Z-Anatomy e BodyParts3D, sob CC BY-SA, e o crédito aparece ao lado da imagem.
 
 **Ícones de tecnologia:** [Devicon](https://github.com/devicons/devicon) (licença MIT), hospedados em `img/tech/`; os que não existem lá foram desenhados à mão no mesmo diretório.
 
@@ -17,20 +21,23 @@ portfolio/
 ├── index.html               # página principal: hero, § 01 Sobre, § 02 Encaixe, § 03 Projetos, § 04 Processo, § 05 Trajetória, § 06 Certificados, § 07 Habilidades, § 08 Stack, § 09 FAQ, contato
 ├── certificados.html        # arquivo completo de certificados, com filtro, busca e modal
 ├── css/styles.css           # identidade visual (tokens em :root, no topo)
+├── css/fontes.css           # fontes do site; css/fontes-cv.css tem os pesos fixos usados nos PDFs
 ├── css/rolagem.css          # tudo que é animado pela rolagem (hero, manifesto, sanfona, carrossel, linhas do tempo, ícones, cortina)
 ├── js/
 │   ├── i18n.js              # português (no HTML) + dicionário em inglês
 │   ├── main.js              # revelações, números, menu ativo, foto opcional, sanfona, terminal, formulário → WhatsApp
 │   ├── rolagem.js           # motor de rolagem: progresso de cada bloco (--p), hero, manifesto, carrossel, linhas do tempo
 │   └── certificados.js      # dados dos certificados + filtros + busca + modal
+├── fonts/                   # arquivos .woff2 e a licença
 ├── img/
+│   ├── fisionation-*.webp   # tela do Fisionation (desktop e recorte de celular)
 │   ├── og-image.png         # imagem de pré-visualização (LinkedIn, WhatsApp)
 │   ├── tech/                # ícones das tecnologias (SVG)
 │   └── certificados/        # imagens dos certificados
 ├── curriculo/
 │   ├── curriculo.html       # fonte do currículo em português
 │   ├── resume-en.html       # fonte do currículo em inglês
-│   ├── gerar-pdf.js         # gera os dois PDFs a partir dos HTMLs
+│   ├── gerar-pdf.js         # gera os quatro PDFs a partir dos HTMLs
 │   ├── Gildean_Monteiro_Curriculo.pdf
 │   └── Gildean_Monteiro_Resume_EN.pdf
 ├── tests/                   # provas no navegador (Playwright): node tests/verifica.mjs
@@ -59,7 +66,7 @@ Para mudar um texto: edite o português no HTML e a mesma chave no bloco `EN` de
 
 | O que mudar                 | Onde |
 | --------------------------- | ---- |
-| **Colocar sua foto**        | salve em `img/perfil.jpg` (3:4, ~800×1066) e preencha `data-foto="img/perfil.jpg"` no `<div class="retrato">` do `index.html`. Sem foto, aparece o monograma. |
+| **Colocar sua foto**        | salve em `img/perfil.jpg` (3:4, ~800×1066) e preencha `data-foto="img/perfil.jpg"` no `<div class="retrato">` do `index.html`. Sem foto, o nome ocupa o topo sozinho. |
 | Cores                       | `css/styles.css` → bloco `:root` |
 | Números da seção Sobre      | `index.html` → atributos `data-contar` |
 | Projetos                    | `index.html` → § 03, cada `<li>` do `.projetos-trilho` é um card do carrossel (a ordem do HTML é a ordem na tela; o contador se ajusta sozinho) |
