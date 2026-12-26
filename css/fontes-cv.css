@@ -1,0 +1,6 @@
+/* Geist em pesos fixos para os currículos: a versão variável vira fonte "Type 3" no PDF,
+   que imprime pior e que alguns leitores automáticos não entendem. */
+@font-face { font-family: 'Geist'; src: url('../fonts/geist-400.woff2') format('woff2'); font-weight: 400; }
+@font-face { font-family: 'Geist'; src: url('../fonts/geist-500.woff2') format('woff2'); font-weight: 500; }
+@font-face { font-family: 'Geist'; src: url('../fonts/geist-600.woff2') format('woff2'); font-weight: 600; }
+@font-face { font-family: 'Geist'; src: url('../fonts/geist-700.woff2') format('woff2'); font-weight: 700; }
