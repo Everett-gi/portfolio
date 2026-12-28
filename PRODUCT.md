@@ -66,6 +66,7 @@ Descreve o site de hoje. Não foi marcado como compromisso fixo, então um traba
 
 - Inglês é "avançado". Não escrever fluente nem C2.
 - Ainda não houve emprego com carteira assinada em TI, e o FAQ diz isso abertamente.
+- Emprego atual: Auxiliar de Logística na Shopee, desde dez/2026. Não escrever que pode começar de imediato.
 - O emprego na Estapar está encerrado (nov/2025 a set/2026).
 - OmniRate está fora do ar. DocSage está em desenvolvimento.
 - A formação Hackers do Bem está em andamento. A graduação tem conclusão prevista para 2027.
