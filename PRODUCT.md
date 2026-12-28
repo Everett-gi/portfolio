@@ -37,7 +37,7 @@ Apoiam essa posição a graduação centrada em redes, sistemas e segurança, e 
 
 - Site estático publicado na Vercel a cada push na `main`. Repositório público.
 - Duas páginas: `index.html` (página única com seções § 01 a § 09 e contato) e `certificados.html` (arquivo com filtro, busca e modal).
-- Nove currículos em PDF, gerados de HTML por `curriculo/gerar-pdf.js`: desenvolvimento (PT), inglês, redes e segurança, geral (atendimento e administrativo), automação e IA, suporte técnico, dados, estágio web e administrativo. O site tem link para todos, menos o geral e o administrativo, que são enviados direto. Os HTMLs são em coluna única, com texto real, para leitura por sistemas de triagem.
+- Dez currículos em PDF, gerados de HTML por `curriculo/gerar-pdf.js`: desenvolvimento (PT), inglês, redes e segurança, geral (atendimento e administrativo), automação e IA, suporte técnico, dados, estágio web, administrativo e growth com IA. O site tem link para todos, menos o geral, o administrativo e o de growth, que são enviados direto. Os HTMLs são em coluna única, com texto real, para leitura por sistemas de triagem.
 - `?lang=en` abre o site direto em inglês, para recrutadores de fora.
 - Provas no navegador com Playwright: `node tests/verifica.mjs`.
 
