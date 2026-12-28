@@ -121,7 +121,15 @@ strong { color: var(--ink); font-weight: 500; }
 .hero-topo { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; padding-bottom: 24px; margin-bottom: 40px; border-bottom: 1px solid var(--line); animation: fadeUp .8s ease both; }
 .selo-disponivel { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 8px; background: rgba(245, 236, 226, .04); border: 1px solid var(--line-2); border-radius: 999px; font-size: 14px; color: var(--ink-2); }
 .selo-status { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; background: rgba(122, 220, 193, .12); border-radius: 999px; font-family: var(--font-mono); font-size: var(--rotulo); font-weight: 500; color: var(--mint-2); letter-spacing: .06em; text-transform: uppercase; }
-.pulso { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+.pulso { position: relative; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+.pulso::after, .ponto-mint::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--mint); opacity: 0; animation: pulso 2.4s cubic-bezier(.23, 1, .32, 1) infinite; }
+@keyframes pulso { from { transform: scale(1); opacity: .9; } 70%, to { transform: scale(3); opacity: 0; } }
+/* ligar ou parar as animações: só aparece para quem tem "reduzir movimento" no sistema */
+.troca-mov { display: none; align-items: center; gap: 8px; min-height: 40px; margin-right: auto; padding: 8px 16px 8px 13px; font-size: 14px; font-weight: 500; color: var(--brand-2); background: rgba(255, 106, 77, .08); border: 1px solid rgba(255, 106, 77, .45); border-radius: 999px; cursor: pointer; }
+.troca-mov:hover { background: rgba(255, 106, 77, .16); }
+.troca-mov .mov-parar, .vivo .troca-mov .mov-ligar { display: none; }
+.troca-mov .mov-ligar, .vivo .troca-mov .mov-parar { display: inline-flex; align-items: center; gap: 8px; }
+@media (prefers-reduced-motion: reduce) { .js .troca-mov { display: inline-flex; } }
 .mono-rotulo { font-family: var(--font-mono); font-size: var(--rotulo); color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
 
 .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; }
@@ -169,7 +177,7 @@ strong { color: var(--ink); font-weight: 500; }
 .cartao-ficha dt { font-family: var(--font-mono); color: var(--subtle); text-transform: uppercase; font-size: var(--rotulo); letter-spacing: .06em; }
 .cartao-ficha dd { margin: 0; color: var(--ink); font-weight: 500; text-align: right; font-size: 15px; }
 .status-ok { color: var(--mint-2) !important; display: inline-flex; align-items: center; gap: 7px; }
-.ponto-mint { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+.ponto-mint { position: relative; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
 .cartao-ficha .btn { width: 100%; }
 
 .metricas { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 64px; border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
@@ -469,6 +477,6 @@ strong { color: var(--ink); font-weight: 500; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .js .reveal { opacity: 1; transform: none; }
+  :root:not(.vivo), :root:not(.vivo) *, :root:not(.vivo) *::before, :root:not(.vivo) *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .js:not(.vivo) .reveal { opacity: 1; transform: none; }
 }

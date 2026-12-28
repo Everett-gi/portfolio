@@ -6,7 +6,7 @@ Portfólio pessoal de Gildean Monteiro do Nascimento, em busca de estágio ou va
 
 **Design:** fundo escuro quente, coral de destaque, títulos em Geist com uma palavra em Instrument Serif itálico e rótulos em JetBrains Mono, com seções numeradas (§ 01, § 02…). Botões chapados com texto escuro sobre o coral (contraste acima de 7:1), nenhum texto abaixo de 12 px e uma sombra só, sem brilhos. Inspirado no layout de thainanprado.com.br; todo o conteúdo é meu.
 
-**Rolagem viva:** o site reage à rolagem: o nome gigante se abre no topo, o manifesto do Sobre acende palavra por palavra, as habilidades viram sanfona com uma tela de código, os projetos passam num carrossel horizontal, as linhas do tempo se preenchem com um ponto que desce e a troca de idioma passa por uma cortina. A coreografia foi inspirada no portfólio do [JhotaDev](https://github.com/JhotaDev/portfolio); o código é próprio, sem bibliotecas. Quem usa "reduzir movimento" no sistema vê tudo pronto, sem nada preso na tela, e sem JavaScript o conteúdo inteiro continua aparecendo.
+**Rolagem viva:** o site reage à rolagem: o nome gigante se abre no topo, o manifesto do Sobre acende palavra por palavra, as habilidades viram sanfona com uma tela de código, os projetos passam num carrossel horizontal, as linhas do tempo se preenchem com um ponto que desce e a troca de idioma passa por uma cortina. A coreografia foi inspirada no portfólio do [JhotaDev](https://github.com/JhotaDev/portfolio); o código é próprio, sem bibliotecas. Quem usa "reduzir movimento" no sistema (no Windows, "Efeitos de animação" desligado) vê tudo pronto, sem nada preso na tela, e ganha no topo o botão **Ligar animações**, que vale só para este site e fica salvo. Sem JavaScript o conteúdo inteiro continua aparecendo.
 
 **Fontes:** Geist, Instrument Serif e JetBrains Mono (SIL Open Font License, em `fonts/OFL.txt`), hospedadas no próprio site: nenhuma página pede nada a outro servidor.
 
@@ -25,6 +25,7 @@ portfolio/
 ├── css/rolagem.css          # tudo que é animado pela rolagem (hero, manifesto, sanfona, carrossel, linhas do tempo, ícones, cortina)
 ├── js/
 │   ├── i18n.js              # português (no HTML) + dicionário em inglês
+│   ├── movimento.js         # decide se o site anima: preferência do sistema + botão do topo (carregado no <head>)
 │   ├── main.js              # revelações, números, menu ativo, foto opcional, sanfona, terminal, formulário → WhatsApp
 │   ├── rolagem.js           # motor de rolagem: progresso de cada bloco (--p), hero, manifesto, carrossel, linhas do tempo
 │   └── certificados.js      # dados dos certificados + filtros + busca + modal
@@ -38,6 +39,7 @@ portfolio/
 │   ├── curriculo.html       # fonte do currículo em português
 │   ├── resume-en.html       # fonte do currículo em inglês
 │   ├── gerar-pdf.js         # gera os sete PDFs a partir dos HTMLs
+│   ├── curriculo-*.html     # versões por área: redes e segurança, geral, automação e IA, suporte, dados
 │   ├── Gildean_Monteiro_Curriculo.pdf
 │   └── Gildean_Monteiro_Resume_EN.pdf
 ├── tests/                   # provas no navegador (Playwright): node tests/verifica.mjs

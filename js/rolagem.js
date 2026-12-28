@@ -14,7 +14,6 @@
 (function () {
   'use strict';
 
-  var mqReduz = window.matchMedia('(prefers-reduced-motion: reduce)');
   var mqMovel = window.matchMedia('(max-width: 860px), (pointer: coarse)');
   var itens = [];
   var agendado = false;
@@ -22,7 +21,7 @@
   function clamp(v, a, b) { return v < a ? a : (v > b ? b : v); }
 
   var R = window.Rolagem = {
-    reduzido: mqReduz.matches,
+    reduzido: window.Movimento.reduzido(),
     movel: mqMovel.matches,
     clamp: clamp,
     aoMedir: [],
@@ -94,7 +93,7 @@
   document.addEventListener('i18n:changed', medirDepois);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(medirDepois);
   if ('ResizeObserver' in window) new ResizeObserver(medirDepois).observe(document.body);
-  if (mqReduz.addEventListener) mqReduz.addEventListener('change', function () { R.reduzido = mqReduz.matches; });
+  window.Movimento.aoMudar(function () { R.reduzido = window.Movimento.reduzido(); });
 
   /* ---------- barra de progresso de leitura ---------- */
   var barra = document.querySelector('.barra-progresso');

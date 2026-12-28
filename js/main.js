@@ -11,7 +11,7 @@
 
   var raiz = document.documentElement;
   raiz.classList.add('js');
-  var semAnimacao = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var semAnimacao = window.Movimento.reduzido();
   var WHATSAPP = '5524981312273';
 
   function idioma() { return (window.i18n && window.i18n.lang) || 'pt'; }

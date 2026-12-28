@@ -40,6 +40,7 @@
     /* hero */
     'hero.avail': 'Available',
     'hero.badge': 'Open to internships and junior roles',
+    'mov.ligar': 'Turn on animations', 'mov.parar': 'Stop animations',
     'hero.local': 'Petrópolis · RJ, Brazil · on-site, hybrid or remote',
     'hero.nomeSr': 'Gildean Monteiro, full stack development, networking and security',
     'hero.papel': 'Networking &amp; security',
@@ -345,7 +346,7 @@
   // Troca com cortina: um painel sobe com a sigla, os textos trocam por trás e ele sai por cima
   var cortina = null, trocando = false;
   function trocarComCortina(lang) {
-    var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var reduzido = window.Movimento.reduzido();
     if (reduzido || !document.body) { definir(lang); return; }
     if (trocando) return;
     trocando = true;

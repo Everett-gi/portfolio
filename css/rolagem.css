@@ -22,7 +22,7 @@
 .js .titulo.visivel .mascara > span, .js .visivel .titulo:not(.reveal) .mascara > span { transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .titulo .mascara > span { transform: none; }
+  .js:not(.vivo) .titulo .mascara > span { transform: none; }
 }
 
 /* ============================================================
@@ -115,10 +115,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .manifesto { height: auto; }
-  .js .manifesto-preso { position: static; height: auto; min-height: 0; }
-  .js .palavra, .js .palavra.acesa { color: var(--ink); }
-  .js .manifesto-texto strong .palavra { color: var(--brand-2); }
+  .js:not(.vivo) .manifesto { height: auto; }
+  .js:not(.vivo) .manifesto-preso { position: static; height: auto; min-height: 0; }
+  .js:not(.vivo) .palavra, .js:not(.vivo) .palavra.acesa { color: var(--ink); }
+  .js:not(.vivo) .manifesto-texto strong .palavra { color: var(--brand-2); }
 }
 
 /* ============================================================
@@ -207,7 +207,7 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .js .de-lado.visivel li:nth-child(4) { transition-delay: .43s; }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .de-lado.reveal, .js .de-lado.reveal[data-lado="dir"], .js .de-lado li { transform: none; opacity: 1; }
+  .js:not(.vivo) .de-lado.reveal, .js:not(.vivo) .de-lado.reveal[data-lado="dir"], .js:not(.vivo) .de-lado li { transform: none; opacity: 1; }
 }
 
 /* entradas laterais não podem criar rolagem horizontal (clip não quebra o sticky) */
@@ -254,7 +254,7 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .js .terminal.digitando .terminal-corpo { animation: revelarLinhas 2.4s steps(var(--linhas, 16), end) .2s forwards; }
 @keyframes revelarLinhas { to { clip-path: inset(0 0 0 0); } }
 @media (prefers-reduced-motion: reduce) {
-  .js .terminal-corpo { clip-path: none; }
+  .js:not(.vivo) .terminal-corpo { clip-path: none; }
 }
 .projetos-preso > .container { width: 100%; }
 
@@ -282,8 +282,12 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .tempo .lt-data { grid-area: data; margin: 3px 0 0; font-family: var(--font-mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; }
 .tempo li p { grid-area: desc; font-size: 16px; color: var(--muted); line-height: 1.65; }
 .tempo li p a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
-.js .tempo li { opacity: .88; transition: opacity .5s ease; }
-.js .tempo li.ativo { opacity: 1; }
+/* cada etapa sai da linha e ganha cor quando o ponto chega (só cor e posição: o texto apagado segue legível) */
+.js .tempo li { transform: translateX(-12px); transition: transform .7s var(--ease-out); }
+.js .tempo li h4, .js .tempo li h4 em { color: var(--subtle); transition: color .5s ease; }
+.js .tempo li.ativo { transform: none; }
+.js .tempo li.ativo h4 { color: var(--ink); }
+.js .tempo li.ativo h4 em { color: var(--brand-2); }
 
 @media (max-width: 860px) {
   .tempo { padding-left: 34px; }
@@ -301,11 +305,11 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 }
 html:not(.js) .processo::before { display: none; }
 .js .processo li { transition: background-color .5s ease; }
-.js .processo li .processo-num { color: var(--subtle); transition: color .5s ease; }
-.js .processo li h3, .js .processo li p { opacity: .88; transition: opacity .5s ease; }
+.js .processo li .processo-num { color: var(--subtle); transform: translateY(8px); transition: color .5s ease, transform .7s var(--ease-out); }
+.js .processo li h3 { color: var(--subtle); transition: color .5s ease; }
 .js .processo li.aceso { background: rgba(255, 106, 77, .04); }
-.js .processo li.aceso .processo-num { color: var(--brand-2); }
-.js .processo li.aceso h3, .js .processo li.aceso p { opacity: 1; }
+.js .processo li.aceso .processo-num { color: var(--brand-2); transform: none; }
+.js .processo li.aceso h3 { color: var(--ink); }
 
 /* ============================================================
    STACK · ícones em círculos que ganham cor
@@ -333,7 +337,7 @@ html:not(.js) .processo::before { display: none; }
 .js .tec-grupo.reveal { transform: none; }
 @media (max-width: 1020px) { .tec-grupos { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .tec-grupos { grid-template-columns: 1fr; gap: 40px; } }
-@media (prefers-reduced-motion: reduce) { .js .tec-grupo .tec-grade li { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .js:not(.vivo) .tec-grupo .tec-grade li { opacity: 1; transform: none; } }
 
 /* ============================================================
    ACABAMENTO · faixa em loop, certificados, FAQ, contato, cortina
@@ -375,9 +379,9 @@ html:not(.js) .processo::before { display: none; }
 .cortina.cortina-sai { visibility: visible; transform: translateY(-100%); transition: transform .45s var(--ease-in-out); }
 
 @media (prefers-reduced-motion: reduce) {
-  .js .faixa-lista[data-loop] { flex-wrap: wrap; justify-content: center; width: auto; }
-  .js .faixa-lista[data-loop] li[aria-hidden="true"] { display: none; }
-  .faixa-janela { -webkit-mask-image: none; mask-image: none; }
+  .js:not(.vivo) .faixa-lista[data-loop] { flex-wrap: wrap; justify-content: center; width: auto; }
+  .js:not(.vivo) .faixa-lista[data-loop] li[aria-hidden="true"] { display: none; }
+  :root:not(.vivo) .faixa-janela { -webkit-mask-image: none; mask-image: none; }
 }
 
 /* o card que o contador aponta */

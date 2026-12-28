@@ -249,7 +249,7 @@
   var vazio = document.getElementById('arquivoVazio');
   var contagem = document.getElementById('contagem');
   var busca = document.getElementById('busca');
-  var semAnimacao = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var semAnimacao = window.Movimento.reduzido();
 
   /* ---------- modal de inspeção ---------- */
   var modal = document.getElementById('modalCred');
