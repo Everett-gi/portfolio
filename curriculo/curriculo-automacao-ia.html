@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão automação e IA: automação de processos, agentes com LLMs e apoio às áreas.
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Uma página, coluna única e texto real para os sistemas de triagem (ATS).
+-->
+<link rel="stylesheet" href="../css/fontes-cv.css">
+<style>
+  @page { size: A4; margin: 11mm 15mm 10mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.3pt; line-height: 1.37; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 8pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 8pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+  .contato b { font-weight: 600; color: var(--ink); }
+
+  section { margin-bottom: 6.5pt; }
+  h2 { break-after: avoid; font-size: 11pt; line-height: 1.15; color: var(--ink); margin: 0 0 4.5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 5.5pt; height: 5.5pt; background: var(--brand); margin-right: 6pt; vertical-align: 1pt; }
+
+  .resumo { margin: 0; text-wrap: pretty; }
+  strong { color: var(--ink); font-weight: 600; }
+
+
+  .item { margin-bottom: 5pt; break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 1pt; }
+  ul { margin: 1.5pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.2pt; }
+  li::marker { color: var(--brand); }
+
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 1.6pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 25mm 1fr; column-gap: 8pt; row-gap: 1.2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 13mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Automação de Processos e Agentes de IA · Python · LLMs · Cibersegurança</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span><b>WhatsApp</b> (24) 98131-2273</span>
+      <span><b>Ligações</b> (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://github.com/Everett-gi">github.com/Everett-gi</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Estudante da reta final de Tecnologia da Informação e Comunicação (FAETERJ) que <strong>entende o processo antes de automatizar</strong>.
+      Construí assistentes com LLMs, um RAG em Python que cita a fonte e um painel que dá autonomia a uma equipe não técnica. Tenho
+      certificação em Ethical Hacking e <strong>mais de 6 anos em atendimento e operação</strong>. Quero levar isso a processos de crédito,
+      formalização e conciliação, ensinando as áreas a automatizar com segurança.
+    </p>
+  </section>
+
+  <section>
+    <h2>Projetos de automação e IA</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Criador e responsável, plataforma em produção com 80+ contas</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub"><a href="https://atleticadragoes.com.br">atleticadragoes.com.br</a> · Java, Spring Boot, PostgreSQL, Groq, Docker, GitHub Actions, Oracle Cloud</p>
+      <ul>
+        <li><strong>Autonomia para a área:</strong> criei um painel para a diretoria alterar preços, kits, promoções e formas de pagamento da
+          loja; antes, cada mudança exigia código e deploy. O fluxo tem rascunho, validação, publicação, histórico e auditoria.</li>
+        <li><strong>Assistente de IA:</strong> FAQ e cache respondem primeiro, sem custo; o LLM entra só no restante, com teste diário.</li>
+        <li><strong>Segurança:</strong> encontrei e corrigi um XSS armazenado e uma rota que expunha dados; 1.600+ testes automatizados.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">DocSage <em>· Perguntas e respostas sobre documentos (RAG)</em></p>
+        <span class="item-data">set/2026</span>
+      </div>
+      <p class="item-sub"><a href="https://github.com/Everett-gi/docsage">github.com/Everett-gi/docsage</a> · Python, FastAPI, PostgreSQL + pgvector, Claude (API da Anthropic), Docker</p>
+      <ul>
+        <li>Recebe um PDF ou TXT, como um contrato, e <strong>responde em linguagem natural citando o trecho de origem</strong>; se a informação
+          não está no documento, o modelo é instruído a dizer isso.</li>
+        <li>Embeddings gerados no próprio servidor, validação dos arquivos e CI com testes e varreduras de segurança.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Astra <em>· Assistente pessoal com IA</em></p>
+        <span class="item-data">out/2026</span>
+      </div>
+      <p class="item-sub">TypeScript, Cloudflare Workers, Groq e Gemini · código privado</p>
+      <ul>
+        <li><strong>Tria e-mails com LLM</strong> em ação, informação e ruído, com resumo de uma frase; se a IA falha, uma regra fixa assume.
+          Reúne agenda, e-mails, prazos e notícias num briefing diário e envia avisos.</li>
+        <li>Trata o texto dos e-mails como dado, nunca como instrução (defesa contra prompt injection), e cifra as credenciais.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Produção de vídeos com IA <em>· Processo automatizado com aprovação humana</em></p>
+        <span class="item-data">nov/2026</span>
+      </div>
+      <p class="item-sub">Python, Claude Code, MCPs, FFmpeg · código privado</p>
+      <ul>
+        <li><strong>Mapeei as etapas</strong>, com quatro pontos de aprovação, e documentei o fluxo: 30+ vídeos curtos produzidos.</li>
+        <li>Scripts em Python chamam LLMs e APIs de voz, trocam de modelo quando um falha e conferem o resultado final.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência profissional e liderança</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li>Liderei a operação de uma unidade com <strong>700+ clientes por dia</strong>: escala, delegação, recursos e melhoria de processos.
+          Promovido após atuar como atendente (ago/2018 – dez/2020).</li>
+      </ul>
+    </div>
+
+    <ul class="compacto">
+      <li><span><b>Atlética Dragões e FAETERJ</b> · Presidente e Conselheiro Acadêmico: ponte entre alunos e direção.</span><span class="item-data">mai/2024 – atual</span></li>
+      <li><span><b>Estapar</b> · Controlador de Estacionamento: sistemas de acesso e ocorrências em tempo real.</span><span class="item-data">nov/2025 – set/2026</span></li>
+      <li><span><b>Odonto Company e CIEE</b> · Recepcionista e Jovem Aprendiz: atendimento e rotina administrativa.</span><span class="item-data">jun/2024 – jul/2025</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Formação e cursos</h2>
+    <ul class="compacto">
+      <li><span><b>FAETERJ</b> · Tecnólogo em Tecnologia da Informação e Comunicação (28 de 31 disciplinas)</span><span class="item-data">mar/2024 – previsão 2027</span></li>
+      <li><span><b>Serratec</b> · Residência em Tecnologia: Python, IoT, Inteligência Artificial e Cloud</span><span class="item-data">mai/2025 – jul/2025</span></li>
+    </ul>
+    <ul>
+      <li><strong>IA e dados:</strong> Imersão Agentes de IA (Hashtag, 8 h, 2026) · Fundamentos da Análise de Dados (Cisco, 2026)</li>
+      <li><strong>Segurança:</strong> Ethical Hacking (HackerX, 2026) · Hackers do Bem (MCTI/RNP, em andamento) · LGPD (Bradesco, 2024)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <dl class="skills">
+      <dt>IA e agentes</dt><dd>LLMs (Claude, Gemini e modelos via Groq), RAG, embeddings, prompts, Claude Code, MCP</dd>
+      <dt>Automação</dt><dd>Python (FastAPI, pytest, scripts), APIs REST, rotinas agendadas, GitHub Actions, Docker, Git, Linux</dd>
+      <dt>Processos</dt><dd>Mapeamento de etapas, gargalos e exceções; documentação de fluxos; aprovação humana</dd>
+      <dt>Dados e código</dt><dd>PostgreSQL, SQL, Java, Kotlin, TypeScript, JavaScript, C, C++</dd>
+      <dt>Segurança</dt><dd>OWASP Top 10, LGPD, OAuth2, controle de acesso, gestão de segredos</dd>
+      <dt>Idiomas</dt><dd>Português nativo; inglês avançado em leitura e compreensão (EF SET 82/100)</dd>
+    </dl>
+  </section>
+
+</main>
+</body>
+</html>
