@@ -153,7 +153,7 @@
     'st3': 'Data', 'st5': 'Security &amp; AI',
 
     /* § 07 */
-    's7.label': 'Experience and education',
+    's7.label': 'Education and experience',
     's7.title': 'A journey <em>built by doing</em>',
     's7.sub': 'Technology in my studies and projects; customer service and leadership at work. Both show in the way I work.',
     's7.exp': 'Work experience', 's7.edu': 'Education and courses',

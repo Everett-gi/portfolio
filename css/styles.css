@@ -266,7 +266,7 @@ strong { color: var(--ink); font-weight: 500; }
 /* § 07 trajetória */
 .lt-data { display: block; font-family: var(--font-mono); font-size: var(--rotulo); color: var(--brand-2); letter-spacing: .06em; margin-bottom: 6px; }
 /* graduação (FAETERJ): números do curso + grade por área */
-.graduacao { margin-top: 18px; padding: 34px; scroll-margin-top: 90px; }
+.graduacao { padding: 34px; scroll-margin-top: 90px; }
 .graduacao-cab { display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: end; padding-bottom: 26px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
 .graduacao-rotulo { font-size: 15px; font-weight: 500; color: var(--ink-2); margin-bottom: 14px; }
 .graduacao-titulo { font-size: clamp(22px, 2.4vw, 30px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 8px; text-wrap: balance; }
