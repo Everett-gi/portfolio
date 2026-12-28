@@ -1,8 +1,7 @@
 /* ============================================================
    Portfólio · camada "viva na rolagem"
-   Tudo que anima fica sob html.js e é anulado com
-   prefers-reduced-motion. O progresso de cada bloco chega do
-   js/rolagem.js pela variável --p (0 a 1).
+   Tudo que anima fica sob html.js. O progresso de cada bloco
+   chega do js/rolagem.js pela variável --p (0 a 1).
    ============================================================ */
 
 :root {
@@ -21,17 +20,13 @@
 .js .titulo .mascara > span { transform: translateY(110%); transition: transform .9s var(--ease-out); }
 .js .titulo.visivel .mascara > span, .js .visivel .titulo:not(.reveal) .mascara > span { transform: none; }
 
-@media (prefers-reduced-motion: reduce) {
-  .js .titulo .mascara > span { transform: none; }
-}
-
 /* ============================================================
    HERO · nome gigante dividido, retrato no meio
    ============================================================ */
 @keyframes aparecer { from { opacity: 0; } to { opacity: 1; } }
 @keyframes subirLetra { from { opacity: 0; transform: translateY(.42em); } to { opacity: 1; transform: none; } }
 
-.hero-palco { position: relative; margin-bottom: clamp(36px, 6svh, 64px); }
+.hero-palco { position: relative; margin-bottom: clamp(36px, 5svh, 64px); }
 .nome-gigante {
   position: relative; z-index: 3; display: grid; margin: 0; pointer-events: none; font-size: clamp(64px, min(16vw, 24svh), 248px); font-weight: 600; line-height: .84;
   letter-spacing: -0.045em; color: var(--ink);
@@ -66,7 +61,10 @@
   font-size: clamp(26px, 3.1vw, 42px); font-weight: 500; line-height: 1.08; letter-spacing: -0.025em;
   text-wrap: balance; animation: fadeUp .8s .45s ease both;
 }
-.hero-col .hero-bio { margin-bottom: 26px; }
+.hero-col .hero-bio { margin-bottom: 22px; }
+.hero-cv2 { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--ink-2); animation: fadeUp .8s .25s ease both; }
+.hero-cv2 a { font-weight: 500; color: var(--brand-2); text-decoration: underline; text-decoration-color: rgba(255, 106, 77, .45); text-underline-offset: 4px; }
+.hero-cv2 a:hover { text-decoration-color: currentColor; }
 
 /* notebook baixo (1366x768): o botão do currículo cabe na primeira tela */
 @media (min-width: 861px) and (max-height: 820px) {
@@ -82,7 +80,8 @@
 @media (max-width: 860px) {
   .hero-palco { display: flex; flex-direction: column; margin-bottom: 44px; }
   .nome-gigante { font-size: clamp(56px, 19.5vw, 150px); order: 2; }
-  .papel { position: static; order: 3; margin-top: 18px; }
+  .papel { position: static; order: 3; margin-top: 18px; flex-wrap: wrap; }
+  .papel span { white-space: nowrap; }
   .hero-palco .retrato { position: relative; left: auto; top: auto; translate: none; order: 4; margin: 34px auto 0; width: min(58vw, 240px); }
   .hero-grid { grid-template-columns: 1fr; gap: 24px; }
 }
@@ -108,13 +107,6 @@
   .js .manifesto { height: 200vh; }
   .manifesto-preso { padding: 84px 0 96px; }
   .manifesto-texto { font-size: clamp(19px, min(6.2vw, 3.6vh), 34px); line-height: 1.18; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .js .manifesto { height: auto; }
-  .js .manifesto-preso { position: static; height: auto; min-height: 0; }
-  .js .palavra, .js .palavra.acesa { color: var(--ink); }
-  .js .manifesto-texto strong .palavra { color: var(--brand-2); }
 }
 
 /* ============================================================
@@ -202,10 +194,6 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .js .de-lado.visivel li:nth-child(3) { transition-delay: .37s; }
 .js .de-lado.visivel li:nth-child(4) { transition-delay: .43s; }
 
-@media (prefers-reduced-motion: reduce) {
-  .js .de-lado.reveal, .js .de-lado.reveal[data-lado="dir"], .js .de-lado li { transform: none; opacity: 1; }
-}
-
 /* entradas laterais não podem criar rolagem horizontal (clip não quebra o sticky) */
 #conteudo { overflow-x: clip; }
 
@@ -232,7 +220,7 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 
 .js #projetos:not(.projetos-livre) .projetos-preso { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-bottom: 20px; }
 
-/* celular e modo reduzido: deslize lateral nativo */
+/* celular: deslize lateral nativo */
 .projetos-livre .projetos-janela, html:not(.js) .projetos-janela { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .projetos-livre .projetos-janela::-webkit-scrollbar { display: none; }
 .projetos-livre .projetos-trilho > li, html:not(.js) .projetos-trilho > li { scroll-snap-align: start; scroll-margin-left: var(--borda); }
@@ -249,9 +237,6 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .js .terminal-corpo { clip-path: inset(0 0 100% 0); }
 .js .terminal.digitando .terminal-corpo { animation: revelarLinhas 2.4s steps(var(--linhas, 16), end) .2s forwards; }
 @keyframes revelarLinhas { to { clip-path: inset(0 0 0 0); } }
-@media (prefers-reduced-motion: reduce) {
-  .js .terminal-corpo { clip-path: none; }
-}
 .projetos-preso > .container { width: 100%; }
 
 /* ============================================================
@@ -278,8 +263,12 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .tempo .lt-data { grid-area: data; margin: 3px 0 0; font-family: var(--font-mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; }
 .tempo li p { grid-area: desc; font-size: 16px; color: var(--muted); line-height: 1.65; }
 .tempo li p a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
-.js .tempo li { opacity: .88; transition: opacity .5s ease; }
-.js .tempo li.ativo { opacity: 1; }
+/* cada etapa sai da linha e ganha cor quando o ponto chega (só cor e posição: o texto apagado segue legível) */
+.js .tempo li { transform: translateX(-12px); transition: transform .7s var(--ease-out); }
+.js .tempo li h4, .js .tempo li h4 em { color: var(--subtle); transition: color .5s ease; }
+.js .tempo li.ativo { transform: none; }
+.js .tempo li.ativo h4 { color: var(--ink); }
+.js .tempo li.ativo h4 em { color: var(--brand-2); }
 
 @media (max-width: 860px) {
   .tempo { padding-left: 34px; }
@@ -297,11 +286,11 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 }
 html:not(.js) .processo::before { display: none; }
 .js .processo li { transition: background-color .5s ease; }
-.js .processo li .processo-num { color: var(--subtle); transition: color .5s ease; }
-.js .processo li h3, .js .processo li p { opacity: .88; transition: opacity .5s ease; }
+.js .processo li .processo-num { color: var(--subtle); transform: translateY(8px); transition: color .5s ease, transform .7s var(--ease-out); }
+.js .processo li h3 { color: var(--subtle); transition: color .5s ease; }
 .js .processo li.aceso { background: rgba(255, 106, 77, .04); }
-.js .processo li.aceso .processo-num { color: var(--brand-2); }
-.js .processo li.aceso h3, .js .processo li.aceso p { opacity: 1; }
+.js .processo li.aceso .processo-num { color: var(--brand-2); transform: none; }
+.js .processo li.aceso h3 { color: var(--ink); }
 
 /* ============================================================
    STACK · ícones em círculos que ganham cor
@@ -329,7 +318,6 @@ html:not(.js) .processo::before { display: none; }
 .js .tec-grupo.reveal { transform: none; }
 @media (max-width: 1020px) { .tec-grupos { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .tec-grupos { grid-template-columns: 1fr; gap: 40px; } }
-@media (prefers-reduced-motion: reduce) { .js .tec-grupo .tec-grade li { opacity: 1; transform: none; } }
 
 /* ============================================================
    ACABAMENTO · faixa em loop, certificados, FAQ, contato, cortina
@@ -369,12 +357,6 @@ html:not(.js) .processo::before { display: none; }
 .cortina span { font-family: var(--font-serif); font-style: italic; font-size: clamp(80px, 18vw, 240px); color: var(--bg); line-height: 1; }
 .cortina.cortina-sobe { visibility: visible; transform: none; transition: transform .4s var(--ease-in-out); }
 .cortina.cortina-sai { visibility: visible; transform: translateY(-100%); transition: transform .45s var(--ease-in-out); }
-
-@media (prefers-reduced-motion: reduce) {
-  .js .faixa-lista[data-loop] { flex-wrap: wrap; justify-content: center; width: auto; }
-  .js .faixa-lista[data-loop] li[aria-hidden="true"] { display: none; }
-  .faixa-janela { -webkit-mask-image: none; mask-image: none; }
-}
 
 /* o card que o contador aponta */
 .projetos-trilho .projeto { transition: border-color .3s ease, transform .25s; }

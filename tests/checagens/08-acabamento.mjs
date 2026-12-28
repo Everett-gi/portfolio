@@ -14,14 +14,6 @@ checagem('cortina-uma-vez', async () => {
   f.afirmar(!r.sobe, 'a cortina ficou na tela');
 });
 
-checagem('cortina-reduzido', async () => {
-  const page = await f.abrir('/', { reduzido: true });
-  await page.click('#trocaIdioma');
-  await page.waitForTimeout(50);
-  const r = await page.evaluate(() => ({ lang: document.documentElement.lang, sobe: !!document.querySelector('.cortina.cortina-sobe') }));
-  f.afirmar(r.lang === 'en' && !r.sobe, `reduzido: lang ${r.lang}, cortina ${r.sobe}`);
-});
-
 checagem('faixa-loop', async () => {
   const page = await f.abrir('/');
   const r = await page.evaluate(() => {

@@ -31,8 +31,8 @@
 
   var EN = {
     /* meta e navegação */
-    'meta.title': 'Gildean Monteiro · Junior Full Stack Developer (Java, Spring Boot, Networking, Cloud & Security)',
-    'meta.desc': 'Portfolio of Gildean Monteiro, a junior full stack developer in Petrópolis, Brazil, finishing an ICT technologist degree. Java 25, Spring Boot, PostgreSQL, Docker, Linux, networking, Oracle Cloud and cybersecurity, plus a production platform used by 80+ students. Open to internships and junior roles.',
+    'meta.title': 'Gildean Monteiro · Full Stack, Networking & Security · Internship or Junior Role',
+    'meta.desc': 'Portfolio of Gildean Monteiro, based in Petrópolis, Brazil, open to internships and junior roles in development, networking or cybersecurity. Finishing an ICT technologist degree, with Java 25, Spring Boot, PostgreSQL, Linux, Docker and Oracle Cloud, plus a production platform used by 80+ students.',
     'skip': 'Skip to content',
     'nav.aria': 'Main navigation', 'nav.inicio': 'Home', 'nav.sobre': 'About', 'nav.habilidades': 'Skills', 'nav.projetos': 'Projects',
     'nav.trajetoria': 'Journey', 'nav.faq': 'FAQ', 'nav.lang': 'PT', 'nav.langAria': 'Ver em português', 'nav.cta': 'Get in touch',
@@ -41,12 +41,14 @@
     'hero.avail': 'Available',
     'hero.badge': 'Open to internships and junior roles',
     'hero.local': 'Petrópolis · RJ, Brazil · on-site, hybrid or remote',
-    'hero.nomeSr': 'Gildean Monteiro, full stack developer',
+    'hero.nomeSr': 'Gildean Monteiro, full stack development, networking and security',
+    'hero.papel': 'Networking &amp; security',
     'mob.aria': 'Contact shortcuts',
-    'hero.h1': 'Full Stack Developer who builds, <em>secures</em> and keeps real systems running.',
-    'hero.bio': 'Finishing a <strong>technologist degree in ICT at FAETERJ</strong>, grounded in networking and security, and owner of <strong>Hub Atlética Dragões</strong>, a production platform built with Java 25, Spring Boot, PostgreSQL and <strong>1,600+ automated tests</strong>. Certified in <strong>Ethical Hacking</strong> and training in the <strong>Hackers do Bem</strong> program. Looking for an internship or junior role to add value to a team and learn fast.',
+    'hero.h1': 'I build, <em>secure</em> and run real systems, from the code to the server.',
+    'hero.bio': 'I\'m finishing a <strong>technologist degree in ICT at FAETERJ</strong>, centered on networks, systems and security. I built and run <strong>Hub Atlética Dragões</strong>: the code (Java 25, Spring Boot, PostgreSQL, <strong>1,600+ automated tests</strong>) and the <strong>Linux server</strong> (Docker, HTTPS, daily backups). Certified in <strong>Ethical Hacking</strong> and training in the <strong>Hackers do Bem</strong> program. Looking for an internship or junior role in development, networking or security.',
     'hero.cta1': 'Download resume (PDF)', 'hero.cvHref': 'curriculo/Gildean_Monteiro_Resume_EN.pdf',
     'hero.cta2': 'See projects',
+    'hero.cv2': 'Hiring for networking or security? <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>Get that resume (in Portuguese)</a>',
     'hero.fotoAlt': 'Photo of Gildean Monteiro',
     'inst.label': 'Education and certifications from',
 
@@ -54,13 +56,13 @@
     's1.label': 'Who will join your team',
     'ct.big': "Let's <em>talk</em>",
     's1.manifesto': 'I learn by building. I keep <strong>Hub Atlética Dragões</strong> running, used by more than 80 students, with Java, Spring Boot and PostgreSQL. I come from <strong>networking and security</strong>, so I protect every route from the very first commit. Before IT, I led an operation serving 700 customers a day. Now I want to <strong>join your team</strong> and ship things people actually use.',
-    's1.lead': "I'm <strong>Gildean Monteiro</strong>, a full stack developer in training who <em>learns by building</em> and keeps what he builds running.",
+    's1.lead': "I'm <strong>Gildean Monteiro</strong>. I study development, networking and security, <em>learn by building</em> and keep what I build running.",
     's1.p1': "I'm in the final stretch of a <strong>technologist degree in Information and Communication Technology at FAETERJ</strong>, a 2,420-hour program centered on computer networks, operating systems and information security, and I own <strong>Hub Atlética Dragões</strong>, the platform IT students use for grades, class schedules, study content, a digital student ID, room booking and e-sports championships. I model the database, write the back end, build the interface, configure the server and ship it.",
     's1.p2': "Security is my edge: I hold the <strong>HackerX Ethical Hacking certification</strong> and I've been in the <strong>Hackers do Bem</strong> program (Brazilian Ministry of Science and Technology / RNP) since April 2026. It changes how I write code: routes protected by default, personal data handled under LGPD (Brazil's GDPR) and security reviews of my own systems.",
     's1.p3': "Before IT, I was <strong>assistant manager of an operation serving 700+ customers a day</strong>. It taught me what no course does: communication, ownership and staying calm under pressure. Today I'm also an Academic Council member and President of Atlética Dragões, the student association.",
     's1.quote': "I don't just want to write code. I want to ship things people actually use.",
     's1.cardAria': 'Quick profile',
-    's1.k1': 'Goal', 's1.v1': 'Internship or Junior Dev', 's1.k2': 'Location', 's1.k3': 'Work model', 's1.v3': 'On-site · Hybrid · Remote',
+    's1.k1': 'Goal', 's1.v1': 'Internship or junior IT role', 's1.k2': 'Location', 's1.k3': 'Work model', 's1.v3': 'On-site · Hybrid · Remote',
     's1.k4': 'Education', 's1.v4': 'ICT technologist · FAETERJ (2027)', 's1.k5': 'Main stack', 's1.k6': 'Languages', 's1.v6': 'Portuguese native · Advanced English',
     's1.v7': 'Available for interviews', 's1.whats': 'Chat on WhatsApp',
     's1.whatsHref': 'https://wa.me/5524981312273?text=Hi%2C%20Gildean!%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk.',
@@ -90,7 +92,7 @@
     'h1t': 'Java &amp; Spring Boot back end', 'h1d': 'REST APIs with Java 25 and Spring Boot 4.1 (I upgraded from 3.5 by comparing the responses of both versions): controllers, services, JPA/Hibernate and business rules covered by tests.',
     'h2t': 'APIs &amp; integrations', 'h2d': 'Integrations with an LLM (Groq), Google sign-in (OAuth2), SMTP email, S3 storage (Cloudflare R2) and Web Push notifications.',
     'h3t': 'PostgreSQL databases', 'h3d': 'Modeling, indexes and constraints, with the schema versioned in 54 Flyway migrations, rehearsed on a copy of the database before going live.',
-    'h4t': 'Front end &amp; PWA', 'h4d': 'Responsive interfaces in HTML, CSS and JavaScript, an installable PWA, React 18 with Vite and care for accessibility (keyboard and AA contrast).',
+    'h4t': 'Front end &amp; PWA', 'h4d': 'Responsive interfaces in HTML, CSS and JavaScript, an installable PWA, React 19 with Vite and care for accessibility (keyboard and AA contrast).',
     'h5t': 'Networking, Linux &amp; Cloud', 'h5d': 'A Linux server on Oracle Cloud managed over SSH, Caddy as a reverse proxy with automatic TLS, a custom domain, Docker Compose and CI/CD with GitHub Actions + GHCR, with versioned rollbacks.',
     'h6t': 'Security &amp; privacy', 'h6d': 'JWT + BCrypt, OAuth2, routes protected by default, rate limiting, CSP/HSTS, XSS and SQL injection defenses, user data export and deletion.',
     'h7t': 'Quality &amp; testing', 'h7d': '1,600+ automated tests (JUnit 5 and Mockito) and the habit of proving a fix works before deploying it.',
@@ -147,11 +149,11 @@
 
     /* § 06 */
     's6.label': 'Tech stack',
-    's6.title': 'Technologies I use <em>in production</em>, not just on my resume',
+    's6.title': 'Technologies I have used <em>in real projects</em>, not just on my resume',
     'st3': 'Data', 'st5': 'Security &amp; AI',
 
     /* § 07 */
-    's7.label': 'Experience and education',
+    's7.label': 'Education and experience',
     's7.title': 'A journey <em>built by doing</em>',
     's7.sub': 'Technology in my studies and projects; customer service and leadership at work. Both show in the way I work.',
     's7.exp': 'Work experience', 's7.edu': 'Education and courses',
@@ -197,7 +199,7 @@
     'f6p': 'Introduction to Cybersecurity, Digital Safety and Security Awareness, and Data Analytics Essentials.',
     'f4d': 'May 2025 → Jul 2025', 'f4t': 'Technology Residency <em>· Serratec</em>', 'f4p': 'Immersion in Python, IoT, Artificial Intelligence and Cloud, with team projects.',
     'f5t': 'Beginner Programming Track G8 <em>· Oracle ONE + Alura</em>', 'f5p': '70 hours of JavaScript logic, responsive HTML and CSS, Git and GitHub.',
-    's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a>, the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>networking and security version (in Portuguese)</a>.',
+    's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a>, the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>networking and security version (in Portuguese)</a>. There are also versions for <a href="curriculo/Gildean_Monteiro_Curriculo_Suporte_TI.pdf" download>technical support</a>, <a href="curriculo/Gildean_Monteiro_Curriculo_Dados.pdf" download>data</a>, <a href="curriculo/Gildean_Monteiro_Curriculo_Automacao_IA.pdf" download>automation and AI</a>, and <a href="curriculo/Gildean_Monteiro_Curriculo_Estagio_Web.pdf" download>web development internships</a>, all in Portuguese.',
 
     /* § 08 */
     's8.label': 'Featured certificates',
@@ -237,7 +239,7 @@
     'ch1': '+55 24 98131-2273 · fastest reply', 'ch6r': 'Phone', 'ch6': '+55 11 98295-3630 · calls', 'ch5r': 'Resume', 'ch5': 'Download PDF',
 
     /* rodapé e celular */
-    'ft.sub': 'Full Stack Developer · Petrópolis, Brazil', 'ft.nav': 'Navigation', 'ft.proj': 'Projects and credentials',
+    'ft.sub': 'Full Stack, Networking &amp; Security&nbsp;· Petrópolis, Brazil', 'ft.nav': 'Navigation', 'ft.proj': 'Projects and credentials',
     'ft.certs': 'All certificates', 'ft.tel': 'Calls +55 11 98295-3630', 'ft.resumeEn': 'Currículo em português (PDF)', 'ft.ct': 'Contact',
     'ft.base': '© 2026 Gildean Monteiro do Nascimento · Handmade with HTML, CSS and JavaScript, no cookies and no trackers.',
     'mob.whats': 'WhatsApp', 'mob.cv': 'Resume',
@@ -343,8 +345,7 @@
   // Troca com cortina: um painel sobe com a sigla, os textos trocam por trás e ele sai por cima
   var cortina = null, trocando = false;
   function trocarComCortina(lang) {
-    var reduzido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduzido || !document.body) { definir(lang); return; }
+    if (!document.body) { definir(lang); return; }
     if (trocando) return;
     trocando = true;
     if (!cortina) {

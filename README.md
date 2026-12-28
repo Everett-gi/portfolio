@@ -1,12 +1,12 @@
 # Portfólio · Gildean Monteiro
 
-Portfólio pessoal de Gildean Monteiro do Nascimento, desenvolvedor full stack júnior (Java, Spring Boot, PostgreSQL, Cloud e cibersegurança).
+Portfólio pessoal de Gildean Monteiro do Nascimento, em busca de estágio ou vaga júnior em desenvolvimento (Java, Spring Boot, PostgreSQL), redes, cloud e cibersegurança.
 
 **Stack:** HTML, CSS e JavaScript puros. Sem dependências e sem build. Deploy estático na Vercel com cabeçalhos de segurança (CSP, HSTS, X-Frame-Options).
 
 **Design:** fundo escuro quente, coral de destaque, títulos em Geist com uma palavra em Instrument Serif itálico e rótulos em JetBrains Mono, com seções numeradas (§ 01, § 02…). Botões chapados com texto escuro sobre o coral (contraste acima de 7:1), nenhum texto abaixo de 12 px e uma sombra só, sem brilhos. Inspirado no layout de thainanprado.com.br; todo o conteúdo é meu.
 
-**Rolagem viva:** o site reage à rolagem: o nome gigante se abre no topo, o manifesto do Sobre acende palavra por palavra, as habilidades viram sanfona com uma tela de código, os projetos passam num carrossel horizontal, as linhas do tempo se preenchem com um ponto que desce e a troca de idioma passa por uma cortina. A coreografia foi inspirada no portfólio do [JhotaDev](https://github.com/JhotaDev/portfolio); o código é próprio, sem bibliotecas. Quem usa "reduzir movimento" no sistema vê tudo pronto, sem nada preso na tela, e sem JavaScript o conteúdo inteiro continua aparecendo.
+**Rolagem viva:** o site reage à rolagem: o nome gigante se abre no topo, o manifesto do Sobre acende palavra por palavra, as habilidades viram sanfona com uma tela de código, os projetos passam num carrossel horizontal, as linhas do tempo se preenchem com um ponto que desce e a troca de idioma passa por uma cortina. A coreografia foi inspirada no portfólio do [JhotaDev](https://github.com/JhotaDev/portfolio); o código é próprio, sem bibliotecas. As animações ficam sempre ligadas, mesmo com "reduzir movimento" no sistema (escolha do dono do site). Sem JavaScript o conteúdo inteiro continua aparecendo.
 
 **Fontes:** Geist, Instrument Serif e JetBrains Mono (SIL Open Font License, em `fonts/OFL.txt`), hospedadas no próprio site: nenhuma página pede nada a outro servidor.
 
@@ -38,10 +38,12 @@ portfolio/
 │   ├── curriculo.html       # fonte do currículo em português
 │   ├── resume-en.html       # fonte do currículo em inglês
 │   ├── gerar-pdf.js         # gera os oito PDFs a partir dos HTMLs
+│   ├── curriculo-*.html     # versões por área: redes e segurança, geral, automação e IA, suporte, dados, estágio web
 │   ├── Gildean_Monteiro_Curriculo.pdf
 │   └── Gildean_Monteiro_Resume_EN.pdf
 ├── tests/                   # provas no navegador (Playwright): node tests/verifica.mjs
 ├── docs/                    # design e plano da rolagem viva (fora do deploy)
+├── PRODUCT.md               # público, objetivo e fatos do portfólio, base para novas mudanças (fora do deploy)
 └── vercel.json              # cleanUrls + cabeçalhos de segurança
 ```
 
@@ -85,7 +87,7 @@ node tests/verifica.mjs --so=nome    # uma só
 node tests/verifica.mjs --fotos      # também salva capturas em tests/saida/
 ```
 
-As checagens ficam em `tests/checagens/` (rolagem horizontal, erros de console, i18n completo, sem travessão, sem JS, modo reduzido, carrossel, sanfona, linhas do tempo, cortina, página de certificados).
+As checagens ficam em `tests/checagens/` (rolagem horizontal, erros de console, i18n completo, sem travessão, sem JS, animações sempre ligadas, links dos currículos, carrossel, sanfona, linhas do tempo, cortina, página de certificados).
 
 ## Currículo em PDF
 

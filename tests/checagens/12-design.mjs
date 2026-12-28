@@ -8,7 +8,7 @@ const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 // Texto dos botões sobre a cor do próprio botão: WCAG AA pede 4.5:1
 checagem('contraste-botoes', async () => {
   for (const rota of ['/', '/certificados']) {
-    const page = await f.abrir(rota, { reduzido: true });
+    const page = await f.abrir(rota);
     await page.waitForTimeout(300);
     const ruins = await page.evaluate(() => {
       const rgb = (s) => (s.match(/[\d.]+/g) || []).map(Number);
@@ -26,7 +26,7 @@ checagem('contraste-botoes', async () => {
 
 checagem('texto-minimo', async () => {
   for (const rota of ['/', '/certificados']) for (const op of [{}, { aparelho: 'iPhone 13' }]) {
-    const page = await f.abrir(rota, { ...op, reduzido: true });
+    const page = await f.abrir(rota, op);
     await page.waitForTimeout(300);
     const pequenos = await page.evaluate(() => {
       const out = new Set(), w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);

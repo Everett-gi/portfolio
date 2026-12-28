@@ -10,14 +10,6 @@ checagem('retrato-esmaece', async () => {
   f.afirmar(op < 0.9, `opacidade do retrato depois de rolar: ${op}`);
 });
 
-checagem('reduzido-ao-vivo', async () => {
-  const page = await f.abrir('/');
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.waitForTimeout(400);
-  const r = await page.evaluate(() => ({ livre: document.getElementById('projetos').classList.contains('projetos-livre'), alt: document.querySelector('.projetos-palco').style.height }));
-  f.afirmar(r.livre && !r.alt, `depois de ligar reduzir movimento: livre=${r.livre}, altura do palco="${r.alt}"`);
-});
-
 const palco = (page) => page.evaluate(() => {
   const p = document.querySelector('.projetos-palco');
   const s = document.getElementById('projetos');
@@ -83,7 +75,7 @@ const CONTRASTE = () => {
 };
 
 checagem('contraste-textos', async () => {
-  const page = await f.abrir('/', { reduzido: true });
+  const page = await f.abrir('/');
   await page.evaluate(CONTRASTE);
   const ruins = await page.evaluate(() => {
     const sels = ['.faixa-rotulo', '.rodape-base', '.terminal-barra span', '.tela-barra span', '.tela-total', '.cert-data', '.canal-rotulo',

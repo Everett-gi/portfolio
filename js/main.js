@@ -11,7 +11,6 @@
 
   var raiz = document.documentElement;
   raiz.classList.add('js');
-  var semAnimacao = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var WHATSAPP = '5524981312273';
 
   function idioma() { return (window.i18n && window.i18n.lang) || 'pt'; }
@@ -29,7 +28,7 @@
     if (el.dataset.animado) return;
     el.dataset.animado = '1';
     var alvo = +el.dataset.contar;
-    if (semAnimacao || alvo < 3) { el.textContent = formatar(alvo); return; }
+    if (alvo < 3) { el.textContent = formatar(alvo); return; }
     var inicio = null, duracao = 700;
     function passo(ts) {
       if (!inicio) inicio = ts;
@@ -43,7 +42,7 @@
 
   /* ---------- revelar ao rolar ---------- */
   var reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !semAnimacao) {
+  if ('IntersectionObserver' in window) {
     var obs = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (e) {
         if (!e.isIntersecting) return;
@@ -74,7 +73,7 @@
     // No celular o menu desliza de lado: mantém a seção atual à vista
     var link = mapa[id];
     if (trilhoNav && link && trilhoNav.scrollWidth > trilhoNav.clientWidth) {
-      trilhoNav.scrollTo({ left: link.offsetLeft - trilhoNav.offsetLeft - (trilhoNav.clientWidth - link.offsetWidth) / 2, behavior: semAnimacao ? 'auto' : 'smooth' });
+      trilhoNav.scrollTo({ left: link.offsetLeft - trilhoNav.offsetLeft - (trilhoNav.clientWidth - link.offsetWidth) / 2, behavior: 'smooth' });
     }
   }
   if ('IntersectionObserver' in window && secoes.length) {
@@ -207,7 +206,7 @@
   if (terminal) {
     var corpoTerm = terminal.querySelector('.terminal-corpo');
     if (corpoTerm) terminal.style.setProperty('--linhas', corpoTerm.textContent.split('\n').length);
-    if ('IntersectionObserver' in window && !semAnimacao) {
+    if ('IntersectionObserver' in window) {
       var obsTerm = new IntersectionObserver(function (ent) {
         if (!ent[0].isIntersecting) return;
         terminal.classList.add('digitando');

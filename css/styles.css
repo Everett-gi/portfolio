@@ -121,7 +121,9 @@ strong { color: var(--ink); font-weight: 500; }
 .hero-topo { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; padding-bottom: 24px; margin-bottom: 40px; border-bottom: 1px solid var(--line); animation: fadeUp .8s ease both; }
 .selo-disponivel { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 8px; background: rgba(245, 236, 226, .04); border: 1px solid var(--line-2); border-radius: 999px; font-size: 14px; color: var(--ink-2); }
 .selo-status { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; background: rgba(122, 220, 193, .12); border-radius: 999px; font-family: var(--font-mono); font-size: var(--rotulo); font-weight: 500; color: var(--mint-2); letter-spacing: .06em; text-transform: uppercase; }
-.pulso { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+.pulso { position: relative; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+.pulso::after, .ponto-mint::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--mint); opacity: 0; animation: pulso 2.4s cubic-bezier(.23, 1, .32, 1) infinite; }
+@keyframes pulso { from { transform: scale(1); opacity: .9; } 70%, to { transform: scale(3); opacity: 0; } }
 .mono-rotulo { font-family: var(--font-mono); font-size: var(--rotulo); color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
 
 .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; }
@@ -169,7 +171,7 @@ strong { color: var(--ink); font-weight: 500; }
 .cartao-ficha dt { font-family: var(--font-mono); color: var(--subtle); text-transform: uppercase; font-size: var(--rotulo); letter-spacing: .06em; }
 .cartao-ficha dd { margin: 0; color: var(--ink); font-weight: 500; text-align: right; font-size: 15px; }
 .status-ok { color: var(--mint-2) !important; display: inline-flex; align-items: center; gap: 7px; }
-.ponto-mint { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
+.ponto-mint { position: relative; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
 .cartao-ficha .btn { width: 100%; }
 
 .metricas { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 64px; border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
@@ -264,7 +266,7 @@ strong { color: var(--ink); font-weight: 500; }
 /* § 07 trajetória */
 .lt-data { display: block; font-family: var(--font-mono); font-size: var(--rotulo); color: var(--brand-2); letter-spacing: .06em; margin-bottom: 6px; }
 /* graduação (FAETERJ): números do curso + grade por área */
-.graduacao { margin-top: 18px; padding: 34px; scroll-margin-top: 90px; }
+.graduacao { padding: 34px; scroll-margin-top: 90px; }
 .graduacao-cab { display: grid; grid-template-columns: 1fr auto; gap: 36px; align-items: end; padding-bottom: 26px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
 .graduacao-rotulo { font-size: 15px; font-weight: 500; color: var(--ink-2); margin-bottom: 14px; }
 .graduacao-titulo { font-size: clamp(22px, 2.4vw, 30px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 8px; text-wrap: balance; }
@@ -291,7 +293,7 @@ strong { color: var(--ink); font-weight: 500; }
   .graduacao-numeros { gap: 22px; }
   .graduacao-numeros dd { font-size: 28px; }
 }
-.nota-rodape { text-align: center; margin-top: 32px; font-size: 16px; color: var(--muted); }
+.nota-rodape { text-wrap: balance; text-align: center; margin-top: 32px; font-size: 16px; color: var(--muted); }
 .nota-rodape a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
 
 /* § 08 certificados */
@@ -466,9 +468,4 @@ strong { color: var(--ink); font-weight: 500; }
   .metrica { padding: 20px 16px; }
   .btn { white-space: normal; text-align: center; }
   .hero-acoes .btn { width: 100%; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .js .reveal { opacity: 1; transform: none; }
 }

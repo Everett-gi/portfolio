@@ -2,7 +2,7 @@ import { checagem, ferramentas as f } from '../nucleo.mjs';
 
 checagem('certificados-sem-travessao', async () => {
   for (const idioma of ['pt', 'en']) {
-    const page = await f.abrir('/certificados', { idioma, reduzido: true });
+    const page = await f.abrir('/certificados', { idioma });
     await page.waitForTimeout(300);
     const n = await page.evaluate(() => document.querySelectorAll('.acred').length);
     const achados = [];
