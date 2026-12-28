@@ -40,7 +40,6 @@
     /* hero */
     'hero.avail': 'Available',
     'hero.badge': 'Open to internships and junior roles',
-    'mov.ligar': 'Turn on animations', 'mov.parar': 'Stop animations',
     'hero.local': 'Petrópolis · RJ, Brazil · on-site, hybrid or remote',
     'hero.nomeSr': 'Gildean Monteiro, full stack development, networking and security',
     'hero.papel': 'Networking &amp; security',
@@ -200,7 +199,7 @@
     'f6p': 'Introduction to Cybersecurity, Digital Safety and Security Awareness, and Data Analytics Essentials.',
     'f4d': 'May 2025 → Jul 2025', 'f4t': 'Technology Residency <em>· Serratec</em>', 'f4p': 'Immersion in Python, IoT, Artificial Intelligence and Cloud, with team projects.',
     'f5t': 'Beginner Programming Track G8 <em>· Oracle ONE + Alura</em>', 'f5p': '70 hours of JavaScript logic, responsive HTML and CSS, Git and GitHub.',
-    's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a>, the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>networking and security version (in Portuguese)</a>.',
+    's7.note': 'Want it all in one document? <a href="curriculo/Gildean_Monteiro_Resume_EN.pdf" download>Download the resume in English</a>, the <a href="curriculo/Gildean_Monteiro_Curriculo.pdf" download>Portuguese version</a> or the <a href="curriculo/Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf" download>networking and security version (in Portuguese)</a>. There are also versions for <a href="curriculo/Gildean_Monteiro_Curriculo_Suporte_TI.pdf" download>technical support</a>, <a href="curriculo/Gildean_Monteiro_Curriculo_Dados.pdf" download>data</a>, and <a href="curriculo/Gildean_Monteiro_Curriculo_Automacao_IA.pdf" download>automation and AI</a>, all in Portuguese.',
 
     /* § 08 */
     's8.label': 'Featured certificates',
@@ -346,8 +345,7 @@
   // Troca com cortina: um painel sobe com a sigla, os textos trocam por trás e ele sai por cima
   var cortina = null, trocando = false;
   function trocarComCortina(lang) {
-    var reduzido = window.Movimento.reduzido();
-    if (reduzido || !document.body) { definir(lang); return; }
+    if (!document.body) { definir(lang); return; }
     if (trocando) return;
     trocando = true;
     if (!cortina) {

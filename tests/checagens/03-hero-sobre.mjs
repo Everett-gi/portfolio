@@ -62,13 +62,3 @@ checagem('manifesto-idioma', async () => {
   f.afirmar(r.acesas > 0, 'nenhuma palavra acesa após trocar o idioma no meio');
 });
 
-checagem('manifesto-reduzido', async () => {
-  const page = await f.abrir('/', { reduzido: true });
-  const r = await page.evaluate(() => {
-    const preso = getComputedStyle(document.querySelector('.manifesto-preso')).position;
-    const cores = new Set([...document.querySelectorAll('.manifesto-texto .palavra')].filter((e) => !e.closest('strong,em')).map((e) => getComputedStyle(e).color));
-    return { preso, cores: [...cores] };
-  });
-  f.afirmar(r.preso === 'static', `position no modo reduzido: ${r.preso}`);
-  f.afirmar(r.cores.length === 1, `cores das palavras no modo reduzido: ${r.cores.join(' / ')}`);
-});

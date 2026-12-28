@@ -33,9 +33,3 @@ checagem('processo-acende', async () => {
   f.afirmar(a.ativos === 5, `no fim: ${a.ativos}/5`);
 });
 
-checagem('tempo-reduzido', async () => {
-  const page = await f.abrir('/', { reduzido: true });
-  const t = await info(page, '.tempo', 'ativo');
-  const p = await info(page, 'ol.processo', 'aceso');
-  f.afirmar(t.ativos === t.n && p.ativos === 5, `reduzido: tempo ${t.ativos}/${t.n}, processo ${p.ativos}/5`);
-});

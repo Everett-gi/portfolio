@@ -124,12 +124,6 @@ strong { color: var(--ink); font-weight: 500; }
 .pulso { position: relative; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
 .pulso::after, .ponto-mint::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--mint); opacity: 0; animation: pulso 2.4s cubic-bezier(.23, 1, .32, 1) infinite; }
 @keyframes pulso { from { transform: scale(1); opacity: .9; } 70%, to { transform: scale(3); opacity: 0; } }
-/* ligar ou parar as animações: só aparece para quem tem "reduzir movimento" no sistema */
-.troca-mov { display: none; align-items: center; gap: 8px; min-height: 40px; margin-right: auto; padding: 8px 16px 8px 13px; font-size: 14px; font-weight: 500; color: var(--brand-2); background: rgba(255, 106, 77, .08); border: 1px solid rgba(255, 106, 77, .45); border-radius: 999px; cursor: pointer; }
-.troca-mov:hover { background: rgba(255, 106, 77, .16); }
-.troca-mov .mov-parar, .vivo .troca-mov .mov-ligar { display: none; }
-.troca-mov .mov-ligar, .vivo .troca-mov .mov-parar { display: inline-flex; align-items: center; gap: 8px; }
-@media (prefers-reduced-motion: reduce) { .js .troca-mov { display: inline-flex; } }
 .mono-rotulo { font-family: var(--font-mono); font-size: var(--rotulo); color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
 
 .hero-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: end; }
@@ -299,7 +293,7 @@ strong { color: var(--ink); font-weight: 500; }
   .graduacao-numeros { gap: 22px; }
   .graduacao-numeros dd { font-size: 28px; }
 }
-.nota-rodape { text-align: center; margin-top: 32px; font-size: 16px; color: var(--muted); }
+.nota-rodape { text-wrap: balance; text-align: center; margin-top: 32px; font-size: 16px; color: var(--muted); }
 .nota-rodape a { color: var(--brand-2); border-bottom: 1px solid rgba(255, 106, 77, .35); }
 
 /* § 08 certificados */
@@ -474,9 +468,4 @@ strong { color: var(--ink); font-weight: 500; }
   .metrica { padding: 20px 16px; }
   .btn { white-space: normal; text-align: center; }
   .hero-acoes .btn { width: 100%; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  :root:not(.vivo), :root:not(.vivo) *, :root:not(.vivo) *::before, :root:not(.vivo) *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
-  .js:not(.vivo) .reveal { opacity: 1; transform: none; }
 }

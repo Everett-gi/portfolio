@@ -41,7 +41,7 @@ checagem('i18n-completo', async () => {
 
 checagem('sem-travessao', async () => {
   for (const idioma of ['pt', 'en']) {
-    const page = await abrir('/', { idioma, reduzido: true });
+    const page = await abrir('/', { idioma });
     await page.waitForTimeout(900);
     const achados = await page.evaluate(() => (document.body.innerText.match(/.{0,30}[—–].{0,30}/g) || []));
     afirmar(achados.length === 0, `${idioma}: ${achados.slice(0, 3).join(' | ')}`);

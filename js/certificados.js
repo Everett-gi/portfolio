@@ -249,7 +249,6 @@
   var vazio = document.getElementById('arquivoVazio');
   var contagem = document.getElementById('contagem');
   var busca = document.getElementById('busca');
-  var semAnimacao = window.Movimento.reduzido();
 
   /* ---------- modal de inspeção ---------- */
   var modal = document.getElementById('modalCred');
@@ -313,7 +312,7 @@
     card.setAttribute('tabindex', '0');
     card.setAttribute('aria-haspopup', 'dialog');
     card.setAttribute('aria-label', cred.titulo);
-    if (!semAnimacao) card.style.animationDelay = Math.min(ordem * 35, 400) + 'ms';
+    card.style.animationDelay = Math.min(ordem * 35, 400) + 'ms';
 
     var thumb = document.createElement('figure');
     thumb.className = 'acred-thumb';

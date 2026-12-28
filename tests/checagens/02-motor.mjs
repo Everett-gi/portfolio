@@ -26,16 +26,6 @@ checagem('restaura-rolagem', async () => {
   f.afirmar(p > 0.01, `após recarregar no meio, --p = ${p}`);
 });
 
-checagem('reduzido-titulos', async () => {
-  const page = await f.abrir('/', { reduzido: true });
-  const r = await page.evaluate(() => {
-    const s = [...document.querySelectorAll('h2.titulo .mascara > span')];
-    return { n: s.length, ruins: s.filter((e) => getComputedStyle(e).transform !== 'none').length };
-  });
-  f.afirmar(r.n > 0, 'nenhum título com máscara');
-  f.afirmar(r.ruins === 0, `${r.ruins} títulos com transform no modo reduzido`);
-});
-
 checagem('titulo-revela', async () => {
   const page = await f.abrir('/');
   const y = await page.evaluate(() => document.querySelector('#processo h2.titulo').getBoundingClientRect().top + scrollY - 300);

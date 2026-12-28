@@ -1,8 +1,7 @@
 /* ============================================================
    Portfólio · camada "viva na rolagem"
-   Tudo que anima fica sob html.js e é anulado com
-   prefers-reduced-motion. O progresso de cada bloco chega do
-   js/rolagem.js pela variável --p (0 a 1).
+   Tudo que anima fica sob html.js. O progresso de cada bloco
+   chega do js/rolagem.js pela variável --p (0 a 1).
    ============================================================ */
 
 :root {
@@ -20,10 +19,6 @@
 .mascara > span { display: block; }
 .js .titulo .mascara > span { transform: translateY(110%); transition: transform .9s var(--ease-out); }
 .js .titulo.visivel .mascara > span, .js .visivel .titulo:not(.reveal) .mascara > span { transform: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  .js:not(.vivo) .titulo .mascara > span { transform: none; }
-}
 
 /* ============================================================
    HERO · nome gigante dividido, retrato no meio
@@ -114,13 +109,6 @@
   .manifesto-texto { font-size: clamp(19px, min(6.2vw, 3.6vh), 34px); line-height: 1.18; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .js:not(.vivo) .manifesto { height: auto; }
-  .js:not(.vivo) .manifesto-preso { position: static; height: auto; min-height: 0; }
-  .js:not(.vivo) .palavra, .js:not(.vivo) .palavra.acesa { color: var(--ink); }
-  .js:not(.vivo) .manifesto-texto strong .palavra { color: var(--brand-2); }
-}
-
 /* ============================================================
    HABILIDADES · título misto, tela de código e sanfona
    ============================================================ */
@@ -206,10 +194,6 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .js .de-lado.visivel li:nth-child(3) { transition-delay: .37s; }
 .js .de-lado.visivel li:nth-child(4) { transition-delay: .43s; }
 
-@media (prefers-reduced-motion: reduce) {
-  .js:not(.vivo) .de-lado.reveal, .js:not(.vivo) .de-lado.reveal[data-lado="dir"], .js:not(.vivo) .de-lado li { transform: none; opacity: 1; }
-}
-
 /* entradas laterais não podem criar rolagem horizontal (clip não quebra o sticky) */
 #conteudo { overflow-x: clip; }
 
@@ -236,7 +220,7 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 
 .js #projetos:not(.projetos-livre) .projetos-preso { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-bottom: 20px; }
 
-/* celular e modo reduzido: deslize lateral nativo */
+/* celular: deslize lateral nativo */
 .projetos-livre .projetos-janela, html:not(.js) .projetos-janela { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .projetos-livre .projetos-janela::-webkit-scrollbar { display: none; }
 .projetos-livre .projetos-trilho > li, html:not(.js) .projetos-trilho > li { scroll-snap-align: start; scroll-margin-left: var(--borda); }
@@ -253,9 +237,6 @@ html:not(.js) .hab-corpo > div { padding-bottom: 22px; }
 .js .terminal-corpo { clip-path: inset(0 0 100% 0); }
 .js .terminal.digitando .terminal-corpo { animation: revelarLinhas 2.4s steps(var(--linhas, 16), end) .2s forwards; }
 @keyframes revelarLinhas { to { clip-path: inset(0 0 0 0); } }
-@media (prefers-reduced-motion: reduce) {
-  .js:not(.vivo) .terminal-corpo { clip-path: none; }
-}
 .projetos-preso > .container { width: 100%; }
 
 /* ============================================================
@@ -337,7 +318,6 @@ html:not(.js) .processo::before { display: none; }
 .js .tec-grupo.reveal { transform: none; }
 @media (max-width: 1020px) { .tec-grupos { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .tec-grupos { grid-template-columns: 1fr; gap: 40px; } }
-@media (prefers-reduced-motion: reduce) { .js:not(.vivo) .tec-grupo .tec-grade li { opacity: 1; transform: none; } }
 
 /* ============================================================
    ACABAMENTO · faixa em loop, certificados, FAQ, contato, cortina
@@ -377,12 +357,6 @@ html:not(.js) .processo::before { display: none; }
 .cortina span { font-family: var(--font-serif); font-style: italic; font-size: clamp(80px, 18vw, 240px); color: var(--bg); line-height: 1; }
 .cortina.cortina-sobe { visibility: visible; transform: none; transition: transform .4s var(--ease-in-out); }
 .cortina.cortina-sai { visibility: visible; transform: translateY(-100%); transition: transform .45s var(--ease-in-out); }
-
-@media (prefers-reduced-motion: reduce) {
-  .js:not(.vivo) .faixa-lista[data-loop] { flex-wrap: wrap; justify-content: center; width: auto; }
-  .js:not(.vivo) .faixa-lista[data-loop] li[aria-hidden="true"] { display: none; }
-  :root:not(.vivo) .faixa-janela { -webkit-mask-image: none; mask-image: none; }
-}
 
 /* o card que o contador aponta */
 .projetos-trilho .projeto { transition: border-color .3s ease, transform .25s; }

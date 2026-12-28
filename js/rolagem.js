@@ -21,7 +21,6 @@
   function clamp(v, a, b) { return v < a ? a : (v > b ? b : v); }
 
   var R = window.Rolagem = {
-    reduzido: window.Movimento.reduzido(),
     movel: mqMovel.matches,
     clamp: clamp,
     aoMedir: [],
@@ -93,7 +92,6 @@
   document.addEventListener('i18n:changed', medirDepois);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(medirDepois);
   if ('ResizeObserver' in window) new ResizeObserver(medirDepois).observe(document.body);
-  window.Movimento.aoMudar(function () { R.reduzido = window.Movimento.reduzido(); });
 
   /* ---------- barra de progresso de leitura ---------- */
   var barra = document.querySelector('.barra-progresso');
@@ -130,7 +128,7 @@
   var nomeB = document.querySelector('.nome-b');
   var retrato = document.querySelector('.hero-palco .retrato');
   if (hero && nomeA && nomeB) {
-    if (!R.reduzido) { dividirLetras(nomeA); dividirLetras(nomeB); }
+    dividirLetras(nomeA); dividirLetras(nomeB);
     var sai = 0, rx = 0, ry = 0, alvoX = 0, alvoY = 0, inclinando = false;
 
     var desenharRetrato = function () {
@@ -141,7 +139,6 @@
     };
 
     var aoRolarHero = function () {
-      if (R.reduzido) return;
       sai = clamp(window.scrollY / (window.innerHeight * 0.9), 0, 1);
       nomeA.style.transform = 'translate3d(' + (-16 * sai).toFixed(2) + 'vw,0,0)';
       nomeB.style.transform = 'translate3d(' + (16 * sai).toFixed(2) + 'vw,0,0)';
@@ -161,7 +158,7 @@
     };
     var inclinar = function () { if (!inclinando) { inclinando = true; requestAnimationFrame(passoInclinacao); } };
     hero.addEventListener('pointermove', function (ev) {
-      if (R.reduzido || R.movel || ev.pointerType === 'touch' || !retrato) return;
+      if (R.movel || ev.pointerType === 'touch' || !retrato) return;
       var r = hero.getBoundingClientRect();
       alvoY = ((ev.clientX - r.left) / r.width - 0.5) * 12;
       alvoX = -((ev.clientY - r.top) / r.height - 0.5) * 12;
@@ -252,7 +249,7 @@
       if (contador && contador.textContent !== dois(n)) contador.textContent = dois(n);
       if (barraProj) barraProj.style.setProperty('--p', p.toFixed(4));
     };
-    var livre = function () { return R.movel || R.reduzido; };
+    var livre = function () { return R.movel; };
 
     // Onde a pessoa estava no carrossel, anotado só durante a rolagem normal (não no meio
     // de um redimensionamento), para voltar ao mesmo ponto quando o modo muda
@@ -339,7 +336,7 @@
       offsets = itens.map(function (li) { return li.offsetTop; });
     });
     registrar(tempo, 'vista', function () {
-      var q = R.reduzido ? 1 : clamp((window.scrollY + window.innerHeight * 0.6 - topo) / alt, 0, 1);
+      var q = clamp((window.scrollY + window.innerHeight * 0.6 - topo) / alt, 0, 1);
       if (cheio) cheio.style.transform = 'scaleY(' + q.toFixed(4) + ')';
       if (ponto) ponto.style.transform = 'translate3d(0,' + (q * altLinha).toFixed(1) + 'px,0)';
       for (var i = 0; i < itens.length; i++) itens[i].classList.toggle('ativo', offsets[i] <= q * alt + 1 && q > 0);
@@ -353,7 +350,7 @@
     var topoProc = 0;
     R.aoMedir.push(function () { topoProc = processo.getBoundingClientRect().top + window.scrollY; });
     registrar(processo, 'vista', function () {
-      var q = R.reduzido ? 1 : clamp((window.scrollY + window.innerHeight * 0.8 - topoProc) / (window.innerHeight * 0.5), 0, 1);
+      var q = clamp((window.scrollY + window.innerHeight * 0.8 - topoProc) / (window.innerHeight * 0.5), 0, 1);
       processo.style.setProperty('--q', q.toFixed(4));
       var n = passos.length - 1;
       for (var i = 0; i < passos.length; i++) passos[i].classList.toggle('aceso', q > 0 && q >= i / n - 0.001);
@@ -364,7 +361,6 @@
   if (gigante && gigante.firstElementChild) {
     var miolo = gigante.firstElementChild;
     registrar(gigante, 'vista', function (p) {
-      if (R.reduzido) return;
       miolo.style.transform = 'translate3d(' + ((0.5 - p) * 3).toFixed(2) + 'vw,0,0)';
     });
   }
