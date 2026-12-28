@@ -1,6 +1,6 @@
 # Portfólio · Gildean Monteiro
 
-Portfólio pessoal de Gildean Monteiro do Nascimento, desenvolvedor full stack júnior (Java, Spring Boot, PostgreSQL, Cloud e cibersegurança).
+Portfólio pessoal de Gildean Monteiro do Nascimento, em busca de estágio ou vaga júnior em desenvolvimento (Java, Spring Boot, PostgreSQL), redes, cloud e cibersegurança.
 
 **Stack:** HTML, CSS e JavaScript puros. Sem dependências e sem build. Deploy estático na Vercel com cabeçalhos de segurança (CSP, HSTS, X-Frame-Options).
 
@@ -42,6 +42,7 @@ portfolio/
 │   └── Gildean_Monteiro_Resume_EN.pdf
 ├── tests/                   # provas no navegador (Playwright): node tests/verifica.mjs
 ├── docs/                    # design e plano da rolagem viva (fora do deploy)
+├── PRODUCT.md               # público, objetivo e fatos do portfólio, base para novas mudanças (fora do deploy)
 └── vercel.json              # cleanUrls + cabeçalhos de segurança
 ```
 
