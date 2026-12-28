@@ -37,7 +37,7 @@ portfolio/
 ├── curriculo/
 │   ├── curriculo.html       # fonte do currículo em português
 │   ├── resume-en.html       # fonte do currículo em inglês
-│   ├── gerar-pdf.js         # gera os cinco PDFs a partir dos HTMLs
+│   ├── gerar-pdf.js         # gera os seis PDFs a partir dos HTMLs
 │   ├── Gildean_Monteiro_Curriculo.pdf
 │   └── Gildean_Monteiro_Resume_EN.pdf
 ├── tests/                   # provas no navegador (Playwright): node tests/verifica.mjs

@@ -14,7 +14,8 @@ const ARQUIVOS = [
   ['resume-en.html', 'Gildean_Monteiro_Resume_EN.pdf'],
   ['curriculo-redes-seguranca.html', 'Gildean_Monteiro_Curriculo_Redes_Seguranca.pdf'],
   ['curriculo-geral.html', 'Gildean_Monteiro_Curriculo_Geral.pdf'],
-  ['curriculo-automacao-ia.html', 'Gildean_Monteiro_Curriculo_Automacao_IA.pdf']
+  ['curriculo-automacao-ia.html', 'Gildean_Monteiro_Curriculo_Automacao_IA.pdf'],
+  ['curriculo-suporte.html', 'Gildean_Monteiro_Curriculo_Suporte_TI.pdf']
 ];
 
 (async () => {

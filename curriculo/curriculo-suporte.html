@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão suporte técnico N1: atendimento ao usuário, chamados, redes e sistemas.
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Uma página, coluna única e texto real para os sistemas de triagem (ATS).
+-->
+<link rel="stylesheet" href="../css/fontes-cv.css">
+<style>
+  @page { size: A4; margin: 11mm 15mm 10mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.3pt; line-height: 1.37; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 8pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 8pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+  .contato b { font-weight: 600; color: var(--ink); }
+
+  section { margin-bottom: 6.5pt; }
+  h2 { break-after: avoid; font-size: 11pt; line-height: 1.15; color: var(--ink); margin: 0 0 4.5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 5.5pt; height: 5.5pt; background: var(--brand); margin-right: 6pt; vertical-align: 1pt; }
+
+  .resumo { margin: 0; text-wrap: pretty; }
+  strong { color: var(--ink); font-weight: 600; }
+
+
+  .item { margin-bottom: 5pt; break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 1pt; }
+  ul { margin: 1.5pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.2pt; }
+  li::marker { color: var(--brand); }
+
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 1.6pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 25mm 1fr; column-gap: 8pt; row-gap: 1.2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 13mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Suporte Técnico N1 · Atendimento ao Usuário · Redes · Windows e Linux</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span><b>WhatsApp</b> (24) 98131-2273</span>
+      <span><b>Ligações</b> (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://github.com/Everett-gi">github.com/Everett-gi</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Profissional com <strong>mais de 6 anos de atendimento ao público</strong> e na reta final da graduação em Tecnologia da Informação e
+      Comunicação (FAETERJ), com base em redes e sistemas operacionais. Cuido do suporte e do servidor de uma plataforma com
+      <strong>80+ contas ativas</strong>: ouço o usuário, reproduzo o problema, corrijo e registro a solução. Explico assuntos técnicos em
+      linguagem simples e mantenho a calma sob pressão. Busco vaga em suporte técnico N1.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experiência prática em suporte de TI</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Suporte e administração do sistema (projeto próprio)</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub"><a href="https://atleticadragoes.com.br">atleticadragoes.com.br</a> · plataforma dos alunos de TIC da FAETERJ · Linux Ubuntu, Docker, PostgreSQL, Oracle Cloud</p>
+      <ul>
+        <li><strong>Atendimento ao usuário:</strong> resolvi problemas relatados por quem usa o sistema, como falha no login com Google,
+          recuperação de senha, verificação de e-mail e instalação do aplicativo no celular.</li>
+        <li><strong>Chamados:</strong> criei o canal em que o aluno relata um erro por categoria e a equipe acompanha até marcar como
+          resolvido. Documento cada correção com causa, solução e teste.</li>
+        <li><strong>Base de conhecimento:</strong> mantenho mais de 25 respostas prontas para as dúvidas mais frequentes dos alunos.</li>
+        <li><strong>Diagnóstico:</strong> descobri que o backup falhava sem avisar, corrigi a causa e passei a validar cada arquivo gerado, com
+          restauração testada.</li>
+        <li><strong>Servidor:</strong> administro por SSH, analiso logs e mantenho checagens automáticas diárias dos serviços. Migrei o sistema da AWS
+          para a Oracle Cloud com cerca de 2 minutos fora do ar.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Estapar <em>· Controlador de Estacionamento · Petrópolis, RJ</em></p>
+        <span class="item-data">nov/2025 – set/2026</span>
+      </div>
+      <ul>
+        <li>Orientei clientes, operei sistemas de controle de acesso e resolvi ocorrências em tempo real, conforme os protocolos.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Odonto Company <em>· Recepcionista · Petrópolis, RJ</em></p>
+        <span class="item-data">mar/2025 – jul/2025</span>
+      </div>
+      <ul>
+        <li>Atendimento presencial, por telefone e on-line, agendamento de consultas e organização da agenda.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">CIEE <em>· Jovem Aprendiz · Petrópolis, RJ</em></p>
+        <span class="item-data">jun/2024 – mar/2025</span>
+      </div>
+      <ul>
+        <li>Atendimento ao público e apoio às rotinas administrativas.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li>Liderei a equipe de uma unidade com <strong>700+ clientes por dia</strong>, definindo prioridades e resolvendo problemas no turno.
+          Promovido após atuar como atendente (ago/2018 – dez/2020).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação e cursos</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">FAETERJ Petrópolis <em>· Tecnólogo em Tecnologia da Informação e Comunicação</em></p>
+        <span class="item-data">mar/2024 – previsão 2027</span>
+      </div>
+      <p class="item-sub">Graduação de 2.420 h, com 28 de 31 disciplinas concluídas</p>
+      <ul>
+        <li><strong>Redes:</strong> TCP/IP, IPv4 e IPv6, DNS, DHCP, cabeamento estruturado, switch e roteador, Wi-Fi e fibra óptica.</li>
+        <li><strong>Sistemas e serviços:</strong> sistemas operacionais, servidores Linux, segurança da informação e ITIL v3.</li>
+      </ul>
+    </div>
+
+    <ul>
+      <li><strong>Serratec:</strong> Residência em Tecnologia, com Python, IoT, Inteligência Artificial e Cloud (mai/2025 – jul/2025)</li>
+      <li><strong>Cisco Networking Academy (2026):</strong> Introdução à Cibersegurança e Segurança Digital</li>
+      <li><strong>Segurança:</strong> Ethical Hacking (HackerX, 2026) · Segurança em TI, 12 h, e LGPD (Fundação Bradesco, 2024)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <dl class="skills">
+      <dt>Suporte</dt><dd>Atendimento presencial, por telefone e on-line; registro de chamados com passos, logs e causa provável, para
+        agilizar o trabalho com a equipe de desenvolvimento</dd>
+      <dt>Redes</dt><dd>TCP/IP, DNS, DHCP, Wi-Fi, LAN, cabeamento estruturado, noções de roteamento</dd>
+      <dt>Sistemas</dt><dd>Windows, Linux (SSH, usuários, pacotes, serviços e logs), Docker, backup e recuperação</dd>
+      <dt>Ferramentas</dt><dd>Planilhas, textos e apresentações; PowerShell, Bash, SQL, Python e Git</dd>
+      <dt>Idiomas</dt><dd>Português nativo; inglês avançado em leitura e compreensão (EF SET 82/100)</dd>
+    </dl>
+  </section>
+
+</main>
+</body>
+</html>
