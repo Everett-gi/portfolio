@@ -108,7 +108,7 @@
     'p1.link': 'See it live ↗',
     'p7.tag': 'Own product', 'p7.note': 'live',
     'p7.d': 'Physiotherapy study platform where every piece of information shows its source and page: a 3D lab with 1,830 body structures, spaced repetition, quizzes, clinical cases and offline study.',
-    'p7.l1': 'See it live ↗', 'p7.l2': 'See the code ↗',
+    'p7.l1': 'See it live ↗',
     'p2.tag': 'Personal project', 'p2.note': 'offline',
     'p2.d': 'Pop culture review platform (movies, series, games, books, albums and comics) with JWT authentication, Flyway migrations and LGPD-compliant terms acceptance. I deployed it on Oracle Cloud with Docker Compose and Caddy in 2025.',
     'p3.tag': 'This website', 'p3.t': 'Portfolio',
@@ -133,10 +133,10 @@
     'fis.pill': 'Own product · live',
     'fis.title': '3D anatomy where <em>every piece of information</em> shows its source',
     'fis.desc': 'Physiotherapy study platform with 1,830 body structures, spaced repetition, quizzes and clinical cases. Kotlin and Spring Boot 4.2 on the back end, React 19 and Three.js on the front end, an encrypted SQLite database. Installs as an app and works offline.',
-    'fis.cta': 'Open the 3D lab', 'fis.cod': 'See the code',
+    'fis.cta': 'Open the 3D lab',
     'fis.telaAria': 'Open the Fisionation 3D lab',
     'fis.alt': 'Fisionation 3D lab with the deltoid muscle highlighted and, beside it, the card with origin, insertion, action and innervation',
-    'fis.obs': 'Real app screen. 3D models from Anatomed, Z-Anatomy and BodyParts3D, <a href="https://github.com/Everett-gi/FisioVision/blob/main/content/anatomia/LICENCA.md" target="_blank" rel="noopener">CC BY-SA</a>.',
+    'fis.obs': 'Real app screen. 3D models from Anatomed, Z-Anatomy and BodyParts3D, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA</a>.',
 
     /* § 05 */
     's5.label': 'How I work',

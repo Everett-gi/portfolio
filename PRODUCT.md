@@ -84,7 +84,7 @@ Descreve o site de hoje. Não foi marcado como compromisso fixo, então um traba
 **Projetos que podem ser abertos**
 
 - Hub Atlética Dragões: `atleticadragoes.com.br`, com modo visitante sem login. 80+ contas ativas, 1.600+ testes automatizados, ~380 endpoints REST, 54 migrações Flyway, migração da AWS para a Oracle Cloud com custo mensal de ~R$ 170 para zero.
-- Fisionation: site no ar e código público no GitHub. 1.830 estruturas anatômicas em 3D. Telas em `img/fisionation-*.webp`.
+- Fisionation: site no ar e código privado. Não pôr link para o repositório. 1.830 estruturas anatômicas em 3D. Telas em `img/fisionation-*.webp`.
 - Este portfólio, com código público.
 
 **Formação e certificados**
