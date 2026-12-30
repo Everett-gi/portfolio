@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão técnico de informática: montagem e manutenção de hardware, impressoras, acesso remoto e atendimento ao usuário.
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Uma página, coluna única e texto real para os sistemas de triagem (ATS).
+-->
+<link rel="stylesheet" href="../css/fontes-cv.css">
+<style>
+  @page { size: A4; margin: 11mm 15mm 10mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.3pt; line-height: 1.37; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 8pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 8pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+  .contato b { font-weight: 600; color: var(--ink); }
+
+  section { margin-bottom: 6.5pt; }
+  h2 { break-after: avoid; font-size: 11pt; line-height: 1.15; color: var(--ink); margin: 0 0 4.5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 5.5pt; height: 5.5pt; background: var(--brand); margin-right: 6pt; vertical-align: 1pt; }
+
+  .resumo { margin: 0; text-wrap: pretty; }
+  strong { color: var(--ink); font-weight: 600; }
+
+
+  .item { margin-bottom: 5pt; break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 1pt; }
+  ul { margin: 1.5pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.2pt; }
+  li::marker { color: var(--brand); }
+
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 1.6pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 25mm 1fr; column-gap: 8pt; row-gap: 1.2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 13mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Técnico de Suporte de Informática Júnior · Hardware · Impressoras · Windows · Redes</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span><b>WhatsApp</b> (24) 98131-2273</span>
+      <span><b>Ligações</b> (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Estudante na reta final da graduação em Tecnologia da Informação e Comunicação (FAETERJ Petrópolis), com prática em
+      <strong>montagem e manutenção de computadores</strong>, formatação, <strong>instalação de impressoras</strong> e suporte por
+      <strong>acesso remoto</strong>. Tenho mais de 6 anos de atendimento ao público e explico assuntos técnicos em linguagem simples para
+      quem não é da área. Busco vaga de Técnico de Suporte de Informática Júnior.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experiência em suporte de informática</h2>
+
+    <div class="item">
+      <p class="item-titulo">Manutenção de computadores e impressoras <em>· Atendimentos avulsos</em></p>
+      <p class="item-sub">Clientes particulares, família e amigos</p>
+      <ul>
+        <li><strong>Hardware:</strong> montagem de computador completo, troca de peças (memória, SSD, fonte), limpeza e pasta térmica.</li>
+        <li><strong>Software:</strong> formatação e instalação do Windows, dos drivers e dos programas.</li>
+        <li><strong>Impressoras:</strong> instalação e configuração por USB, em rede e por Wi-Fi; solução de papel preso, fila de impressão travada
+          e troca de toner ou cartucho.</li>
+        <li><strong>Acesso remoto:</strong> atendimento a distância com AnyDesk ou TeamViewer e com as ferramentas do próprio Windows.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Suporte e administração do sistema (projeto próprio)</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub"><a href="https://atleticadragoes.com.br">atleticadragoes.com.br</a> · plataforma dos alunos de TIC da FAETERJ, com 80+ contas ativas</p>
+      <ul>
+        <li><strong>Atendimento:</strong> resolvo problemas dos alunos com login, senha, verificação de e-mail e instalação do aplicativo.</li>
+        <li><strong>Chamados:</strong> criei o canal em que o aluno relata um erro e a equipe acompanha até a solução. Documento cada
+          correção e mantenho mais de 25 respostas prontas para as dúvidas mais frequentes.</li>
+        <li><strong>Servidor:</strong> administro o Linux, acompanho os registros de erro e faço backup diário, com restauração testada.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Shopee <em>· Auxiliar de Logística</em></p>
+        <span class="item-data">dez/2026 – atual</span>
+      </div>
+      <ul>
+        <li>Separo e confiro pacotes, com metas diárias e procedimentos de segurança.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Estapar <em>· Controlador de Estacionamento · Petrópolis, RJ</em></p>
+        <span class="item-data">nov/2025 – set/2026</span>
+      </div>
+      <ul>
+        <li>Operei o sistema de controle de acesso, orientei clientes e resolvi ocorrências na hora, conforme os protocolos.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Odonto Company <em>· Recepcionista · Petrópolis, RJ</em></p>
+        <span class="item-data">mar/2025 – jul/2025</span>
+      </div>
+      <ul>
+        <li>Atendimento presencial, por telefone e on-line, agendamento de consultas e organização da agenda.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">CIEE <em>· Jovem Aprendiz · Petrópolis, RJ</em></p>
+        <span class="item-data">jun/2024 – mar/2025</span>
+      </div>
+      <ul>
+        <li>Atendimento ao público e apoio às rotinas administrativas.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li>Liderei a equipe de uma unidade com 700+ clientes por dia, definindo prioridades e resolvendo problemas no turno.
+          Promovido após atuar como atendente (ago/2018 – dez/2020).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Formação e cursos</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">FAETERJ Petrópolis <em>· Tecnólogo em Tecnologia da Informação e Comunicação</em></p>
+        <span class="item-data">mar/2024 – previsão 2027</span>
+      </div>
+      <p class="item-sub">Graduação de 2.420 h, com 28 de 31 disciplinas concluídas</p>
+      <ul>
+        <li>Organização de Computadores, Sistemas Operacionais, Segurança da Informação e Redes de Computadores (TCP/IP, cabeamento
+          estruturado, switch, roteador e Wi-Fi).</li>
+      </ul>
+    </div>
+
+    <ul>
+      <li><strong>Serratec:</strong> Residência em Tecnologia, com Python, IoT, Inteligência Artificial e Cloud (mai/2025 – jul/2025)</li>
+      <li><strong>Segurança:</strong> Segurança Digital (Cisco, 2026) · Segurança em TI, 12 h, e LGPD (Fundação Bradesco, 2024)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <dl class="skills">
+      <dt>Hardware</dt><dd>Montagem e manutenção de computadores, troca de peças, instalação de impressoras</dd>
+      <dt>Software</dt><dd>Windows, Linux, drivers, programas, backup, planilhas, textos e apresentações</dd>
+      <dt>Redes</dt><dd>Wi-Fi, rede local, cabeamento estruturado, TCP/IP, DNS e DHCP</dd>
+      <dt>Atendimento</dt><dd>Presencial, por telefone e por acesso remoto; registro e acompanhamento de chamados</dd>
+      <dt>Idiomas</dt><dd>Português nativo; inglês avançado em leitura e compreensão (EF SET 82/100)</dd>
+    </dl>
+  </section>
+
+</main>
+</body>
+</html>
