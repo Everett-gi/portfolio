@@ -7,7 +7,7 @@ checagem('sanfona-teclado', async () => {
   const page = await f.abrir('/');
   await irPara(page);
   const ini = await estados(page);
-  f.afirmar(ini.length === 9, `${ini.length} cards de habilidade`);
+  f.afirmar(ini.length === 10, `${ini.length} cards de habilidade`);
   f.afirmar(ini[0] === 'true' && ini.slice(1).every((e) => e === 'false'), 'o primeiro deveria começar aberto: ' + ini);
   await page.focus('.hab:nth-of-type(3) .hab-cab');
   await page.keyboard.press('Enter');
