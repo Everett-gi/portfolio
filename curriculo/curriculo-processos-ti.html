@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currículo · Gildean Monteiro do Nascimento</title>
+<meta name="robots" content="noindex">
+<!--
+  Versão estágio em processos de TI: documentação, chamados, planilhas, conferência e controle.
+  O PDF é gerado a partir deste arquivo: node curriculo/gerar-pdf.js
+  Uma página, coluna única e texto real para os sistemas de triagem (ATS).
+-->
+<link rel="stylesheet" href="../css/fontes-cv.css">
+<style>
+  @page { size: A4; margin: 11mm 15mm 10mm; }
+  :root { --ink:#16110f; --ink-2:#3b3431; --muted:#6b625d; --line:#e4dcd5; --brand:#c8341f; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: 'Geist', 'Liberation Sans', Arial, sans-serif; color: var(--ink-2); font-size: 9.3pt; line-height: 1.37; }
+  .folha { max-width: 180mm; margin: 0 auto; }
+  a { color: inherit; text-decoration: none; }
+
+  header { padding-bottom: 8pt; border-bottom: 1.4pt solid var(--ink); margin-bottom: 8pt; }
+  h1 { font-size: 21pt; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); margin: 0 0 3pt; font-weight: 700; }
+  .cargo { font-size: 11pt; font-weight: 600; color: var(--brand); margin: 0 0 6pt; }
+  .contato { font-size: 8.8pt; color: var(--ink-2); margin: 0; }
+  .contato span + span::before { content: "·"; color: var(--muted); margin: 0 5pt; }
+  .contato b { font-weight: 600; color: var(--ink); }
+
+  section { margin-bottom: 6.5pt; }
+  h2 { break-after: avoid; font-size: 11pt; line-height: 1.15; color: var(--ink); margin: 0 0 4.5pt; padding-bottom: 2.5pt; border-bottom: .6pt solid var(--line); font-weight: 700; }
+  h2::before { content: ""; display: inline-block; width: 5.5pt; height: 5.5pt; background: var(--brand); margin-right: 6pt; vertical-align: 1pt; }
+
+  .resumo { margin: 0; text-wrap: pretty; }
+  strong { color: var(--ink); font-weight: 600; }
+
+
+  .item { margin-bottom: 5pt; break-inside: avoid; }
+  .item-topo { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .item-titulo { font-size: 10pt; font-weight: 600; color: var(--ink); margin: 0; }
+  .item-titulo em { font-style: normal; font-weight: 500; color: var(--ink-2); }
+  .item-data { font-size: 8.6pt; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .item-sub { font-size: 8.8pt; color: var(--muted); margin: 0 0 1pt; }
+  ul { margin: 1.5pt 0 0; padding-left: 12pt; }
+  li { margin-bottom: 1.2pt; }
+  li::marker { color: var(--brand); }
+
+
+  .compacto { margin: 0; padding: 0; list-style: none; }
+  .compacto li { display: flex; justify-content: space-between; gap: 10pt; margin-bottom: 1.6pt; }
+  .compacto li b { color: var(--ink); font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: 25mm 1fr; column-gap: 8pt; row-gap: 1.2pt; margin: 0; }
+  .skills dt { font-weight: 600; color: var(--ink); }
+  .skills dd { margin: 0; }
+
+  @media screen {
+    body { background: #efe9e3; padding: 24px 12px; }
+    .folha { background: #fff; padding: 13mm 15mm; box-shadow: 0 12px 40px -18px rgba(0,0,0,.35); max-width: 210mm; }
+  }
+</style>
+</head>
+<body>
+<main class="folha">
+
+  <header>
+    <h1>Gildean Monteiro do Nascimento</h1>
+    <p class="cargo">Estágio em TI · Documentação e Processos · Chamados · Planilhas e Controle</p>
+    <p class="contato">
+      <span>Petrópolis, RJ</span>
+      <span><b>WhatsApp</b> (24) 98131-2273</span>
+      <span><b>Ligações</b> (11) 98295-3630</span>
+      <span><a href="mailto:gmonteiro0808@gmail.com">gmonteiro0808@gmail.com</a></span>
+    </p>
+    <p class="contato">
+      <span><a href="https://www.linkedin.com/in/gm-nascimento">linkedin.com/in/gm-nascimento</a></span>
+      <span><a href="https://portfolio-ten-livid-56.vercel.app">portfolio-ten-livid-56.vercel.app</a></span>
+    </p>
+  </header>
+
+  <section>
+    <h2>Resumo profissional</h2>
+    <p class="resumo">
+      Estudante na reta final do Tecnólogo em Tecnologia da Informação e Comunicação (FAETERJ), com experiência nos dois lados desta área:
+      <strong>documentação e chamados de um sistema em uso</strong> e <strong>conferência de notas fiscais, boletos, caixa e
+      estoque</strong> em uma operação com 700+ clientes por dia. Sou organizado, atento a detalhes e escrevo de forma clara. Busco estágio
+      em TI com foco em processos, documentação e controle.
+    </p>
+  </section>
+
+  <section>
+    <h2>Documentação e processos</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Hub Atlética Dragões <em>· Responsável pelo sistema (projeto próprio)</em></p>
+        <span class="item-data">2025 – atual</span>
+      </div>
+      <p class="item-sub"><a href="https://atleticadragoes.com.br">atleticadragoes.com.br</a> · plataforma dos alunos de TIC da FAETERJ, com 80+ contas ativas</p>
+      <ul>
+        <li><strong>Documentação:</strong> registro cada correção com causa, solução e teste.</li>
+        <li><strong>Base de conhecimento:</strong> mantenho mais de 25 respostas prontas para as dúvidas mais frequentes dos usuários.</li>
+        <li><strong>Chamados:</strong> criei o canal em que o usuário relata um erro por categoria e a equipe acompanha até a solução.</li>
+        <li><strong>Homologação:</strong> testo cada mudança no banco de dados em uma cópia antes de publicar e confiro o resultado.</li>
+        <li><strong>Controle:</strong> criei o painel em que a diretoria atualiza produtos e preços, com histórico de cada mudança.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Atlética Dragões e FAETERJ <em>· Presidente e Conselheiro Acadêmico</em></p>
+        <span class="item-data">mai/2024 – atual</span>
+      </div>
+      <ul>
+        <li><strong>Relatórios:</strong> escrevo o relatório semestral de satisfação dos alunos, entregue à direção da faculdade.</li>
+        <li><strong>Regulamentos e custos:</strong> escrevi o regulamento de um campeonato e organizo os preços dos uniformes, com custo do
+          fornecedor, frete rateado e taxa do cartão.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experiência profissional</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Shopee <em>· Auxiliar de Logística</em></p>
+        <span class="item-data">dez/2026 – atual</span>
+      </div>
+      <ul>
+        <li>Separo e confiro pacotes, com metas diárias e procedimentos de segurança.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Mega Lanches <em>· Subgerente · São Paulo, SP</em></p>
+        <span class="item-data">fev/2022 – dez/2023</span>
+      </div>
+      <ul>
+        <li><strong>Conferência:</strong> conferi notas fiscais, boletos, caixa e estoque.</li>
+        <li><strong>Operação:</strong> montei escalas e deleguei tarefas em uma unidade com 700+ clientes por dia. Promovido após atuar como
+          atendente (ago/2018 – dez/2020).</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">Odonto Company <em>· Recepcionista · Petrópolis, RJ</em></p>
+        <span class="item-data">mar/2025 – jul/2025</span>
+      </div>
+      <ul>
+        <li>Usei o sistema da clínica, agendei consultas e atendi presencialmente, por telefone e on-line.</li>
+      </ul>
+    </div>
+
+    <ul class="compacto">
+      <li><span><b>Estapar</b> · Controlador de Estacionamento: sistema da empresa, controle de acesso e ocorrências.</span><span class="item-data">nov/2025 – set/2026</span></li>
+      <li><span><b>CIEE</b> · Jovem Aprendiz: rotinas administrativas e atendimento ao público.</span><span class="item-data">jun/2024 – mar/2025</span></li>
+      <li><span><b>Manutenção de computadores e impressoras</b> · Montagem, formatação e acesso remoto.</span><span class="item-data">avulso</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Formação e cursos</h2>
+
+    <div class="item">
+      <div class="item-topo">
+        <p class="item-titulo">FAETERJ Petrópolis <em>· Tecnólogo em Tecnologia da Informação e Comunicação</em></p>
+        <span class="item-data">mar/2024 – previsão 2027</span>
+      </div>
+      <p class="item-sub">Graduação de 2.420 h, com 28 de 31 disciplinas concluídas</p>
+      <ul>
+        <li>Gerenciamento de serviços de TI com ITIL v3, auditoria de sistemas, Gestão em TIC e Banco de Dados.</li>
+      </ul>
+    </div>
+
+    <ul>
+      <li><strong>Fundação Bradesco (2024):</strong> Introdução à Administração, 12 h, e LGPD</li>
+      <li><strong>Cisco Networking Academy (2026):</strong> Fundamentos da Análise de Dados, com planilhas</li>
+      <li><strong>Serratec:</strong> Residência em Tecnologia, com Python, IoT, Inteligência Artificial e Cloud (mai/2025 – jul/2025)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Competências</h2>
+    <dl class="skills">
+      <dt>Planilhas</dt><dd>Excel/Google Sheets: fórmulas básicas e avançadas, filtros e organização de dados</dd>
+      <dt>Documentos</dt><dd>Word/Google Docs: manuais, procedimentos passo a passo, regulamentos, atas e relatórios</dd>
+      <dt>Chamados</dt><dd>GLPI, Jira, GitHub Issues e quadros de tarefas; noções de ITIL v3</dd>
+      <dt>Controle</dt><dd>Notas fiscais, boletos, prazos, custos, caixa e estoque</dd>
+      <dt>Idiomas</dt><dd>Português nativo; inglês avançado em leitura e compreensão (EF SET 82/100)</dd>
+    </dl>
+  </section>
+
+</main>
+</body>
+</html>
